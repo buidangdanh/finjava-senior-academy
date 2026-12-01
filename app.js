@@ -11,6 +11,8 @@ const defaultState = () => ({
   bookmarks: {},
   savedExamples: {}, // exId -> { at, note }
   interviewMastery: {}, // id -> 'learning' | 'ok' | 'mastered'
+  java3Mastery: {},
+  bootcamp: bootcampProgress(),
   codeReviewScores: {}, // id -> percent
   careerChecks: {},
   history: [],
@@ -71,6 +73,9 @@ let crGraded = {};
 let ivCategory = 'all';
 let ivFilter = '';
 let ivRevealed = {};
+let java3Search = '';
+let java3Status = 'all';
+let java3Revealed = {};
 
 // Mock Exam state
 let examView = 'hub'; // 'hub' | 'session' | 'review'
@@ -111,6 +116,8 @@ function load() {
       bookmarks: raw.bookmarks || {},
       savedExamples: raw.savedExamples || {},
       interviewMastery: raw.interviewMastery || {},
+      java3Mastery: raw.java3Mastery || {},
+      bootcamp: bootcampProgress(raw.bootcamp),
       codeReviewScores: raw.codeReviewScores || {},
       careerChecks: raw.careerChecks || {},
       history: Array.isArray(raw.history) ? raw.history : [],
@@ -733,6 +740,8 @@ function shell(inner) {
             ['simulator', '🏦', 'Mô phỏng Core Banking', ''],
             ['quiz', '✦', 'Thi thử & Chấm chữa', mistakeCount ? `<span class="nav-badge" title="Câu sai cần ôn">${mistakeCount}</span>` : ''],
             ['interview', '🎤', 'Phỏng vấn Vấn đáp Senior', ivMastered ? `<span class="nav-badge emerald">${ivMastered}/${ivList.length}</span>` : ''],
+            ['java3', '🏙️', 'Phỏng vấn Java 3+', '<span class="nav-badge emerald">JD</span>'],
+            ['bootcamp', '📚', 'Java/Spring · 2 ngày', '<span class="nav-badge emerald">32h</span>'],
             ['today', '◷', 'Kế hoạch & Lịch học', ''],
             ['project', '🚀', 'Đồ án Core Banking', ''],
             ['settings', '☁️', 'Đồng bộ & Đẩy Online', '']
@@ -1956,6 +1965,66 @@ function renderInterview() {
 
 /* ================= 6. TODAY PLANNER + POMODORO + CALENDAR ================= */
 
+function renderJava3Interview() {
+  const all = window.JAVA3_INTERVIEW || [];
+  const normalize = value => String(value).normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'D').toLowerCase();
+  const query = normalize(java3Search.trim());
+  const filtered = all.filter(item => {
+    const status = state.java3Mastery[item.id] || 'unrated';
+    return (java3Status === 'all' || java3Status === status) &&
+      (!query || normalize([item.id, item.title, item.concepts, item.question, item.answer, item.lab, item.pitfalls, item.acceptance, item.code || '', ...item.lessons].join(' ')).includes(query));
+  });
+  const mastered = all.filter(item => state.java3Mastery[item.id] === 'mastered').length;
+  const rates = [['learning', 'Cần ôn thêm', 'danger'], ['ok', 'Tạm ổn', 'warn'], ['mastered', 'Tự tin', 'success']];
+  return `
+    ${heading('JD BE Java · Takumi Solutions · Dự án bất động sản', 'Phỏng vấn Java Backend 3+', `<span class="pill" id="java3-progress">Tự tin ${mastered}/${all.length} câu</span>`)}
+    ${notice('Luyện theo JD Java/Spring Boot từ 3 năm: <b>tự trả lời trong 90 giây → mở gợi ý → làm bài thực hành → tự đánh giá</b>. Tình huống xuyên suốt: giữ chỗ căn hộ và thanh toán đặt cọc. Đây là bộ ôn theo JD mẫu, không phải đề phỏng vấn chính thức của công ty.')}
+    <div class="toolbar section">
+      <input class="field" id="java3-search" aria-label="Tìm câu hỏi Java 3+" placeholder="Tìm câu hỏi, chủ đề hoặc mã bài (hỗ trợ không dấu)..." value="${esc(java3Search)}">
+      <select class="field" id="java3-status" aria-label="Lọc mức độ tự tin">
+        ${[['all', 'Tất cả mức độ'], ['unrated', 'Chưa đánh giá'], ...rates.map(([key, label]) => [key, label])].map(([key, label]) => `<option value="${key}" ${java3Status === key ? 'selected' : ''}>${label}</option>`).join('')}
+      </select>
+      <button class="btn alt" id="java3-reset">Xóa bộ lọc</button>
+    </div>
+    <p class="muted" role="status">Hiển thị ${filtered.length}/${all.length} câu hỏi · Tiến độ được lưu trên trình duyệt và đi kèm bản sao lưu/mã đồng bộ.</p>
+    <div class="java3-questions">
+      ${filtered.length ? filtered.map(item => {
+        const open = !!java3Revealed[item.id];
+        const mastery = state.java3Mastery[item.id];
+        return `<article class="question-card" data-java3-card="${esc(item.id)}">
+          <div class="row"><span class="tag purple">${esc(item.id)} · Java 3+</span>
+            <div class="actions">${rates.map(([key, label, color]) => `<button class="btn sm ${mastery === key ? color : 'alt'}" data-java3-rate="${esc(item.id)}" data-rate="${key}" aria-pressed="${mastery === key}">${label}</button>`).join('')}</div>
+          </div>
+          <h2 class="java3-title">${esc(item.title)}</h2>
+          <p class="muted">${esc(item.concepts)}</p>
+          <h3>${esc(item.question)}</h3>
+          <div class="actions">
+            <button class="btn sm" data-java3-toggle="${esc(item.id)}" aria-expanded="${open}" aria-controls="answer-${esc(item.id)}">${open ? 'Ẩn đáp án gợi ý' : 'Mở đáp án gợi ý'}</button>
+            ${item.lessons.map(id => LESSONS.find(l => l.id === id)).filter(Boolean).map(l => `<button class="btn sm alt" data-lesson="${esc(l.id)}" title="${esc(l.title)}">Học bài ${esc(l.id)}</button>`).join('')}
+          </div>
+          ${open ? `<div class="walkthrough-box" id="answer-${esc(item.id)}">
+            <div class="wt-step"><b class="wt-label ok">Khung trả lời</b><p>${esc(item.answer)}</p></div>
+            ${item.code ? `<pre class="code">${highlightCode(item.code, true)}</pre>` : ''}
+            <div class="wt-step"><b class="wt-label err">Lỗi thường gặp</b><p>${esc(item.pitfalls)}</p></div>
+            <div class="wt-step"><b class="wt-label kw">Bài thực hành</b><p>${esc(item.lab)}</p></div>
+            <div class="wt-step"><b>Tiêu chí tự kiểm tra</b><p>${esc(item.acceptance)}</p></div>
+          </div>` : ''}
+        </article>`;
+      }).join('') : '<div class="card empty">Không tìm thấy câu hỏi phù hợp. Thử từ khóa khác hoặc xóa bộ lọc.</div>'}
+    </div>
+    <section class="card section">
+      <h2>Đồ án luyện phỏng vấn: giữ chỗ căn hộ và thanh toán đặt cọc</h2>
+      <p>Bắt đầu bằng Spring Boot phân module rõ và PostgreSQL; bổ sung Redis/Kafka theo nhu cầu. Xây API giữ căn có thời hạn, thanh toán có idempotency, nhận callback, phát sự kiện outbox và xử lý hết hạn.</p>
+      <ul class="reading"><li>Một căn không bị giữ trùng; một callback không xác nhận tiền hai lần.</li><li>Mọi trạng thái chờ có cơ chế tra cứu, đối soát hoặc xử lý tiếp.</li><li>Kiểm thử callback tới muộn và job hết hạn chạy đồng thời; chỉ dùng số liệu hiệu năng đã đo khi viết CV.</li></ul>
+      <h3>Lịch ôn 21 ngày</h3>
+      <div class="table-wrap"><table class="comp-table"><thead><tr><th>Thời gian</th><th>Nội dung</th><th>Sản phẩm cần có</th></tr></thead><tbody>
+        ${(window.JAVA3_STUDY_PLAN || []).map(row => `<tr>${row.map(cell => `<td>${esc(cell)}</td>`).join('')}</tr>`).join('')}
+      </tbody></table></div>
+      <p class="muted">Mỗi buổi: 30 phút học, 60 phút thực hành và 15 phút tự trả lời thành tiếng. Các liên kết bài học cung cấp kiến thức nền; phần thuật toán, NoSQL và nghiệp vụ bất động sản được bổ sung ngay trong tab này.</p>
+    </section>
+  `;
+}
+
 function today() {
   const todo = LESSONS.filter(l => !state.done[l.id]).slice(0, 3);
   const rev = LESSONS.filter(
@@ -2870,6 +2939,8 @@ function encodeSyncToken() {
     b: state.bookmarks,
     x: state.savedExamples,
     i: state.interviewMastery,
+    j: state.java3Mastery,
+    bc: state.bootcamp,
     r: state.codeReviewScores,
     k: state.careerChecks,
     s: state.studyMinutes,
@@ -2896,6 +2967,8 @@ function decodeSyncToken(tokenStr) {
     bookmarks: obj.b || {},
     savedExamples: obj.x || state.savedExamples || {},
     interviewMastery: obj.i || {},
+    java3Mastery: obj.j || state.java3Mastery || {},
+    bootcamp: bootcampProgress(obj.bc || state.bootcamp),
     codeReviewScores: obj.r || {},
     careerChecks: obj.k || {},
     studyMinutes: Number(obj.s) || 0,
@@ -2976,6 +3049,12 @@ function render() {
     case 'interview':
       shell(renderInterview());
       break;
+    case 'java3':
+      shell(renderJava3Interview());
+      break;
+    case 'bootcamp':
+      shell(renderFinanceBootcamp());
+      break;
     case 'today':
       shell(today());
       break;
@@ -2995,6 +3074,44 @@ function render() {
 }
 
 function wire() {
+  if (page === 'bootcamp') wireFinanceBootcamp();
+  if (page === 'java3') {
+    document.getElementById('java3-search').oninput = e => {
+      java3Search = e.target.value;
+      const position = e.target.selectionStart;
+      render();
+      const input = document.getElementById('java3-search');
+      input.focus();
+      input.setSelectionRange(position, position);
+    };
+    document.getElementById('java3-status').onchange = e => {
+      java3Status = e.target.value;
+      render();
+    };
+    document.getElementById('java3-reset').onclick = () => {
+      java3Search = '';
+      java3Status = 'all';
+      render();
+    };
+    document.querySelectorAll('[data-java3-toggle]').forEach(button => {
+      button.onclick = () => {
+        java3Revealed[button.dataset.java3Toggle] = !java3Revealed[button.dataset.java3Toggle];
+        const y = window.scrollY;
+        render();
+        window.scrollTo(0, y);
+        document.querySelector(`[data-java3-toggle="${button.dataset.java3Toggle}"]`)?.focus({ preventScroll: true });
+      };
+    });
+    document.querySelectorAll('[data-java3-rate]').forEach(button => {
+      button.onclick = () => {
+        state.java3Mastery[button.dataset.java3Rate] = button.dataset.rate;
+        record('java3-interview', button.dataset.java3Rate);
+        const y = window.scrollY;
+        render();
+        window.scrollTo(0, y);
+      };
+    });
+  }
   document.querySelectorAll('[data-page]').forEach(b => (b.onclick = () => go(b.dataset.page)));
   document.querySelectorAll('[data-lesson]').forEach(b => (b.onclick = () => openLesson(b.dataset.lesson)));
   document.querySelectorAll('[data-module]').forEach(

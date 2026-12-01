@@ -92,6 +92,8 @@ a:hover { text-decoration: underline; }
   padding: 12px 16px;
   align-items: center;
   justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
   border-bottom: 1px solid rgba(255, 255, 255, 0.1);
 }
 .mobile-backdrop {
@@ -211,6 +213,7 @@ a:hover { text-decoration: underline; }
 .theme-switch:hover { background: rgba(255, 255, 255, 0.14); }
 
 .main {
+  min-width: 0;
   padding: 26px clamp(16px, 3vw, 46px) 84px;
   max-width: 1520px;
   width: 100%;
@@ -1083,6 +1086,73 @@ html[data-theme="dark"] .save-ex-btn.saved {
   display: flex;
   align-items: center;
   gap: 10px;
+}
+
+.java3-title { margin: 14px 0 8px; font-size: 20px; }
+.java3-questions p { line-height: 1.7; }
+.java3-questions h3 { margin: 12px 0; }
+.java3-questions .question-card { overflow-wrap: anywhere; }
+
+/* Lộ trình Java/Spring tài chính 32 giờ */
+.bc-hero { border-top: 4px solid var(--primary); }
+.bc-hero h2 { margin: 14px 0 8px; max-width: 950px; }
+.bc-rhythm { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin: 16px 0; }
+.bc-rhythm > div { border: 1px solid var(--border); background: var(--surface-2); padding: 12px; border-radius: 10px; }
+.bc-rhythm b { display: block; color: var(--primary); font-size: 25px; }
+.bc-rhythm span { font-size: 13px; }
+.bc-small { display: block; font-size: 12.5px; color: var(--text-muted); line-height: 1.65; }
+.bc-setup summary { cursor: pointer; font-weight: 700; }
+.bc-setup ol { margin-top: 16px; }
+.bc-setup li, .bc-lesson li { line-height: 1.8; margin-bottom: 8px; }
+.bc-day-tabs { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+.bc-layout { display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 20px; align-items: start; }
+.bc-outline { position: sticky; top: 18px; max-height: calc(100vh - 36px); overflow-y: auto; padding: 16px; }
+.bc-outline .field { width: 100%; margin: 10px 0 6px; }
+.bc-lesson-nav { display: grid; gap: 8px; margin: 12px 0; }
+.bc-nav-item { width: 100%; text-align: left; border: 1px solid var(--border); border-radius: 10px; padding: 12px; background: var(--surface-2); color: var(--text); cursor: pointer; font: inherit; }
+.bc-nav-item:hover, .bc-nav-item:focus-visible { border-color: var(--primary); }
+.bc-nav-item.selected { border-color: var(--primary); background: var(--blue-bg); box-shadow: inset 3px 0 var(--primary); }
+.bc-nav-item span, .bc-nav-item small { display: block; font-size: 12px; color: var(--text-muted); }
+.bc-nav-item b { display: block; font-size: 13.5px; line-height: 1.5; margin: 5px 0; }
+.bc-detail { min-width: 0; scroll-margin-top: 18px; }
+.bc-lesson { overflow-wrap: anywhere; }
+.bc-lesson-title { font-size: clamp(22px, 2.2vw, 30px); margin: 16px 0; }
+.bc-section { border-top: 1px solid var(--border); padding-top: 22px; margin-top: 24px; }
+.bc-section h3 { color: var(--primary); font-size: 19px; margin-bottom: 16px; }
+.bc-section h4 { font-size: 15.5px; margin: 16px 0 8px; line-height: 1.6; }
+.bc-theory p { line-height: 1.85; }
+.bc-definitions dl { margin: 16px 0 0; }
+.bc-definition { padding: 16px; margin: 12px 0; border: 1px solid var(--border); border-radius: 10px; background: var(--surface-2); }
+.bc-definition dt { font-weight: 800; font-size: 16px; line-height: 1.6; color: var(--text); }
+.bc-definition dd { margin: 8px 0 0; line-height: 1.85; }
+.bc-oral { border-left: 3px solid var(--primary); padding: 2px 16px; margin: 18px 0; background: var(--surface-2); }
+.bc-optional > summary { cursor: pointer; font-weight: 700; color: var(--text-muted); padding: 6px 0; }
+.bc-optional[open] > summary { margin-bottom: 16px; color: var(--primary); }
+.bc-example { margin: 18px 0 24px; border: 1px solid var(--border); border-radius: 12px; padding: 16px; background: var(--surface-2); min-width: 0; }
+.bc-example h4 { margin: 0; }
+.bc-example pre.code { border-radius: 10px; margin-top: 12px; }
+.bc-expected { border-left: 3px solid var(--emerald); padding: 10px 14px; background: var(--emerald-bg); border-radius: 0 8px 8px 0; }
+.bc-expected p, .bc-senior p { margin: 6px 0 0; }
+.bc-senior { background: var(--purple-bg); border: 1px solid var(--border); border-radius: 10px; padding: 16px; margin-top: 18px; }
+.bc-quiz { border: 1px solid var(--border); border-radius: 10px; margin: 18px 0; padding: 14px; min-width: 0; }
+.bc-quiz legend { padding: 0 6px; font-weight: 700; line-height: 1.6; }
+.bc-option { display: flex; align-items: flex-start; gap: 10px; padding: 9px; border-radius: 6px; cursor: pointer; }
+.bc-option:hover { background: var(--surface-3); }
+.bc-option input { margin-top: 5px; flex: 0 0 auto; }
+.bc-correct { color: var(--emerald); font-weight: 600; margin-top: 10px; }
+.bc-wrong { color: var(--danger); font-weight: 600; margin-top: 10px; }
+.bc-note-label { display: block; font-weight: 700; margin: 22px 0 8px; }
+.bc-prev-next { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding-top: 20px; margin-top: 20px; border-top: 1px solid var(--border); }
+@media (max-width: 1180px) {
+  .bc-layout { grid-template-columns: minmax(0, 1fr); }
+  .bc-outline { position: static; max-height: none; }
+  .bc-lesson-nav { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 600px) {
+  .bc-rhythm { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .bc-lesson-nav { grid-template-columns: minmax(0, 1fr); }
+  .bc-example { padding: 12px; }
+  .bc-detail { scroll-margin-top: 110px; }
 }
 
 /* Search Modal */
@@ -24589,6 +24659,1569 @@ window.CODE_REVIEW_CHALLENGES = [
 ];
 
 
+/* === content/interview-java3.js === */
+/* Bộ ôn theo JD BE Java 3+: bất động sản, giữ chỗ và thanh toán đặt cọc. */
+window.JAVA3_INTERVIEW = [
+  {
+    id: 'JD-01', title: 'OOP, SOLID và code dễ thay đổi', lessons: ['J6', 'A5'],
+    concepts: 'Encapsulation, abstraction, polymorphism, composition; Controller, Service, Repository; dependency inversion.',
+    question: 'Hệ thống hỗ trợ thanh toán qua ngân hàng, ví điện tử và thẻ. Bạn tổ chức code thế nào?',
+    answer: 'Định nghĩa interface PaymentGateway với các adapter cho từng đối tác. Service điều phối nghiệp vụ, adapter xử lý giao thức và ánh xạ lỗi của đối tác. Dùng constructor injection để thay adapter khi kiểm thử. Bắt đầu bằng phân lớp rõ ràng; chỉ thêm abstraction khi có nhu cầu thay đổi cụ thể, tránh tạo quá nhiều tầng cho một luồng đơn giản.',
+    pitfalls: 'Nhồi SQL, HTTP và quy tắc tính phí trong Controller; hoặc tạo interface cho mọi class mà không giải thích được lợi ích.',
+    lab: 'Refactor hàm đặt cọc đang chứa validation, SQL và HTTP. Tách quy tắc tính phí và viết unit test không cần khởi động Spring.',
+    acceptance: 'Thay nhà cung cấp thanh toán bằng adapter khác mà không sửa quy tắc tính phí; test được cả thành công và từ chối.'
+  },
+  {
+    id: 'JD-02', title: 'Collections, equals/hashCode và immutability', lessons: ['J5'],
+    concepts: 'ArrayList, HashMap, HashSet, TreeMap, ConcurrentHashMap; độ phức tạp; hợp đồng equals/hashCode; khóa bất biến.',
+    question: 'Tại sao một object đã cho vào HashSet nhưng sau đó không tìm thấy?',
+    answer: 'Nếu sửa trường tham gia hashCode sau khi thêm object, hash mới có thể dẫn đến bucket khác, trong khi phần tử vẫn nằm ở vị trí cũ. Dùng khóa bất biến và giữ equals/hashCode nhất quán. HashMap có thời gian tra cứu kỳ vọng O(1), còn TreeMap O(log n) và hỗ trợ thứ tự. Chọn collection theo thao tác cần dùng, số phần tử và yêu cầu đồng thời.',
+    pitfalls: 'Ghi đè equals nhưng bỏ quên hashCode; cho rằng ConcurrentHashMap làm nguyên tử mọi chuỗi thao tác get rồi put.',
+    lab: 'Gom giao dịch theo customerId, loại trùng theo transactionId và viết ví dụ làm hỏng tra cứu HashSet bằng một mutable key.',
+    acceptance: 'Giải thích được collection đã chọn, độ phức tạp và kết quả trước/sau khi sửa mutable key.'
+  },
+  {
+    id: 'JD-03', title: 'Cấu trúc dữ liệu và thuật toán live coding', lessons: ['J5', 'A5'],
+    concepts: 'Big O, hash map, stack/queue, sorting, binary search, two pointers, sliding window và heap. Bổ sung luyện thuật toán ngoài bài hiện có.',
+    question: 'Làm sao phát hiện giao dịch trùng, gộp các khoảng lịch xem nhà và tìm K dự án được quan tâm nhất?',
+    answer: 'Với giao dịch trùng, duyệt bằng HashSet theo transactionId, thời gian kỳ vọng O(n), bộ nhớ O(n). Với lịch hẹn, sắp xếp theo giờ bắt đầu rồi gộp khoảng giao nhau, O(n log n). Với top K, đếm lượt theo dự án bằng map rồi dùng min-heap kích thước K, O(n + m log k), trong đó m là số dự án khác nhau. Chốt quy tắc giờ giáp ranh và cách xử lý đồng hạng trước khi code.',
+    pitfalls: 'Code ngay khi chưa rõ đầu vào; không phân tích bộ nhớ; bỏ qua dữ liệu rỗng, trùng hoặc k lớn hơn số dự án.',
+    lab: 'Tự code ba bài trên bằng Java, trình bày cách đơn giản trước rồi cải thiện thuật toán. Mỗi bài tự giới hạn 25 phút.',
+    acceptance: 'Có test đầu vào rỗng, một phần tử, trùng hoàn toàn và các trường hợp biên; giải thích được độ phức tạp.'
+  },
+  {
+    id: 'JD-04', title: 'BigDecimal và tiền đặt cọc', lessons: ['J1'],
+    concepts: 'Scale, precision, RoundingMode, tính bất biến, equals so với compareTo; phân bổ phần dư.',
+    question: 'Vì sao BigDecimal 100.0 và 100.00 có thể không bằng nhau? Chia tiền đặt cọc thành ba đợt thế nào?',
+    answer: 'equals xét cả giá trị và scale, còn compareTo so giá trị số học. Khởi tạo từ chuỗi thập phân và xác định quy tắc làm tròn theo sản phẩm. Với 100.000.000 đồng chia ba đợt, lấy phần nguyên 33.333.333 đồng rồi phân bổ một đồng dư: 33.333.334, 33.333.333, 33.333.333. Luôn kiểm tra tổng các phần đúng bằng tiền gốc và gán lại kết quả phép tính vì BigDecimal bất biến.',
+    pitfalls: 'Khởi tạo new BigDecimal(double); dùng equals để so giá trị khi scale khác nhau; làm tròn từng đợt rồi để tổng bị thiếu.',
+    lab: 'Viết hàm chia tiền thành N đợt, kiểm tra số tiền dương, N hợp lệ và quy tắc làm tròn.',
+    acceptance: 'Tổng các đợt bằng tiền gốc; chặn đầu vào âm và N = 0; có test trường hợp chia có dư.'
+  },
+  {
+    id: 'JD-05', title: 'Đa luồng và race condition', lessons: ['J3', 'J5', 'D3'],
+    concepts: 'Atomicity, visibility, volatile, synchronized, AtomicInteger, thread pool và giới hạn tài nguyên.',
+    question: 'Hai khách cùng đặt một căn hộ, synchronized có giải quyết được không?',
+    answer: 'synchronized chỉ điều phối các luồng cùng dùng một monitor trong một JVM. Khi chạy nhiều instance, mỗi JVM có khóa riêng. Database cần bảo vệ quy tắc một căn chỉ có một lượt giữ chỗ hợp lệ bằng cập nhật có điều kiện hoặc khóa phù hợp. volatile giúp visibility nhưng không làm nguyên tử chuỗi đọc-kiểm tra-ghi. Thread pool cần có giới hạn tải và hành vi khi quá tải.',
+    pitfalls: 'Cho rằng singleton Spring hoặc synchronized bảo vệ được dữ liệu trên toàn bộ cụm; dùng volatile để sửa lỗi tăng biến đếm không nguyên tử.',
+    lab: 'Gửi 100 yêu cầu giữ cùng một căn đồng thời, chạy thử với hai instance ứng dụng dùng chung database.',
+    acceptance: 'Chỉ một yêu cầu giữ căn thành công; số booking và trạng thái căn nhất quán sau khi các transaction kết thúc.'
+  },
+  {
+    id: 'JD-06', title: 'Spring IoC, DI, Bean và AOP', lessons: ['S1'],
+    concepts: 'Constructor injection, bean lifecycle, bean scope, proxy và self-invocation.',
+    question: 'Vì sao gọi một method có @Transactional mà không thấy transaction hoạt động?',
+    answer: 'Trong chế độ proxy thông thường, lời gọi nội bộ từ method này sang method khác của cùng object không đi qua proxy. Annotation trên method được gọi nội bộ vì thế không tự tạo transaction mới. Tách trách nhiệm cần transaction sang bean riêng và gọi qua bean đó là một cách sửa. Cũng cần kiểm tra object có do Spring quản lý không, cấu hình transaction và loại proxy đang dùng.',
+    pitfalls: 'Tự new Service rồi kỳ vọng Spring áp dụng AOP; coi annotation là cơ chế luôn có hiệu lực ở mọi cách gọi.',
+    lab: 'Tạo ví dụ self-invocation với exception sau khi ghi dữ liệu, rồi sửa bằng collaborator bean.',
+    acceptance: 'Quan sát được dữ liệu commit/rollback trước và sau khi sửa; giải thích rõ đường đi qua proxy.'
+  },
+  {
+    id: 'JD-07', title: 'RESTful API và idempotency', lessons: ['S2'],
+    concepts: 'HTTP method/status, DTO, validation, lỗi tập trung, pagination, quyền truy cập và Idempotency-Key.',
+    question: 'Khách bấm nút đặt cọc hai lần, API phải xử lý thế nào?',
+    answer: 'Gắn idempotency key với một ý định giao dịch và phạm vi người dùng/API. Server lưu key, dấu vân tay request, trạng thái và kết quả xử lý. Request lặp hợp lệ nhận lại kết quả trước; cùng key nhưng khác nội dung bị từ chối. Dùng unique constraint và transaction để xử lý hai request đến đồng thời; chốt thời hạn lưu key và cách phản hồi khi yêu cầu đầu vẫn đang xử lý.',
+    pitfalls: 'Chỉ disable nút ở frontend; tạo key mới mỗi lần retry; kiểm tra tồn tại rồi insert mà không có ràng buộc chống trùng.',
+    lab: 'Thiết kế POST /reservations, GET /reservations/{id}, POST /reservations/{id}/cancel và POST /payment-webhooks/{provider}.',
+    acceptance: 'Có request/response, mã lỗi nghiệp vụ, kiểm tra chủ sở hữu và test hai request cùng key gửi đồng thời.'
+  },
+  {
+    id: 'JD-08', title: 'Transaction và chống giữ chỗ trùng', lessons: ['S3', 'D3'],
+    concepts: 'ACID, isolation, optimistic/pessimistic locking, rollback, deadlock và cập nhật có điều kiện.',
+    question: 'Chỉ thêm @Transactional đã chống được hai khách giữ cùng căn chưa?',
+    answer: 'Chưa đủ; phải xem câu lệnh và mức isolation. Có thể UPDATE trạng thái từ AVAILABLE sang HELD với điều kiện WHERE id = ? AND status = AVAILABLE. Chỉ khi cập nhật đúng một dòng mới tạo reservation, trong cùng transaction. Nếu tạo reservation thất bại, cả thay đổi trạng thái phải rollback. So sánh phương án này với @Version và SELECT FOR UPDATE theo mức tranh chấp, thời gian chờ và chính sách retry.',
+    code: "UPDATE apartments\nSET status = 'HELD',\n    hold_id = :hold_id,\n    hold_expires_at = :expires_at\nWHERE id = :apartment_id\n  AND status = 'AVAILABLE';\n-- Kiểm tra affected rows = 1 trước khi tạo reservation.\n-- Cả hai thao tác phải nằm trong cùng transaction.",
+    pitfalls: 'SELECT rồi kiểm tra trạng thái trong Java mà thiếu bảo vệ đồng thời; job hết hạn giải phóng nhầm một lượt giữ mới.',
+    lab: 'Triển khai giữ/hủy/hết hạn. Khi giải phóng, kiểm tra hold_id và trạng thái để không hủy lượt giữ của khách khác.',
+    acceptance: 'Kiểm thử hai khách tranh cùng căn; rollback khi insert booking lỗi; callback và job hết hạn chạy đồng thời vẫn theo đúng quy tắc nghiệp vụ.'
+  },
+  {
+    id: 'JD-09', title: 'SQL và tối ưu truy vấn', lessons: ['D1', 'D2'],
+    concepts: 'JOIN, GROUP BY, window function, index ghép, execution plan, selectivity và keyset pagination.',
+    question: 'API lịch sử đặt cọc chậm khi dữ liệu tăng, bạn bắt đầu từ đâu?',
+    answer: 'Lấy SQL và tham số thực tế, đo thời gian, xem execution plan và số hàng đọc. Kiểm tra điều kiện lọc, ORDER BY, index, thống kê và lượng dữ liệu trả về. Chọn thứ tự index theo truy vấn và cân nhắc chi phí ghi. Với lịch sử sâu, đánh giá cursor theo cặp created_at/id. Seq Scan có thể hợp lý khi truy vấn lấy phần lớn bảng; cần số đo để quyết định.',
+    pitfalls: 'Thêm index vào mọi cột; chỉ nhìn thời gian một lần chạy; phân trang bằng timestamp không có khóa phụ duy nhất.',
+    lab: 'Tính tổng cọc theo dự án, lấy giao dịch gần nhất mỗi khách, tìm booking quá hạn và so sánh offset với cursor.',
+    acceptance: 'Lưu plan và thời gian trước/sau trên cùng bộ dữ liệu; kết quả đúng khi nhiều bản ghi có cùng thời gian.'
+  },
+  {
+    id: 'JD-10', title: 'JPA/Hibernate và N+1', lessons: ['S4'],
+    concepts: 'Persistence context, dirty checking, LAZY/EAGER, DTO projection, fetch join, entity graph và batch insert.',
+    question: 'Lấy 50 booking lại chạy 51 câu SQL, nguyên nhân là gì?',
+    answer: 'Query đầu lấy booking; truy cập quan hệ lazy của từng booking có thể phát sinh thêm query. Chọn DTO projection, fetch join hoặc entity graph theo dữ liệu cần trả. Với phân trang collection, kiểm tra SQL thực tế và cảnh báo của Hibernate; có thể phân trang ID trước rồi lấy dữ liệu liên quan. Tránh chuyển mọi quan hệ sang EAGER vì sẽ tạo thêm tải ngoài nhu cầu.',
+    pitfalls: 'Sửa N+1 bằng EAGER toàn cục; join collection rồi cho rằng limit luôn được thực hiện đúng ở database.',
+    lab: 'Đo số SQL của API danh sách booking trước và sau khi sửa, kiểm tra cả trang đầu và trang sau.',
+    acceptance: 'Response đúng, số query có giới hạn và không tải toàn bộ lịch sử thanh toán không cần thiết.'
+  },
+  {
+    id: 'JD-11', title: 'Redis và cache nhất quán', lessons: ['D4'],
+    concepts: 'Cache-aside, TTL, invalidation, stampede, atomic operations, Lua và hành vi khi cache lỗi.',
+    question: 'Có nên dùng Redis làm nguồn duy nhất quyết định căn hộ còn trống?',
+    answer: 'Trong thiết kế bài tập này, database giữ trạng thái chính thức. Redis tăng tốc lượt đọc danh mục nhưng có thể trả dữ liệu cũ; yêu cầu giữ căn vẫn phải được database xác nhận. Chốt TTL và invalidation sau cập nhật. Khi Redis lỗi, cần giới hạn tải xuống database. Lua làm nguyên tử một nhóm thao tác Redis nhưng không tạo transaction chung giữa Redis và SQL.',
+    pitfalls: 'Tin trạng thái AVAILABLE từ cache để tạo booking; xóa cache trước khi DB commit; dùng Redis lock thay toàn bộ ràng buộc database.',
+    lab: 'Cache chi tiết dự án, cập nhật dữ liệu và vô hiệu hóa cache; thử Redis ngừng hoạt động và nhiều cache key cùng hết hạn.',
+    acceptance: 'DB vẫn chống giữ trùng; cache được cập nhật theo chính sách đã nêu; tải fallback không vượt giới hạn thử nghiệm.'
+  },
+  {
+    id: 'JD-12', title: 'Kafka và sự kiện trùng', lessons: ['M2', 'M3'],
+    concepts: 'Partition, consumer group, offset, at-least-once, producer idempotence, outbox, retry và dead letter topic.',
+    question: 'Consumer đã cập nhật database rồi chết trước khi commit offset thì sao?',
+    answer: 'Message có thể được đọc lại. Lưu eventId có unique constraint trong cùng transaction với thay đổi nghiệp vụ để chống tạo hiệu ứng trùng. Chỉ xác nhận xử lý sau khi transaction commit. Producer idempotence không tự bảo đảm thao tác ở database ngoài Kafka chỉ xảy ra một lần. Với outbox, ghi nghiệp vụ và event trong cùng local transaction; relay vẫn có thể gửi lặp nên consumer vẫn cần idempotency.',
+    pitfalls: 'Commit offset trước khi ghi DB; cho rằng bật enable.idempotence giải quyết toàn bộ duplicate; retry vô hạn một bản tin lỗi.',
+    lab: 'Phát DepositConfirmed, dừng consumer sau DB commit và cho chạy lại. Gửi cùng event nhiều lần.',
+    acceptance: 'Booking chỉ được xác nhận một lần; lỗi cố định có đường chuyển DLT và quy trình xử lý lại.'
+  },
+  {
+    id: 'JD-13', title: 'Microservices, timeout và thanh toán', lessons: ['M1', 'M4', 'M5', 'B3', 'B4'],
+    concepts: 'Ranh giới dịch vụ, outbox, saga, state machine, timeout, retry, callback và reconciliation.',
+    question: 'Cổng thanh toán timeout, bạn có cho khách thanh toán lại ngay không?',
+    answer: 'Timeout nghĩa là chưa nhận được kết quả; đối tác có thể đã xử lý. Lưu trạng thái chờ xác minh, giữ định danh giao dịch, tra cứu đối tác hoặc chờ callback và đối soát. Retry theo hợp đồng idempotency của đối tác. Tránh giữ DB transaction dài trong lúc gọi HTTP; dùng các transaction ngắn cùng state machine và cơ chế khôi phục sau lỗi. Nếu thanh toán tới sau khi căn đã được giữ cho người khác, cần chính sách hoàn tiền hoặc xử lý thủ công rõ ràng.',
+    pitfalls: 'Coi timeout là thất bại chắc chắn; hoàn tiền ngay rồi nhận callback thành công; giữ khóa DB suốt thời gian gọi mạng.',
+    lab: 'Giả lập từ chối rõ ràng, thành công nhưng mất response, callback trùng và callback sau khi booking hết hạn.',
+    acceptance: 'Mỗi tình huống có trạng thái, hành động tiếp theo và định danh truy vết; không tạo hai khoản thu cho cùng ý định.'
+  },
+  {
+    id: 'JD-14', title: 'NoSQL cho dữ liệu bất động sản', lessons: ['D1', 'A4'],
+    concepts: 'Document model, embedding/reference, index, consistency và lựa chọn SQL/JSONB/NoSQL. Bài bổ sung; các bài liên kết chỉ cung cấp nền tảng dữ liệu.',
+    question: 'Căn hộ, biệt thự và shophouse có thuộc tính khác nhau. Bạn chọn database nào?',
+    answer: 'Bắt đầu từ cách truy vấn, cập nhật, quan hệ và yêu cầu nhất quán. MongoDB phù hợp với hồ sơ listing có cấu trúc linh hoạt; PostgreSQL với JSONB cũng cần được đánh giá. Embedding hợp với dữ liệu thường đọc cùng và có kích thước giới hạn; reference hợp khi dữ liệu được chia sẻ hoặc tăng không giới hạn. Booking và thanh toán cần ràng buộc nhất quán rõ. Chỉ thêm datastore khi lợi ích đủ bù chi phí vận hành và đồng bộ.',
+    pitfalls: 'Cho rằng NoSQL không có schema hoặc transaction; tách nhiều database chỉ vì muốn dùng thêm công nghệ.',
+    lab: 'Thiết kế ba loại listing, các bộ lọc tìm kiếm và vòng đời cập nhật. So sánh document với bảng quan hệ + JSONB.',
+    acceptance: 'Có query mẫu, index dự kiến, giới hạn kích thước document và giải thích embedding/reference.'
+  },
+  {
+    id: 'JD-15', title: 'Testing, code review và sự cố', lessons: ['S6', 'A5', 'O4', 'O5'],
+    concepts: 'Unit/integration test, Mockito, Testcontainers, WireMock, log/metrics/tracing và bất biến nghiệp vụ.',
+    question: 'Unit test đều xanh nhưng production vẫn có booking trùng, bạn bổ sung gì?',
+    answer: 'Mock repository không tái hiện được khóa và isolation thật. Viết integration test trên database tương ứng, chạy nhiều transaction đồng thời và kiểm tra bất biến sau khi commit. Bao phủ request/callback trùng, timeout và tiến trình dừng giữa các bước. Coverage cho biết code đã được thực thi; chất lượng assertion và kịch bản lỗi mới giúp đánh giá tính đúng. Khi review, gắn lỗi với tác động và đề xuất kiểm chứng.',
+    pitfalls: 'Đồng nhất coverage cao với không có lỗi; test concurrency nhưng mọi thao tác vô tình chạy tuần tự; chỉ kiểm tra HTTP status.',
+    lab: 'Kiểm thử hai khách giữ cùng căn, cùng idempotency key, callback hai lần, consumer chạy lại và callback đến muộn.',
+    acceptance: 'Assertion kiểm tra cả dữ liệu cuối cùng và số hiệu ứng nghiệp vụ; log có traceId nhưng không lộ dữ liệu nhạy cảm.'
+  },
+  {
+    id: 'JD-16', title: 'Docker, Kubernetes, Agile và kinh nghiệm dự án', lessons: ['O1', 'O2', 'O3', 'O4', 'A6'],
+    concepts: 'Image/container, cấu hình môi trường, readiness/liveness, CI/CD, rollback, acceptance criteria, Scrum và STAR.',
+    question: 'Bạn chịu trách nhiệm từ nhận task đến triển khai như thế nào?',
+    answer: 'Làm rõ acceptance criteria, trường hợp biên và phụ thuộc; đề xuất giải pháp, viết code/test, tạo PR và xử lý review. Triển khai qua pipeline, kiểm tra sức khỏe, theo dõi lỗi và chuẩn bị rollback. Readiness quyết định khả năng nhận traffic; liveness giúp phát hiện tiến trình cần khởi động lại. Khi kể theo STAR, nêu bối cảnh, trách nhiệm cá nhân, hành động, kết quả và điều học được. Chỉ dùng số liệu hiệu năng đã thực sự đo.',
+    pitfalls: 'Chỉ kể công nghệ của cả nhóm mà không nêu việc mình làm; đưa mọi phụ thuộc vào liveness; bịa TPS và tỷ lệ cải thiện.',
+    lab: 'Đóng gói API và DB bằng Docker Compose. Chuẩn bị ba câu chuyện: sửa lỗi khó, tối ưu có số đo và xử lý thay đổi yêu cầu.',
+    acceptance: 'Chạy được hướng dẫn khởi động; giải thích cấu hình/rollback; câu chuyện phân biệt rõ đóng góp cá nhân và kết quả nhóm.'
+  }
+];
+
+window.JAVA3_STUDY_PLAN = [
+  ['Ngày 1–4', 'Bài 1–4', 'Java, thuật toán và tính tiền'],
+  ['Ngày 5–8', 'Bài 5–8', 'API giữ căn và chống request trùng'],
+  ['Ngày 9–12', 'Bài 9–11', 'SQL, JPA và cache có đo đạc'],
+  ['Ngày 13–16', 'Bài 12–14', 'Kafka, callback và thiết kế NoSQL'],
+  ['Ngày 17–19', 'Bài 15–16', 'Kiểm thử lỗi, Docker và câu chuyện dự án'],
+  ['Ngày 20–21', 'Phỏng vấn thử', 'Live coding, giải thích thiết kế và sửa điểm yếu']
+];
+
+
+/* === content/finance-bootcamp.js === */
+/* Java 21 / Spring Boot 3.5 — 32 giờ học thực, domain tài chính. */
+window.FINANCE_BOOTCAMP = {
+  title: 'Java & Spring Boot tài chính · 2 ngày',
+  subtitle: '16 chuyên đề lý thuyết × 120 phút · Từ nền tảng đến tư duy senior',
+  stack: 'Java 21 · Spring Boot 3.5 · PostgreSQL 17 · Maven · Redis · Kafka',
+  project: 'Hiểu Java/Spring Boot qua cơ chế xử lý tiền, giao dịch, tính nhất quán và bảo mật tài chính.',
+  rhythm: [['Định nghĩa 20′ + nền tảng 40′', 60], ['Cơ chế và bản chất', 30], ['So sánh và đánh đổi', 20], ['Tổng kết, tự ôn', 10]],
+  prerequisites: [
+    '32 giờ là thời gian học thực: mỗi ngày 8 chặng, mỗi chặng 2 giờ. Nghỉ, ăn và ngủ nằm ngoài 16 giờ học/ngày; có thể dừng giữa các chặng và tiếp tục bằng tiến độ đã lưu.',
+    'Đọc theo thứ tự: định nghĩa cơ bản (20 phút) → nền tảng (40 phút) → cơ chế (30 phút) → phân biệt và đánh đổi (20 phút) → tổng kết và vấn đáp (10 phút). Mỗi chuyên đề có định nghĩa thuật ngữ hiển thị ngay đầu bài. Ngày 1 xây nền; ngày 2 nối các nền tảng thành tư duy thiết kế hệ thống tài chính.',
+    'Mục tiêu 2 ngày: hiểu và giải thích được Java/Spring Boot, tính đúng của giao dịch, giới hạn của từng giải pháp và các quyết định thường gặp khi phỏng vấn. Kinh nghiệm senior còn được tích lũy qua triển khai và vận hành thực tế.',
+    'Không cần cài Java, Maven, database hay Docker để học nội dung chính. Chỉ mở phần code và thực hành tham khảo khi bạn muốn kiểm chứng thêm một khái niệm.',
+    'Quiz là phần tự ôn tùy chọn. Bạn tự đánh dấu đã học theo mức độ hiểu, không phải chạy code hay đạt điểm quiz để mở chặng tiếp theo.',
+    'Ghi chú nên có ba phần: định nghĩa bằng lời của mình, điều kiện áp dụng và câu hỏi còn chưa rõ. Sau mỗi chuyên đề, thử giải thích lại trong 2–3 phút mà không nhìn tài liệu.'
+  ],
+  days: [
+    { id: 1, title: 'Ngày 1 · Nền tảng Java, Spring và giao dịch dữ liệu', goal: 'Nắm kiểu dữ liệu, OOP, bộ nhớ, DI, REST, JPA và ACID; giải thích các quan hệ giữa chúng trong hệ thống tài chính.' },
+    { id: 2, title: 'Ngày 2 · Độ tin cậy, bảo mật và tư duy senior', goal: 'Hiểu locking, idempotency, bảo mật, cache, messaging, giao dịch phân tán và đánh đổi kiến trúc.' }
+  ],
+  lessons: [
+    {
+      id: 'FB01', day: 1, slot: 1, title: 'Java từ gốc: kiểu dữ liệu, điều kiện, hàm và thời gian', level: 'Cơ bản', links: ['J1'],
+      outcome: 'Viết chương trình tính lãi đơn và kiểm tra dữ liệu đầu vào; phân biệt ngày nghiệp vụ với thời điểm kỹ thuật.',
+      story: 'Khách gửi 100 triệu với lãi suất năm 6%. Bạn cần tính lãi 30 ngày theo giả định Actual/365. Quy ước ngày và cách làm tròn phải được ghi rõ trước khi viết công thức.',
+      theory: [
+        ['Biến và kiểu', 'long dùng cho ID hoặc đơn vị tiền nhỏ nhất khi miền giá trị đã được giới hạn; BigDecimal dùng cho số thập phân cần chính xác. String chứa mã tài khoản, không dùng số vì có thể mất số 0 đầu. boolean biểu diễn một điều kiện, enum biểu diễn tập trạng thái có tên.'],
+        ['Điều kiện và hàm', 'Một hàm nên có đầu vào, kết quả và lỗi rõ ràng. Kiểm tra số tiền dương và số ngày hợp lệ trước khi tính. return trả giá trị; throw báo không thể hoàn thành theo hợp đồng. Kiểm tra null trước khi gọi method để tránh NullPointerException.'],
+        ['Thời gian nghiệp vụ', 'LocalDate là ngày không gắn múi giờ, phù hợp ngày tính lãi. Instant là một thời điểm trên dòng thời gian, phù hợp created_at. Khi chuyển đổi ngày chốt sổ, chỉ định ZoneId; không dùng mặc định máy chủ. Inject Clock trong backend để test không phụ thuộc đồng hồ thật.'],
+        ['Giả định công thức', 'Ví dụ chỉ minh họa lãi đơn P × r × d / 365, không đại diện mọi sản phẩm. Day-count convention, ngày bắt đầu/kết thúc, lịch nghỉ và thời điểm làm tròn là dữ liệu nghiệp vụ phải chốt với BA.']
+      ],
+      examples: [{ title: 'InterestDemo.java — chạy bằng java InterestDemo.java', kind: 'Java độc lập · JDK 21', lang: 'java', code: `import java.math.BigDecimal;
+import java.math.RoundingMode;
+import java.time.LocalDate;
+import java.time.temporal.ChronoUnit;
+
+public class InterestDemo {
+    static BigDecimal interest(BigDecimal principal,
+                               BigDecimal annualRate, long days) {
+        if (principal.signum() <= 0 || annualRate.signum() < 0 || days < 0)
+            throw new IllegalArgumentException("Invalid interest input");
+        return principal.multiply(annualRate)
+            .multiply(BigDecimal.valueOf(days))
+            .divide(new BigDecimal("365"), 0, RoundingMode.HALF_UP);
+    }
+    public static void main(String[] args) {
+        long days = ChronoUnit.DAYS.between(
+            LocalDate.of(2026, 1, 1), LocalDate.of(2026, 1, 31));
+        System.out.println(interest(new BigDecimal("100000000"),
+            new BigDecimal("0.06"), days));
+    }
+}`, expected: '493151. Khoảng ngày lấy đầu mốc đến trước cuối mốc là 30 ngày. HALF_UP là quy tắc giả định của ví dụ.', explain: ['new BigDecimal("0.06") giữ đúng chuỗi thập phân 6%.', 'days được tính từ LocalDate, tránh nhập tay sai số ngày.', 'divide(..., 0, HALF_UP) chỉ làm tròn đến đồng ở bước cuối.'] },
+      { title: 'Bẫy phần trăm và chia số nguyên', kind: 'Biểu thức Java để đối chiếu', lang: 'java', code: `System.out.println(6 / 100);       // 0: chia hai số nguyên
+System.out.println(6.0 / 100);     // xấp xỉ nhị phân
+System.out.println(new BigDecimal("0.06")); // thập phân chính xác`, expected: 'Không lấy 6 / 100 làm annualRate: kết quả 0 khiến toàn bộ lãi thành 0.', explain: ['Kiểu của toán hạng quyết định cách Java thực hiện phép chia.'] }],
+      lab: ['Chạy ví dụ, đổi số ngày thành 0, 1 và 365 rồi dự đoán kết quả trước khi chạy.', 'Tách validateInput thành method; thử principal = -1 và rate = -0.01.', 'Thêm hàm tính phí 0,1% với phí tối thiểu 1.000 đồng theo giả định bài lab.', 'Ghi rõ trong README quy ước ngày và rounding đang sử dụng.'],
+      checks: ['Giải thích được vì sao 6 / 100 bằng 0.', 'Lãi một năm theo giả định bằng 6.000.000 đồng.', 'Đầu vào âm bị từ chối; ngày 0 cho lãi 0.'],
+      senior: 'Hỏi lại quy ước lãi và ngày nghiệp vụ trước khi tối ưu code. Một công thức chạy đúng cú pháp vẫn có thể sai hợp đồng sản phẩm.',
+      interview: ['LocalDate và Instant khác nhau ở đâu?', 'Tại sao truyền Clock vào service giúp test ổn định?'],
+      quiz: [
+        { q: 'Biểu thức Java 6 / 100 trả về gì?', options: ['0', '0.06', '6', 'Ném exception'], answer: 0, why: 'Cả hai toán hạng là int nên kết quả chia bị cắt phần lẻ.' },
+        { q: 'Kiểu nào phù hợp nhất cho thời điểm nhận callback?', options: ['LocalDate', 'Instant', 'int', 'Ngày dạng dd/MM/yyyy không múi giờ'], answer: 1, why: 'Instant xác định thời điểm; định dạng hiển thị được thực hiện sau với múi giờ cụ thể.' }
+      ], sources: [['Java 21 API', 'https://docs.oracle.com/en/java/javase/21/docs/api/']]
+    },
+    {
+      id: 'FB02', day: 1, slot: 2, title: 'OOP và Money: bất biến, BigDecimal và quy tắc miền', level: 'Cơ bản → Middle', links: ['J1', 'J6'],
+      outcome: 'Đóng gói tiền kèm loại tiền; từ chối cộng khác currency, kiểm soát scale và bảo toàn tổng khi chia tiền.',
+      story: 'Một service cộng 10 USD với 10 VND vì cả hai đều là BigDecimal. Kiểu dữ liệu có độ chính xác tốt nhưng thiếu ngữ nghĩa vẫn cho phép sai nghiệp vụ.',
+      theory: [
+        ['Encapsulation', 'Đặt quy tắc trong constructor hoặc method của đối tượng miền. Money phải có amount và currency. DTO nhận từ HTTP là dữ liệu chưa được tin cậy; đối tượng miền chỉ được tạo khi bất biến đã thỏa mãn.'],
+        ['Bất biến và record', 'Record giữ các component final nhưng chỉ bất biến nông. Với BigDecimal và Currency vốn bất biến, Money dễ bảo vệ hơn một object có setter. Nếu record chứa List, cần defensive copy; record không tự khóa phần tử bên trong.'],
+        ['Giá trị và biểu diễn', 'BigDecimal có value và scale: 100.0 và 100.00 compareTo bằng 0 nhưng equals khác nhau. Nếu dùng làm key, chuẩn hóa biểu diễn tại biên. setScale với UNNECESSARY từ chối làm tròn âm thầm; rounding phải là thao tác nghiệp vụ có chủ đích.'],
+        ['Phân bổ tiền', 'Chia 100.000 đồng cho ba đợt: 33.334 + 33.333 + 33.333. Lấy thương nguyên và phân bổ phần dư theo thứ tự được quy định. Không chia và làm tròn độc lập rồi hy vọng tổng khớp.']
+      ],
+      examples: [{ title: 'MoneyDemo.java — record và kiểm tra loại tiền', kind: 'Java độc lập · JDK 21', lang: 'java', code: `import java.math.BigDecimal;
+import java.math.RoundingMode;
+import java.util.Currency;
+import java.util.Objects;
+
+public class MoneyDemo {
+    record Money(BigDecimal amount, Currency currency) {
+        Money {
+            Objects.requireNonNull(amount);
+            Objects.requireNonNull(currency);
+            int scale = currency.getDefaultFractionDigits();
+            if (scale < 0) throw new IllegalArgumentException("Unsupported currency");
+            amount = amount.setScale(scale, RoundingMode.UNNECESSARY);
+        }
+        Money add(Money other) {
+            if (!currency.equals(other.currency))
+                throw new IllegalArgumentException("Currency mismatch");
+            return new Money(amount.add(other.amount), currency);
+        }
+    }
+    public static void main(String[] args) {
+        Currency vnd = Currency.getInstance("VND");
+        Money result = new Money(new BigDecimal("100000"), vnd)
+            .add(new Money(new BigDecimal("2000"), vnd));
+        System.out.println(result.amount().toPlainString());
+    }
+}`, expected: '102000. Thêm 0.1 VND sẽ bị từ chối vì lab giả định VND chỉ hạch toán đơn vị đồng.', explain: ['Constructor chuẩn hóa scale nên equality của Money có ý nghĩa nhất quán hơn.', 'Money có thể biểu diễn số âm cho một số phép tính; quy tắc số tiền chuyển phải dương thuộc TransferCommand.', 'Không áp dụng quy tắc scale mặc định này cho mọi bước tính lãi trung gian.'] },
+      { title: 'Sai và đúng khi so tiền', kind: 'Biểu thức Java', lang: 'java', code: `var a = new BigDecimal("100.0");
+var b = new BigDecimal("100.00");
+System.out.println(a.equals(b));       // false
+System.out.println(a.compareTo(b));   // 0
+// add không sửa a:
+a.add(BigDecimal.ONE);
+System.out.println(a);                // 100.0`, expected: 'false, 0, 100.0. Cần gán kết quả nếu muốn giữ giá trị sau phép cộng.', explain: ['Equals/hashCode phải đồng thuận nếu Money đi vào HashMap hoặc HashSet.'] }],
+      lab: ['Chạy MoneyDemo và thử cộng khác currency.', 'Viết allocateVnd(total, parts) cho total không âm và parts > 0; dùng divideAndRemainder hoặc đơn vị nguyên.', 'Thử 100000/3, 2/3 và 0/3; quy định thứ tự nhận đồng dư.', 'Tạo TransferCommand từ chối amount <= 0 và fromId == toId.'],
+      checks: ['Tổng các phần phân bổ bằng tổng gốc.', 'Không cộng được hai loại tiền khác nhau.', 'Giải thích được giới hạn record và quy tắc làm tròn trung gian.'],
+      senior: 'Thiết kế bất biến theo từng sản phẩm. Không mặc định HALF_EVEN, HALF_UP hay scale = 2 là chuẩn chung cho toàn bộ nghiệp vụ tài chính.',
+      interview: ['Record có tự làm List bên trong immutable không?', 'Tại sao Money cần chứa currency?'],
+      quiz: [
+        { q: '100.0 và 100.00 có compareTo trả về gì?', options: ['-1', '1', '0', 'Không biên dịch'], answer: 2, why: 'compareTo so sánh giá trị số học; equals còn xét scale.' },
+        { q: 'Record chứa List có mặc nhiên bất biến sâu?', options: ['Có', 'Không, cần bảo vệ dữ liệu bên trong', 'Chỉ khi có getter', 'Chỉ khi chạy đa luồng'], answer: 1, why: 'final giữ tham chiếu không đổi, không ngăn sửa object được tham chiếu.' }
+      ], sources: [['BigDecimal Java 21', 'https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/math/BigDecimal.html']]
+    },
+    {
+      id: 'FB03', day: 1, slot: 3, title: 'Collections, Streams và đối soát giao dịch', level: 'Cơ bản → Middle', links: ['J5', 'B4'],
+      outcome: 'Dùng Map/Set để phát hiện trùng và lệch dữ liệu; giải thích thời gian và bộ nhớ của thuật toán.',
+      story: 'File đối tác có P1 = 100, P2 = 250, còn nội bộ có P1 = 100, P2 = 200. Bạn cần phân biệt lệch tiền, thiếu giao dịch và bản ghi lặp trước khi nghĩ đến hoàn tiền.',
+      theory: [
+        ['List, Set, Map', 'List giữ thứ tự và cho phép trùng; Set trả lời một ID đã xuất hiện chưa; Map ánh xạ ID sang giao dịch. HashMap/HashSet có thời gian tra cứu kỳ vọng O(1), không phải cam kết mọi lần tra cứu đều hằng số.'],
+        ['Một lượt duyệt', 'Nạp dữ liệu nội bộ vào Map theo reference rồi duyệt file đối tác để đối chiếu. Thời gian kỳ vọng O(n + m), bộ nhớ O(n). Nếu hai nguồn quá lớn để vừa RAM, cân nhắc sort-merge, phân bucket hoặc đối chiếu tại database.'],
+        ['Streams có kiểm soát', 'filter/map/reduce hợp với phép biến đổi thuần. Không ẩn thao tác ghi DB hoặc gọi HTTP trong stream song song. Khi collect toMap gặp key trùng, phải xác định đó là dữ liệu lỗi hay có quy tắc hợp nhất; không tự chọn bản ghi cuối để che lỗi.'],
+        ['Đối soát chưa phải hạch toán', 'Phát hiện mismatch chỉ tạo báo cáo điều tra. Số tiền, currency, trạng thái, ngày chốt và định danh đối tác đều cần kiểm tra trước khi quyết định bù trừ. HashSet trong RAM không thay thế ràng buộc chống hạch toán lặp bền vững.']
+      ],
+      examples: [{ title: 'ReconcileDemo.java — đối chiếu hai nguồn', kind: 'Java độc lập · JDK 21', lang: 'java', code: `import java.math.BigDecimal;
+import java.util.*;
+
+public class ReconcileDemo {
+    public static void main(String[] args) {
+        Map<String, BigDecimal> core = Map.of(
+            "P1", new BigDecimal("100"), "P2", new BigDecimal("200"));
+        Map<String, BigDecimal> partner = Map.of(
+            "P1", new BigDecimal("100.0"), "P2", new BigDecimal("250"));
+        Set<String> refs = new TreeSet<>(core.keySet());
+        refs.addAll(partner.keySet());
+        for (String ref : refs) {
+            String status;
+            if (!core.containsKey(ref)) status = "MISSING_CORE";
+            else if (!partner.containsKey(ref)) status = "MISSING_PARTNER";
+            else status = core.get(ref).compareTo(partner.get(ref)) == 0
+                ? "MATCH" : "AMOUNT_MISMATCH";
+            System.out.println(ref + ": " + status);
+        }
+    }
+}`, expected: 'P1: MATCH; P2: AMOUNT_MISMATCH. TreeSet giúp output có thứ tự, đồng thời thêm chi phí O(k log k) cho phần hợp nhất/sắp xếp key trong ví dụ.', explain: ['compareTo bỏ khác biệt biểu diễn 100 và 100.0.', 'Map ở ví dụ dùng dữ liệu cùng currency theo giả định; lab cần bổ sung currency.', 'Thuật toán tối ưu không cần thứ tự có thể dùng HashSet để giữ kỳ vọng O(n + m).'] },
+      { title: 'Bắt ID trùng trước khi collect', kind: 'Trích đoạn Java · biến refs là List<String>', lang: 'java', code: `Set<String> seen = new HashSet<>();
+Set<String> duplicate = new HashSet<>();
+for (String ref : refs) {
+    if (!seen.add(ref)) duplicate.add(ref);
+}
+// Không tự xóa duplicate rồi hạch toán; xuất báo cáo để kiểm tra.`, expected: 'Với P1, P2, P1, duplicate chứa P1.', explain: ['Set.add trả false khi phần tử bằng nhau đã tồn tại.'] }],
+      lab: ['Thêm P3 chỉ có nội bộ và P4 chỉ có đối tác.', 'Đổi mô hình từ Map<String, BigDecimal> sang record Tx(ref, amount, currency, status).', 'Đếm số lượng và tổng tiền theo từng nhóm lỗi.', 'Giải thích cách xử lý file 10 triệu dòng khi RAM chỉ 512 MB.'],
+      checks: ['Phát hiện được trùng, thiếu hai phía và lệch tiền.', 'Không cộng tiền khác currency vào cùng tổng.', 'Nêu được đánh đổi giữa HashMap, TreeMap và sort-merge.'],
+      senior: 'Không gắn nhãn MATCH chỉ vì số tiền bằng nhau. Khóa đối chiếu phải đúng phạm vi đối tác, currency và ngày nghiệp vụ.',
+      interview: ['Khi nào Map tốt hơn hai vòng for lồng nhau?', 'Tại sao không dùng parallelStream để gửi từng lệnh hoàn tiền?'],
+      quiz: [
+        { q: 'HashSet.add(id) trả false nghĩa là gì?', options: ['Set đầy', 'Phần tử tương đương đã tồn tại', 'ID chưa tồn tại', 'Hash luôn bị lỗi'], answer: 1, why: 'Set không thêm phần tử trùng theo hợp đồng equals/hashCode.' },
+        { q: 'Hai nguồn không vừa RAM, nên làm gì?', options: ['Tăng heap vô hạn', 'sort-merge hoặc phân bucket/stream theo giới hạn RAM', 'Dùng parallelStream là đủ', 'Bỏ kiểm tra trùng'], answer: 1, why: 'Thiết kế xử lý theo từng phần giúp giới hạn bộ nhớ; parallelism không tự giảm dữ liệu cần giữ.' }
+      ], sources: [['Collections Java 21', 'https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/Map.html']]
+    },
+    {
+      id: 'FB04', day: 1, slot: 4, title: 'JVM, exception và concurrency: hiểu trước khi tăng luồng', level: 'Middle', links: ['J2', 'J3', 'J4'],
+      outcome: 'Phân biệt visibility/atomicity, tài nguyên CPU/I/O và khóa JVM/DB; đọc tín hiệu bộ nhớ cơ bản.',
+      story: 'Hai luồng đều đọc số dư 100, mỗi luồng trừ 80 rồi ghi lại 20. Hệ thống đã chi 160 nhưng ghi nhận chỉ giảm 80. Vấn đề là chuỗi đọc-kiểm tra-ghi, không phải thiếu thread.',
+      theory: [
+        ['JVM memory', 'Heap chứa phần lớn object, stack giữ frame của từng thread, ngoài heap còn metaspace/direct/native memory. Xmx không phải tổng RAM của process. OOM có thể do giữ tham chiếu lâu, queue không giới hạn hoặc cấp phát quá nhiều; thu thập dữ liệu rồi mới chọn cách sửa.'],
+        ['Visibility và atomicity', 'volatile giúp công bố giá trị và thứ tự theo Java Memory Model, nhưng counter++ vẫn gồm nhiều bước. AtomicInteger bảo vệ phép cập nhật đơn; synchronized hoặc lock bảo vệ vùng thao tác cùng monitor. Mọi bên truy cập phải tuân thủ cùng giao thức khóa.'],
+        ['Giới hạn phạm vi', 'Khóa trong một JVM không điều phối nhiều pod. Tài khoản tài chính phải được bảo vệ bằng transaction/constraint/locking ở nơi giữ dữ liệu chính thức. AtomicInteger trong ví dụ chỉ minh họa CAS với số nguyên trong RAM.'],
+        ['Thread và lỗi', 'Virtual threads của Java 21 phù hợp tác vụ chờ I/O, không tạo thêm CPU hoặc DB connection. Giới hạn đồng thời với semaphore/pool tài nguyên. Khi dùng Future, phải lấy kết quả và quan sát exception; bỏ qua Future có thể che lỗi tác vụ.']
+      ],
+      examples: [{ title: 'ConcurrencyDemo.java — đủ tiền bằng cập nhật nguyên tử', kind: 'Java độc lập · mô hình RAM một JVM', lang: 'java', code: `import java.util.concurrent.*;
+import java.util.concurrent.atomic.AtomicInteger;
+
+public class ConcurrencyDemo {
+    static final AtomicInteger balance = new AtomicInteger(100);
+    static boolean debit(int amount) {
+        if (amount <= 0) throw new IllegalArgumentException();
+        while (true) {
+            int before = balance.get();
+            if (before < amount) return false;
+            if (balance.compareAndSet(before, before - amount)) return true;
+        }
+    }
+    public static void main(String[] args) throws Exception {
+        try (var executor = Executors.newVirtualThreadPerTaskExecutor()) {
+            Future<Boolean> a = executor.submit(() -> debit(80));
+            Future<Boolean> b = executor.submit(() -> debit(80));
+            int successes = (a.get() ? 1 : 0) + (b.get() ? 1 : 0);
+            System.out.println(successes + ":" + balance.get());
+        }
+    }
+}`, expected: '1:20, không phụ thuộc luồng nào thắng. Đây không phải triển khai tài khoản bền vững và không ghi sổ cái.', explain: ['CAS thất bại thì đọc lại giá trị mới, không tiếp tục dùng before đã cũ.', 'Future.get truyền lỗi tác vụ về bên gọi.', 'Cơ chế DB ở ngày 2 thay cho bộ đếm RAM khi chạy nhiều instance.'] },
+      { title: 'Sai: volatile không làm ++ nguyên tử', kind: 'Trích đoạn minh họa race condition', lang: 'java', code: `// field trong một class:
+volatile int counter = 0;
+// hai thread có thể cùng đọc 0 rồi cùng ghi 1:
+counter++; // read -> add -> write`, expected: 'Kết quả có thể nhỏ hơn số lần tăng. Không viết test kỳ vọng race luôn xảy ra ở mọi lần chạy.', explain: ['Lỗi đồng thời phải được giải thích bằng interleaving, không chỉ bằng một lần chạy may rủi.'] }],
+      lab: ['Chạy ví dụ 100 lần và kiểm tra mỗi lần đúng một lần debit thành công.', 'Đổi sang 50 tác vụ rút 3 từ 100; kỳ vọng 33 thành công, còn 1.', 'Viết timeline lost update của hai request.', 'Ghi lại ba giới hạn: số tác vụ đang chờ, số connection DB và timeout gọi đối tác.'],
+      checks: ['Không dùng volatile để thay phép cộng nguyên tử.', 'Phân biệt khóa JVM với khóa DB.', 'Giải thích được vì sao virtual threads không giúp DB chịu tải vô hạn.'],
+      senior: 'Đánh đổi throughput, latency và bounded resource bằng số đo. Không lấy việc tăng thread hoặc đổi GC làm lời giải mặc định.',
+      interview: ['volatile khác synchronized như thế nào?', 'CPU-bound và I/O-bound ảnh hưởng cách chọn executor ra sao?'],
+      quiz: [
+        { q: 'Điều nào đúng về volatile int x và x++?', options: ['++ luôn atomic', 'Visibility không đồng nghĩa toàn bộ ++ atomic', 'Không thread nào nhìn thấy x', 'Tự khóa DB'], answer: 1, why: '++ là chuỗi đọc-sửa-ghi; volatile không gộp chuỗi đó thành một thao tác nguyên tử.' },
+        { q: 'Bật virtual threads có xóa giới hạn connection pool không?', options: ['Có', 'Không', 'Chỉ với PostgreSQL', 'Chỉ khi nhiều CPU'], answer: 1, why: 'Thread là cơ chế thực thi; connection và năng lực DB vẫn là tài nguyên hữu hạn.' }
+      ], sources: [['AtomicInteger', 'https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/concurrent/atomic/AtomicInteger.html']]
+    }
+  ]
+};
+
+window.FINANCE_BOOTCAMP.lessons.push(
+  {
+    id: 'FB05', day: 1, slot: 5, title: 'Spring Boot, IoC và API đầu tiên', level: 'Cơ bản → Middle', links: ['S1', 'S2'],
+    outcome: 'Tạo ứng dụng, hiểu dependency injection và đường đi HTTP → Controller → Service; dựng API báo phí.',
+    story: 'Frontend cần biết phí trước khi xác nhận chuyển tiền. API báo phí là phép tính không thay đổi số dư, phù hợp để bắt đầu trước khi mở transaction.',
+    theory: [
+      ['Boot và Framework', 'Spring Framework cung cấp container IoC, DI, MVC và transaction abstraction. Spring Boot thêm auto-configuration, starter và cơ chế khởi chạy để giảm cấu hình lặp. Auto-configuration dựa trên classpath, property và bean hiện có; không phải một phép tự động hiểu nghiệp vụ.'],
+      ['DI và bean', 'Controller cần FeeService thì khai báo qua constructor. Container tạo object và đưa dependency vào. Constructor injection giúp dependency rõ ràng, dễ tạo object trong unit test. Singleton là scope mặc định theo container; tránh lưu amount/customer hiện tại vào field mutable của singleton.'],
+      ['HTTP đi qua các tầng', 'JSON được chuyển thành request DTO, validation chạy, Controller gọi service và ánh xạ kết quả ra response. Domain giữ quy tắc; Repository lo persistence. @SpringBootApplication đặt ở package gốc để component scan thấy package con.'],
+      ['Cấu hình theo môi trường', 'Port, DB URL và timeout nằm trong configuration; secret đi qua môi trường hoặc secret manager. Dùng cấu hình có kiểu và validation khi số property tăng. Không đặt mật khẩu thật trong ví dụ hoặc commit vào Git.']
+    ],
+    examples: [{title: 'FeeService.java — công thức báo phí', kind: 'File Spring · cần starter-web, validation', lang: 'java', code: `package academy.transfer;
+import java.math.BigDecimal;
+import java.math.RoundingMode;
+import org.springframework.stereotype.Service;
+
+@Service
+public class FeeService {
+    public BigDecimal quote(BigDecimal amount) {
+        if (amount == null || amount.signum() <= 0)
+            throw new IllegalArgumentException("Amount must be positive");
+        return amount.multiply(new BigDecimal("0.001"))
+            .max(new BigDecimal("1000"))
+            .setScale(0, RoundingMode.HALF_UP);
+    }
+}`, expected: '1.000.000 VND → phí 1.000; 5.000.000 → phí 5.000. Đây là biểu phí giả định phục vụ lab.', explain: ['Bean stateless chỉ giữ quy tắc, không giữ số tiền của request trước.', 'Service vẫn kiểm tra bất biến dù Controller đã validation.']},
+    {title: 'FeeController.java — tạo thêm TransferApplication với @SpringBootApplication', kind: 'File Spring · package academy.transfer', lang: 'java', code: `package academy.transfer;
+import java.math.BigDecimal;
+import jakarta.validation.Valid;
+import jakarta.validation.constraints.*;
+import org.springframework.web.bind.annotation.*;
+
+@RestController
+@RequestMapping("/api/fees")
+public class FeeController {
+    private final FeeService fees;
+    public FeeController(FeeService fees) { this.fees = fees; }
+    public record Request(@NotNull @DecimalMin("1")
+                          @Digits(integer=15, fraction=0) BigDecimal amount) {}
+    public record Response(String currency, String fee) {}
+    @PostMapping("/quote")
+    public Response quote(@Valid @RequestBody Request request) {
+        return new Response("VND", fees.quote(request.amount()).toPlainString());
+    }
+}`, expected: 'POST /api/fees/quote với {"amount":"5000000"} trả {"currency":"VND","fee":"5000"}. Chưa thêm security ở chặng này; chỉ chạy lab cục bộ.', explain: ['Chạy mvn spring-boot:run sau khi tạo main application. Nếu có Security starter, cần cấu hình bảo mật theo FB10.', 'DTO response trả tiền dạng chuỗi để client không mất độ chính xác.']}],
+    lab: ['Tạo project đúng stack, main class và hai file trên trong cùng package.', 'Chạy API bằng HTTP client với amount 1.000.000 và 5.000.000.', 'Viết unit test FeeService bằng new FeeService(), không load Spring context.', 'Thêm một cấu hình phí tối thiểu và giải thích môi trường dev/test khác nhau thế nào.'],
+    checks: ['Giải thích được constructor injection và component scan.', 'API báo phí không ghi DB hoặc sửa số dư.', 'Chạy được unit test service không cần server.'],
+    senior: 'Đừng dùng field mutable của singleton để chứa dữ liệu từng request. Test đơn vị và integration test có mục tiêu khác nhau.',
+    interview: ['Spring Boot khác Spring Framework ở đâu?', 'Vì sao constructor injection giúp test dễ hơn?'],
+    quiz: [
+      {q:'Bean singleton có nghĩa là gì?',options:['Một object trên toàn bộ mọi pod','Một bean instance theo container và định nghĩa bean thông thường','Một instance mỗi request','Tự động thread-safe'],answer:1,why:'Singleton scope không chia sẻ object giữa các JVM và không tự bảo đảm thread safety.'},
+      {q:'API chỉ báo phí có nên tự trừ số dư?',options:['Có để kiểm tra','Không, báo phí và thực thi là hai hành vi riêng','Có nếu dùng GET','Tùy số thread'],answer:1,why:'Tách tác vụ tính toán khỏi tác vụ có hiệu ứng tiền tệ giúp hợp đồng API rõ và dễ kiểm thử.'}
+    ], sources: [['Spring Boot 3.5 requirements','https://docs.spring.io/spring-boot/3.5/system-requirements.html']]
+  },
+  {
+    id:'FB06', day:1, slot:6, title:'REST chuẩn: validation, lỗi nghiệp vụ và hợp đồng API', level:'Middle', links:['S2','K5'],
+    outcome:'Thiết kế API chuyển tiền có đầu vào, lỗi và ownership rõ; phân biệt lỗi dữ liệu, quyền và xung đột.',
+    story:'Khách nhập số tiền âm nhưng API trả 200 kèm chuỗi lỗi. Frontend hiểu là giao dịch thành công. Cả HTTP status và nội dung lỗi cần có hợp đồng nhất quán.',
+    theory:[
+      ['Ba tầng kiểm tra','Validation cú pháp kiểm tra trường bắt buộc, số dương và định dạng. Domain kiểm tra quy tắc như không chuyển vào chính mình. Authorization kiểm tra chủ sở hữu tài khoản. Không coi một annotation @Positive là đã đủ điều kiện chuyển tiền.'],
+      ['HTTP và trạng thái giao dịch','400 cho request không hợp lệ; 401 cho thiếu hoặc sai xác thực; 403 khi không đủ quyền; 409 cho xung đột trạng thái theo hợp đồng. 201 dùng khi đã tạo tài nguyên, 202 khi đã tiếp nhận xử lý bất đồng bộ. HTTP 202 không đồng nghĩa tiền đã đến bên nhận.'],
+      ['ProblemDetail','Chuẩn hóa lỗi bằng status, type, title, detail và mã lỗi ổn định. Client dựa vào errorCode để quyết định hành vi, không parse câu tiếng Việt. Không trả SQL, stacktrace hoặc token. traceId hỗ trợ tìm lỗi trong hệ thống quan sát.'],
+      ['Idempotency ở biên API','POST chuyển tiền cần một key gắn với ý định. Request lặp, request đang xử lý và key bị tái dùng với payload khác phải có phản hồi được mô tả. FB09 sẽ thực hiện bảo vệ bền vững ở database.']
+    ],
+    examples:[{title:'TransferRequest.java — dữ liệu cú pháp hợp lệ chưa chắc có quyền chuyển',kind:'File DTO · Spring Validation',lang:'java',code:`import java.math.BigDecimal;
+import jakarta.validation.constraints.*;
+
+public record TransferRequest(
+    @NotNull @Positive Long fromId,
+    @NotNull @Positive Long toId,
+    @NotNull @DecimalMin("1")
+    @Digits(integer=15, fraction=0) BigDecimal amount,
+    @NotBlank @Pattern(regexp="VND") String currency
+) {}`,expected:'Thiếu amount hoặc amount = -1 phải bị từ chối. fromId = toId cần thêm domain check; owner cần kiểm tra từ principal.',explain:['Giới hạn currency VND để lab có phạm vi rõ; không ngầm hỗ trợ đa tiền tệ.', 'Dùng @Valid tại tham số Controller để kích hoạt validation.']},
+    {title:'ApiErrors.java — phản hồi lỗi validation có cấu trúc',kind:'File Spring · ControllerAdvice',lang:'java',code:`import org.springframework.http.*;
+import org.springframework.web.bind.MethodArgumentNotValidException;
+import org.springframework.web.bind.annotation.*;
+
+@RestControllerAdvice
+public class ApiErrors {
+    @ExceptionHandler(MethodArgumentNotValidException.class)
+    ResponseEntity<ProblemDetail> invalid(MethodArgumentNotValidException ex) {
+        ProblemDetail body = ProblemDetail.forStatusAndDetail(
+            HttpStatus.BAD_REQUEST, "Request validation failed");
+        body.setTitle("Invalid request");
+        body.setProperty("errorCode", "INVALID_REQUEST");
+        return ResponseEntity.badRequest().body(body);
+    }
+}`,expected:'HTTP 400, body có errorCode = INVALID_REQUEST; không có SQL hoặc stacktrace.',explain:['Thêm handler domain riêng cho INSUFFICIENT_FUNDS hoặc ACCOUNT_BLOCKED; không gom mọi exception thành lỗi 400.', 'Lỗi ngoài dự kiến cần log nội bộ có traceId và phản hồi 500 đã lọc thông tin.']}],
+    lab:['Viết hợp đồng POST /api/transfers và GET /api/transfers/{id}.','Lập bảng response cho thiếu amount, khác currency, không đủ số dư, key trùng và thành công.','Gửi JSON sai định dạng và kiểm tra không lộ exception thô.','Mô tả cách API trả trạng thái PENDING khi xử lý bất đồng bộ.'],
+    checks:['HTTP status và errorCode không mâu thuẫn.','Phân biệt validation với authorization.','GET tra cứu không tạo giao dịch mới.'],
+    senior:'Mã lỗi là hợp đồng có version và được kiểm thử. Đừng thay toàn bộ exception thành thông báo thành công để frontend dễ xử lý.',
+    interview:['PUT idempotent có nghĩa mọi response phải giống hệt nhau không?','Bạn xử lý request cùng key nhưng khác amount ra sao?'],
+    quiz:[
+      {q:'@Valid chứng minh được điều nào?',options:['Tài khoản thuộc người gọi','Các constraint khai báo đã được kiểm tra','Đủ số dư','Đối tác đã nhận tiền'],answer:1,why:'Ownership, số dư và kết quả đối tác thuộc các kiểm tra khác.'},
+      {q:'HTTP 202 của yêu cầu chuyển tiền nói gì?',options:['Tiền chắc chắn đã tới','Yêu cầu đã được tiếp nhận xử lý','Luôn thất bại','Không cần API tra cứu'],answer:1,why:'Client cần định danh và cơ chế tra trạng thái cuối cùng.'}
+    ],sources:[['Spring MVC validation','https://docs.spring.io/spring-framework/reference/web/webmvc/mvc-controller/ann-validation.html']]
+  },
+  {
+    id:'FB07',day:1,slot:7,title:'SQL, JPA và mô hình lưu trữ tài khoản',level:'Middle',links:['D1','D2','S4'],
+    outcome:'Tạo schema lab, phân biệt entity/DTO, hiểu dirty checking và phát hiện N+1.',
+    story:'API danh sách 50 tài khoản phát sinh 51 query khi đọc tên khách. Đồng thời migration không có CHECK nên một job có thể ghi số dư âm dù Controller đã validation.',
+    theory:[
+      ['Schema bảo vệ dữ liệu','PK định danh, FK giữ quan hệ, UNIQUE chặn trùng trong phạm vi xác định, CHECK chặn giá trị sai trên từng dòng. NUMERIC(19,0) là lựa chọn lab VND; phải thiết kế lại nếu hỗ trợ fractional units hoặc đa currency. Constraint số dư không âm chỉ hợp sản phẩm không thấu chi.'],
+      ['Entity và persistence context','Entity được quản lý trong persistence context; Hibernate phát hiện thay đổi và flush SQL. save không nhất thiết đồng nghĩa đã commit. Không serialize entity trực tiếp ra API: quan hệ lazy, trường nhạy cảm và vòng lặp có thể gây lỗi. Dùng DTO.'],
+      ['N+1 và projection','Danh sách account rồi truy cập từng customer có thể sinh query bổ sung. Chọn DTO projection/fetch strategy theo response. Fetch join collection với pagination cần kiểm tra SQL; có thể tách lấy ID trang rồi lấy dữ liệu liên quan.'],
+      ['Index theo truy vấn','Truy vấn theo owner_id và ORDER BY id có thể dùng index (owner_id, id). Mỗi index tốn chi phí ghi và lưu trữ. Đọc EXPLAIN trên dữ liệu đại diện; Seq Scan có thể phù hợp với bảng nhỏ hoặc truy vấn lấy phần lớn dữ liệu.']
+    ],
+    examples:[{title:'V1__account.sql — chạy trên DB lab riêng',kind:'SQL PostgreSQL 17 · nền cho FB08',lang:'sql',code:`CREATE TABLE account (
+    id BIGINT PRIMARY KEY,
+    owner_subject VARCHAR(120) NOT NULL,
+    currency CHAR(3) NOT NULL CHECK (currency = 'VND'),
+    balance NUMERIC(19,0) NOT NULL CHECK (balance >= 0)
+);
+
+CREATE INDEX idx_account_owner ON account(owner_subject, id);
+INSERT INTO account VALUES
+ (1, 'alice', 'VND', 1000000),
+ (2, 'bob',   'VND', 200000);
+SELECT id, balance FROM account
+ WHERE owner_subject = 'alice' ORDER BY id;`,expected:'Alice có account 1, số dư 1.000.000. UPDATE balance = -1 bị CHECK từ chối.',explain:['Đây là số dư vận hành của lab, chưa phải toàn bộ mô hình GL ngân hàng.', 'Flyway quản lý schema; dùng ddl-auto=validate sau khi mapping entity.']},
+    {title:'Account.java — mapping tối thiểu, imports rút gọn',kind:'File JPA · cần constructor không tham số',lang:'java',code:`import jakarta.persistence.*;
+import java.math.BigDecimal;
+
+@Entity
+@Table(name="account")
+public class Account {
+    @Id private Long id;
+    @Column(name="owner_subject", nullable=false)
+    private String ownerSubject;
+    private String currency;
+    @Column(precision=19, scale=0, nullable=false)
+    private BigDecimal balance;
+    protected Account() {}
+    public Long getId() { return id; }
+    public BigDecimal getBalance() { return balance; }
+}`,expected:'Ứng dụng validate được mapping. Đặt spring.jpa.open-in-view=false để dữ liệu response được chuẩn bị trong service.',explain:['Không thêm public setter cho mọi field nếu domain có bất biến.', 'Không thêm @Version khi schema chưa có version; FB09 sẽ giải thích optimistic locking riêng.']}],
+    lab:['Tạo database mini_transfer bằng Docker/PostgreSQL; trỏ datasource qua biến môi trường.','Chạy migration và test CHECK balance >= 0.','Viết query lịch sử account và DTO response chỉ có trường cần dùng.','Bật SQL log trong dev, đo số query trước/sau khi đổi projection.'],
+    checks:['Schema và entity tương thích.','Không trả owner/token/quan hệ nội bộ ngoài ý muốn.','Phân biệt flush và commit.'],
+    senior:'Constraint DB và domain check bổ sung nhau. Domain tạo thông báo rõ; DB bảo vệ dữ liệu trước nhiều code path hoặc nhiều instance.',
+    interview:['Khi nào save chưa ghi SQL ngay?','Vì sao chuyển mọi quan hệ sang EAGER không phải cách sửa N+1 chung?'],
+    quiz:[
+      {q:'JPA flush đồng nghĩa transaction đã commit?',options:['Có','Không','Chỉ khi có save','Chỉ khi PostgreSQL'],answer:1,why:'Flush đồng bộ thay đổi xuống DB trong transaction; commit mới kết thúc transaction thành công.'},
+      {q:'Index nên được chọn theo gì?',options:['Mọi cột đều cần index','Truy vấn, độ chọn lọc và chi phí ghi','Tên cột dài nhất','Số controller'],answer:1,why:'Index phục vụ access pattern và có chi phí, cần xác minh bằng execution plan.'}
+    ],sources:[['PostgreSQL constraints','https://www.postgresql.org/docs/17/ddl-constraints.html']]
+  },
+  {
+    id:'FB08',day:1,slot:8,title:'Transaction chuyển tiền và sổ kép: commit cùng nhau',level:'Middle → Senior',links:['S3','B1','D3'],
+    outcome:'Thực hiện một chuyển tiền nội bộ nguyên tử; tạo journal/postings và biết rollback khi một bước lỗi.',
+    story:'A chuyển 150.000 cho B. Nếu trừ A rồi server chết trước khi cộng B, chỉ các thao tác ở cùng transaction DB mới có thể bảo vệ việc cả hai cùng thành công hoặc cùng thất bại.',
+    theory:[
+      ['Ranh giới local ACID','Chuyển nội bộ một DB có thể dùng local transaction: khóa tài khoản, kiểm tra, cập nhật hai số dư, tạo journal và hai postings. Không gọi HTTP đối tác trong vùng giữ khóa. Nếu nhiều datastore tham gia, local transaction không bao phủ hết.'],
+      ['Bút toán minh họa','Với tài khoản tiền gửi là khoản nợ của ngân hàng: ghi Nợ tài khoản A làm giảm tiền gửi A, ghi Có tài khoản B làm tăng tiền gửi B. Journal phải có tổng Nợ = Có theo currency. Lab chỉ có hai tài khoản khách và không phí, chưa bao phủ tất cả GL/settlement.'],
+      ['Rollback và proxy','Method service được bean khác gọi qua proxy mới nhận advice theo cấu hình proxy thông thường. RuntimeException mặc định dẫn đến rollback; checked exception cần cấu hình theo hợp đồng. Bắt exception và return success có thể khiến transaction commit dữ liệu dở.'],
+      ['Bất biến nhiều dòng','CHECK trên một posting không tự kiểm tra tổng các dòng của journal. Dịch vụ ghi sổ phải tạo postings cân bằng trong cùng transaction; ràng buộc mạnh hơn cần mô hình DB/trigger đã được thiết kế, cùng kiểm tra đối soát định kỳ.']
+    ],
+    examples:[{title:'V2__journal.sql — thêm sau schema FB07',kind:'SQL PostgreSQL 17',lang:'sql',code:`CREATE TABLE journal (
+    id UUID PRIMARY KEY, currency CHAR(3) NOT NULL,
+    created_at TIMESTAMPTZ NOT NULL DEFAULT now()
+);
+CREATE TABLE posting (
+    journal_id UUID NOT NULL REFERENCES journal(id),
+    account_id BIGINT NOT NULL REFERENCES account(id),
+    side CHAR(1) NOT NULL CHECK (side IN ('D','C')),
+    amount NUMERIC(19,0) NOT NULL CHECK (amount > 0),
+    PRIMARY KEY (journal_id, account_id, side)
+);`,expected:'Hai postings hợp lệ cho mỗi journal chuyển nội bộ: D tài khoản nguồn và C tài khoản đích, cùng amount.',explain:['Schema chưa có idempotency: FB09 bổ sung để request retry không tạo journal mới.', 'Currency của các account phải được kiểm tra phù hợp trước khi ghi.']},
+    {title:'Một lần chuyển A → B trong DB lab',kind:'SQL chạy nguyên khối · dữ liệu mẫu FB07',lang:'sql',code:`BEGIN;
+SELECT id, balance FROM account WHERE id IN (1,2)
+ ORDER BY id FOR UPDATE;
+-- Dữ liệu lab: A=1.000.000; đủ chuyển 150.000, cả hai là VND.
+-- Service thực tế phải kiểm tra đủ 2 account, quyền và số dư.
+UPDATE account SET balance = balance - 150000 WHERE id=1;
+UPDATE account SET balance = balance + 150000 WHERE id=2;
+INSERT INTO journal(id,currency)
+ VALUES ('00000000-0000-0000-0000-000000000001','VND');
+INSERT INTO posting VALUES
+ ('00000000-0000-0000-0000-000000000001',1,'D',150000),
+ ('00000000-0000-0000-0000-000000000001',2,'C',150000);
+COMMIT;
+-- Kết quả chỉ cho lần chạy đầu trên dữ liệu seed.
+SELECT id,balance FROM account ORDER BY id;`,expected:'A = 850.000, B = 350.000, tổng vẫn 1.200.000; tổng D = C = 150.000. Không chạy lặp như một API idempotent.',explain:['FOR UPDATE theo thứ tự ID thống nhất giảm nguy cơ deadlock giữa các luồng chuyển chéo cùng giao thức.', 'Thử thay COMMIT bằng ROLLBACK trên dữ liệu mới để thấy toàn bộ thay đổi được hủy.', 'Trong Spring, đặt tương đương vào service @Transactional và dùng repository/JdbcTemplate tham gia cùng transaction manager.']}],
+    lab:['Chạy migration, seed và chuyển tiền trên DB lab mới; xác minh tổng tiền.','Cố ý làm INSERT posting cuối lỗi, rollback và kiểm tra cả hai balance giữ nguyên.','Viết service chuyển tiền bằng JdbcTemplate hoặc JPA với ranh giới transaction rõ.','Viết bảng kiểm: amount dương, khác account, đúng currency, đủ tiền và có quyền.'],
+    checks:['Hai số dư cùng thay đổi hoặc cùng giữ nguyên sau rollback.','Mỗi journal có D = C và lịch sử không bị sửa để che lỗi.','Cuối ngày 1 giải thích được HTTP → Service → DB transaction → response.'],
+    senior:'Balance là trạng thái phục vụ truy vấn nhanh; postings là lịch sử để kiểm tra và khôi phục. Bảo vệ cả hai trong cùng giao dịch và kiểm tra tính nhất quán.',
+    interview:['Tại sao @Transactional không tự ngăn mọi lost update?','Sửa một journal sai bằng cách nào mà vẫn giữ audit trail?'],
+    quiz:[
+      {q:'Chuyển A→B và tạo postings nên ở đâu?',options:['Bốn transaction độc lập','Cùng local transaction nếu cùng DB','Trong frontend','Chỉ trong Redis'],answer:1,why:'Đảm bảo cập nhật số dư và lịch sử không bị commit một phần.'},
+      {q:'CHECK amount > 0 trên posting có bảo đảm tổng D = C?',options:['Có','Không, đó là bất biến nhiều dòng','Chỉ khi 2 thread','Chỉ khi có PK'],answer:1,why:'Constraint đó kiểm tra từng dòng; cần bảo vệ tính cân bằng ở luồng ghi và/hoặc cơ chế DB phù hợp.'}
+    ],sources:[['Spring transaction annotations','https://docs.spring.io/spring-framework/reference/data-access/transaction/declarative/annotations.html'],['PostgreSQL locking','https://www.postgresql.org/docs/17/explicit-locking.html']]
+  }
+);
+
+window.FINANCE_BOOTCAMP.lessons.push(
+  {
+    id:'FB09',day:2,slot:1,title:'Locking và idempotency: một ý định chỉ ghi tiền một lần',level:'Senior',links:['D3','S3','S2'],
+    outcome:'Phân biệt ba vấn đề: kiểm soát số dư, bảo vệ retry và tránh deadlock; thiết kế key có scope và payload hash.',
+    story:'Mobile gửi lại cùng lệnh chuyển sau khi mất response. Hai request có thể chạy trên hai pod. Khóa số dư bảo vệ trừ quá tiền nhưng không tự nhận biết đây là cùng ý định.',
+    theory:[
+      ['Optimistic và pessimistic','@Version phát hiện phiên bản đã thay đổi; cần rollback và cân nhắc retry toàn use case với dữ liệu mới. SELECT FOR UPDATE giữ khóa đến kết thúc transaction; phù hợp vùng cập nhật ngắn, có timeout. Atomic conditional UPDATE kiểm tra và cập nhật một dòng trong một câu lệnh. Mỗi cách có miền áp dụng và giới hạn.'],
+      ['Key theo ý định','Phạm vi key gồm người gọi và endpoint/use case. Lưu request_hash được tính trên các trường nghiệp vụ chuẩn hóa: from, to, amount, currency. Không hash raw JSON vì thứ tự field và 100.0/100 có thể khác biểu diễn. Cùng key khác hash trả conflict.'],
+      ['Claim bằng constraint','INSERT key với UNIQUE/PK trong cùng transaction nghiệp vụ. ON CONFLICT DO NOTHING và kiểm tra affected rows để xác định bên thắng. Bên còn lại đọc kết quả đã commit. Không catch lỗi duplicate của PostgreSQL rồi tiếp tục transaction đang ở trạng thái aborted.'],
+      ['Thất bại và thời hạn','Nếu local transaction rollback, key trong cùng transaction cũng rollback, retry có thể thử lại. Kết quả đã commit phải lưu bền vững đủ thời gian retry được hỗ trợ. Nếu cần ghi nhận cả lỗi nghiệp vụ hoặc chạy async, thiết kế state machine riêng, lease/owner và cơ chế khôi phục PENDING.']
+    ],
+    examples:[{title:'V3__idempotency.sql — key gắn người gọi',kind:'SQL PostgreSQL 17 · tiếp nối FB08',lang:'sql',code:`CREATE TABLE idempotency_record (
+    owner_subject VARCHAR(120) NOT NULL,
+    operation VARCHAR(40) NOT NULL,
+    idem_key VARCHAR(120) NOT NULL,
+    request_hash CHAR(64) NOT NULL,
+    status VARCHAR(16) NOT NULL CHECK (status IN ('PENDING','COMPLETED')),
+    journal_id UUID REFERENCES journal(id),
+    PRIMARY KEY (owner_subject, operation, idem_key)
+);
+-- Claim trong cùng transaction với chuyển tiền:
+INSERT INTO idempotency_record
+ (owner_subject,operation,idem_key,request_hash,status)
+VALUES ('alice','TRANSFER','intent-001',repeat('a',64),'PENDING')
+ON CONFLICT DO NOTHING;
+-- repeat('a',64) chỉ là hash giả cho lab; không dùng trong backend thật.`,expected:'Chỉ một transaction claim được key. hash thực tế phải do server tính từ request đã chuẩn hóa.',explain:['Bên thắng ghi balance, journal, postings và đổi COMPLETED trước commit.', 'Bên thua chỉ trả lại journal khi hash khớp và trạng thái hợp lệ.']},
+    {title:'Luồng xử lý chuyển tiền có retry',kind:'Pseudocode · cần triển khai và test trong service',lang:'text',code:`BEGIN local transaction
+  INSERT claim ON CONFLICT DO NOTHING
+  nếu không claim được:
+    đọc record theo cùng owner + operation + key
+    hash khác -> CONFLICT
+    COMPLETED -> trả journal cũ
+  nếu claim được:
+    khóa account theo ID tăng dần
+    kiểm tra owner, currency và số dư
+    cập nhật balance + journal + postings
+    cập nhật claim thành COMPLETED, lưu journal_id
+COMMIT trước khi trả HTTP
+Mất response -> request lặp cùng key lấy lại kết quả cũ`,expected:'Hai request cùng key chỉ tạo một journal. Hai key khác nhau vẫn là hai ý định cần kiểm tra số dư độc lập.',explain:['Key không thay khóa số dư; khóa số dư không thay key.', 'Cùng key đang xử lý async cần chính sách 202/409 hoặc chờ hữu hạn, không chờ vô hạn.']}],
+    lab:['Chạy đồng thời 20 request cùng key và 20 request khác key trên số dư giới hạn.','Kiểm tra số journal, tổng D/C và số dư, không chỉ HTTP status.','Gửi cùng key nhưng khác amount; sau đó thử mất response và gọi lại.','Mô tả hai request chuyển chéo A→B, B→A và thứ tự khóa thống nhất.'],
+    checks:['Một key hợp lệ tạo đúng một journal đã commit.','Cùng key khác payload bị từ chối.','Không retry từng SQL riêng lẻ sau khi transaction đã abort.'],
+    senior:'Phân biệt idempotency của API, producer Kafka và consumer DB. Chúng bảo vệ những phạm vi hiệu ứng khác nhau.',
+    interview:['Retry OptimisticLockException nên bắt đầu từ đâu?','Tại sao Redis SETNX chưa đủ để chống chuyển tiền trùng bền vững?'],
+    quiz:[
+      {q:'Hai request có key khác nhau nhưng cùng tài khoản cần gì?',options:['Chỉ idempotency','Vẫn phải kiểm soát số dư đồng thời','Chỉ frontend','Không cần transaction'],answer:1,why:'Đây có thể là hai ý định thật; phải bảo vệ invariant đủ tiền.'},
+      {q:'Cùng key nhưng thay amount nên làm gì?',options:['Dùng amount mới','Từ chối conflict theo hợp đồng','Bỏ qua owner','Sinh key mới phía server âm thầm'],answer:1,why:'Key gắn với nội dung của một ý định; tái dùng cho nội dung khác là lỗi hợp đồng.'}
+    ],sources:[['PostgreSQL INSERT ON CONFLICT','https://www.postgresql.org/docs/17/sql-insert.html'],['PostgreSQL locking','https://www.postgresql.org/docs/17/explicit-locking.html']]
+  },
+  {
+    id:'FB10',day:2,slot:2,title:'Spring Security, JWT và quyền sở hữu tài khoản',level:'Middle → Senior',links:['K1','K5','F1'],
+    outcome:'Thiết kế xác thực Bearer JWT và kiểm tra ownership; phân biệt token hợp lệ với quyền thực hiện nghiệp vụ.',
+    story:'Alice đổi fromId thành tài khoản của Bob. JWT vẫn hợp lệ nhưng server phải từ chối. Chỉ kiểm tra logged-in là nguyên nhân phổ biến của BOLA/IDOR.',
+    theory:[
+      ['Authentication và authorization','Authentication xác định chủ thể; authorization xác định hành động trên tài nguyên. JWT có chữ ký hợp lệ chưa nói tài khoản thuộc người gọi. Lấy subject từ principal đã xác thực, không tin owner_subject trong JSON.'],
+      ['JWT và claim','Dùng Resource Server kiểm tra chữ ký và issuer theo cấu hình; kiểm tra thời hạn và audience mong đợi. Token ký không đồng nghĩa payload được mã hóa: không nhét thông tin nhạy cảm vào claim. Scope/role hỗ trợ kiểm tra chức năng nhưng không thay ownership.'],
+      ['Cookie và Bearer','Ví dụ chọn API stateless chỉ nhận Bearer qua Authorization, không dùng cookie tự động kèm để xác thực. Với session/cookie hoặc BFF cần phân tích CSRF riêng. CORS chỉ quy định trình duyệt được đọc response từ origin nào; không phải cơ chế xác thực API.'],
+      ['Bảo vệ dữ liệu','Không log access token, mật khẩu hoặc đầy đủ số tài khoản. Dùng HTTPS cho kênh truyền. Audit ghi actor, action, resource, outcome và traceId; lưu theo chính sách truy cập và thời hạn của tổ chức.']
+    ],
+    examples:[{title:'SecurityConfig.java — cấu hình Resource Server cho API Bearer',kind:'Trích đoạn Spring · cần starter-security và oauth2-resource-server',lang:'java',code:`@Configuration
+@EnableWebSecurity
+class SecurityConfig {
+    @Bean
+    SecurityFilterChain api(HttpSecurity http) throws Exception {
+        return http
+            // Chỉ cho API stateless Bearer; không áp dụng nguyên xi cho cookie login.
+            .csrf(csrf -> csrf.disable())
+            .sessionManagement(s -> s.sessionCreationPolicy(
+                SessionCreationPolicy.STATELESS))
+            .authorizeHttpRequests(a -> a
+                .requestMatchers("/actuator/health/liveness").permitAll()
+                .anyRequest().authenticated())
+            .oauth2ResourceServer(o -> o.jwt(Customizer.withDefaults()))
+            .build();
+    }
+}`,expected:'Request không có Bearer hợp lệ bị 401. Cần issuer-uri thật trong môi trường lab và validator audience; đoạn này chưa cấp quyền chuyển tiền.',explain:['Imports lấy từ Spring Security và Spring context; cấu hình audience bằng property hỗ trợ hoặc OAuth2TokenValidator theo phiên bản đang dùng.', 'Token hợp lệ vẫn phải qua ownership/domain check.']},
+    {title:'Ownership check trong use case',kind:'Trích đoạn service · AccountRow là DTO của bạn',lang:'java',code:`void requireOwner(String authenticatedSubject, AccountRow from) {
+    if (!from.ownerSubject().equals(authenticatedSubject))
+        throw new AccessDeniedException("Account not accessible");
+}
+// authenticatedSubject lấy từ Jwt.getSubject(), không lấy từ body.
+// Gọi trong transaction đang kiểm tra tài khoản nguồn.
+// Quy định sản phẩm riêng cho người được ủy quyền hoặc tài khoản doanh nghiệp.`,expected:'Alice không thể trừ tiền tài khoản Bob dù sửa fromId trong request.',explain:['Có thể query theo id và owner để giới hạn dữ liệu trả về.', 'Kiểm tra role chuyển tiền vẫn cần bổ sung theo chính sách.']}],
+    lab:['Dùng IdP lab hoặc JWT test support; không tạo token bằng khóa production.','Gọi API không token, token hết hạn, sai audience, token của Bob và đúng token Alice.','Viết test ownership cho fromId và API GET transfer.','Quét log thử nghiệm để bảo đảm không chứa Bearer token.'],
+    checks:['Thiếu xác thực bị 401; sai quyền bị từ chối theo hợp đồng.','Owner không được lấy từ dữ liệu người dùng tự khai.','Giải thích được khi nào cần CSRF.'],
+    senior:'Chốt mô hình trust boundary và phân quyền trước khi chọn thuật toán ký. API nội bộ vẫn cần kiểm tra quyền phù hợp.',
+    interview:['JWT hợp lệ có đủ để trừ tiền từ account bất kỳ không?','CORS có ngăn script ngoài trình duyệt gọi API không?'],
+    quiz:[
+      {q:'Nguồn xác định người gọi đáng tin trong API là gì?',options:['owner trong JSON','Principal được xác thực','Query param userId','Header bất kỳ do client gửi'],answer:1,why:'Principal do cơ chế xác thực thiết lập; các trường tự khai cần được kiểm tra.'},
+      {q:'JWT được ký thì payload có bí mật không?',options:['Luôn bí mật','Không, ký khác mã hóa','Chỉ khi dài','Có nếu Base64'],answer:1,why:'Base64URL là biểu diễn; JWS bảo vệ tính toàn vẹn/xác thực chứ không che nội dung.'}
+    ],sources:[['Spring Security JWT','https://docs.spring.io/spring-security/reference/servlet/oauth2/resource-server/jwt.html']]
+  },
+  {
+    id:'FB11',day:2,slot:3,title:'Redis: cache danh mục, giới hạn tải và lỗi nhất quán',level:'Middle → Senior',links:['D4','D5'],
+    outcome:'Áp dụng cache-aside có phạm vi rõ; hiểu TTL/invalidation và vì sao không lấy cache làm sổ tiền.',
+    story:'Tỷ giá hiển thị cũ vài giây có thể chấp nhận theo hợp đồng, nhưng tỷ giá chốt giao dịch phải có quoteId và hiệu lực rõ. Cache số dư cũ cũng không thể cấp phép chi tiền.',
+    theory:[
+      ['Cache-aside','Đọc cache, miss thì đọc DB rồi cache có TTL. Sau cập nhật thành công, vô hiệu hóa hoặc cập nhật cache theo chính sách. Giao thoa giữa read-fill và write-invalidate vẫn có thể tạo dữ liệu cũ; TTL chỉ giới hạn một phần, không tự tạo strong consistency.'],
+      ['Đối tượng phù hợp','Cache danh mục ngân hàng, cấu hình hiển thị và dữ liệu có mức stale cho phép. Chuyển tiền phải kiểm tra số dư tại nguồn dữ liệu chính thức. Quote giao dịch cần version/quoteId và trạng thái hiệu lực, không chỉ GET tỷ giá mới nhất.'],
+      ['Chống bão cache','TTL jitter giảm hết hạn đồng loạt; request coalescing/single-flight giảm nhiều request cùng tải một key. Negative cache cần TTL ngắn và thận trọng. Khi Redis lỗi, fallback có giới hạn để không đẩy toàn bộ tải vào DB.'],
+      ['Atomic Lua có phạm vi','Lua có thể gộp kiểm tra và tăng bộ đếm Redis. Trong Redis Cluster, các key của một script cần cùng hash slot. Atomic Redis không phải atomic Redis + PostgreSQL; hạn mức tiền bền vững cần cơ chế DB/đối soát phù hợp.']
+    ],
+    examples:[{title:'Cache-aside cho tên ngân hàng',kind:'Pseudocode · cần serializer, timeout và fallback hữu hạn',lang:'text',code:`GET bank:name:970xxx
+nếu hit -> trả tên đã cache
+nếu miss -> đọc bảng bank_catalog
+  nếu có -> SET key value EX (300 + jitter 0..60 giây)
+  nếu không -> negative cache ngắn theo chính sách
+khi cập nhật catalog:
+  COMMIT DB trước
+  xóa key; nếu lỗi invalidation -> retry/outbox theo nhu cầu
+Không dùng giá trị cache này để quyết định ghi sổ tiền.`,expected:'Các lần đọc sau giảm query DB. Test phải bao gồm cập nhật, key hết hạn và Redis ngừng hoạt động.',explain:['Cache stale có thể chấp nhận cho tên hiển thị theo SLA đã chốt.', 'Không log dữ liệu nhạy cảm trong cache key.']},
+    {title:'Rate limit đếm request theo cửa sổ cố định',kind:'Redis Lua · một key · minh họa hạn mức kỹ thuật',lang:'lua',code:`local current = tonumber(redis.call('GET', KEYS[1]) or '0')
+local limit = tonumber(ARGV[1])
+if current >= limit then return 0 end
+current = redis.call('INCR', KEYS[1])
+if current == 1 then
+    redis.call('EXPIRE', KEYS[1], tonumber(ARGV[2]))
+end
+return 1`,expected:'Với limit=10 và TTL=60, tối đa 10 lần được chấp nhận trong cửa sổ tính từ lần đầu. Đây không phải sliding window hay hạn mức chi tiền.',explain:['INCR và EXPIRE cùng script tránh key đếm đầu tiên bị mất TTL do tiến trình chết giữa hai lệnh.', 'Cửa sổ cố định có thể tạo burst ở biên; thuật toán cần theo yêu cầu thực.']}],
+    lab:['Chọn dữ liệu cache có mức stale cho phép và viết chính sách TTL.','Cho 50 request cùng miss một key, đo số lượt đọc DB.','Test Redis down: timeout ngắn, fallback giới hạn và metrics riêng.','Chạy script với 20 request đồng thời, limit 10; giải thích giới hạn cửa sổ.'],
+    checks:['Phân biệt cache và nguồn sự thật tiền tệ.','Đo được hit/miss và số query DB.','Không dùng bộ đếm cache làm bằng chứng duy nhất về hạn mức tiền.'],
+    senior:'Tối ưu hit rate cùng với tính đúng khi lỗi. Cache không được làm luồng chuyển tiền mất khả năng bảo vệ bất biến.',
+    interview:['Xóa cache sau commit đã loại bỏ mọi race chưa?','Atomic Lua bảo vệ được những tài nguyên nào?'],
+    quiz:[
+      {q:'Lua Redis atomic có bao phủ SQL transaction?',options:['Có','Không','Có khi nhiều pod','Có nếu dùng TTL'],answer:1,why:'Atomicity của script chỉ trong phạm vi Redis, không tự phối hợp DB khác.'},
+      {q:'Khi Redis lỗi, fallback không giới hạn có rủi ro gì?',options:['Không có','DB bị tải dồn và lỗi lan truyền','Tăng tính nhất quán tự động','Không còn timeout'],answer:1,why:'Cache thường che tải lớn; fallback cần giới hạn và quan sát.'}
+    ],sources:[['Redis scripting','https://redis.io/docs/latest/develop/programmability/eval-intro/']]
+  },
+  {
+    id:'FB12',day:2,slot:4,title:'Kafka, outbox và consumer không tạo hiệu ứng trùng',level:'Senior',links:['M2','M3'],
+    outcome:'Giải thích dual-write, thứ tự theo partition và cách cập nhật DB an toàn khi message được giao lại.',
+    story:'DB báo chuyển tiền thành công nhưng gửi Kafka thất bại; khách không nhận thông báo. Nếu gửi Kafka trước rồi DB rollback, sự kiện lại thông báo một giao dịch không tồn tại.',
+    theory:[
+      ['Kafka theo partition','Key ảnh hưởng partition; thứ tự được bảo đảm trong phạm vi partition theo mô hình ghi/đọc phù hợp, không phải thứ tự toàn topic. Consumer group phân công partition; tăng worker vượt số partition không tự tăng song song đọc trong cùng group.'],
+      ['Outbox','Ghi nghiệp vụ và outbox trong một DB transaction. Relay/CDC phát event sau đó, với cơ chế retry. Có thể gửi event thành công rồi chết trước khi đánh dấu sent, nên event vẫn có thể lặp. Outbox bảo vệ việc lưu ý định phát, không bảo đảm end-to-end chỉ một hiệu ứng trong mọi hệ thống.'],
+      ['Inbox/dedup consumer','Trong transaction consumer, INSERT event_id vào inbox bằng unique constraint; nếu mới thì cập nhật read model, nếu trùng thì không tạo hiệu ứng mới. Commit DB rồi mới xác nhận offset. Khi crash giữa hai bước, đọc lại event là bình thường.'],
+      ['Retry và thứ tự','Retry/DLT giúp cô lập lỗi cố định nhưng có thể ảnh hưởng thứ tự nghiệp vụ. Nếu update trạng thái cần version, từ chối event cũ hoặc thiết kế state transition phù hợp. Giám sát lag, tuổi outbox, DLT và số duplicate.']
+    ],
+    examples:[{title:'V4__events.sql — outbox và inbox',kind:'SQL PostgreSQL 17',lang:'sql',code:`CREATE TABLE outbox_event (
+    event_id UUID PRIMARY KEY,
+    aggregate_id BIGINT NOT NULL,
+    event_type VARCHAR(80) NOT NULL,
+    payload JSONB NOT NULL,
+    created_at TIMESTAMPTZ NOT NULL DEFAULT now(),
+    sent_at TIMESTAMPTZ
+);
+CREATE TABLE inbox_event (
+    consumer_name VARCHAR(80) NOT NULL,
+    event_id UUID NOT NULL,
+    processed_at TIMESTAMPTZ NOT NULL DEFAULT now(),
+    PRIMARY KEY (consumer_name, event_id)
+);
+-- outbox INSERT phải ở cùng transaction tạo journal.`,expected:'Một journal thành công có event tương ứng được lưu; consumer có thể nhận event đó nhiều lần nhưng dedup theo event_id.',explain:['consumer_name cho phép nhiều nhóm xử lý cùng một event mà không chặn nhau.', 'Không dùng timestamp làm eventId hoặc sinh eventId mới cho mỗi lần relay retry.']},
+    {title:'Consumer cập nhật DB',kind:'Pseudocode · side effect nằm trong cùng DB',lang:'text',code:`BEGIN DB transaction
+  INSERT inbox(consumer_name,event_id) ON CONFLICT DO NOTHING
+  nếu affected rows = 1:
+    cập nhật read_model hoặc tạo notification_job trong DB
+  nếu affected rows = 0:
+    bỏ qua hiệu ứng đã xử lý
+COMMIT DB
+ACK / commit offset
+Nếu worker gửi SMS bên ngoài: notification_job cần lifecycle riêng;
+inbox không tự làm API gửi SMS của đối tác exactly-once.`,expected:'Crash sau DB commit trước offset: nhận lại message nhưng không ghi read_model lần hai.',explain:['Không gọi SMS rồi coi việc inbox commit là bằng chứng SMS chỉ gửi một lần.', 'Producer idempotence có phạm vi riêng, không thay dedup ở DB đích.']}],
+    lab:['Bổ sung outbox vào cùng transaction FB08, dùng eventId cố định.','Giả lập relay gửi event hai lần và consumer dừng sau DB commit.','Viết kịch bản event sai schema đi DLT có reason và công cụ replay.','Trình bày key partition phù hợp, chỉ rõ vì sao không có ordering toàn cục.'],
+    checks:['Rollback nghiệp vụ đồng thời rollback outbox.','Nhận trùng event không tạo hiệu ứng DB lần hai.','Nêu được trường hợp gọi hệ thống ngoài vẫn có thể lặp.'],
+    senior:'Hỏi chính xác hiệu ứng nào cần một lần, trong datastore nào và crash ở đâu. Từ “exactly-once” luôn cần phạm vi.',
+    interview:['Outbox còn có thể phát duplicate không?','Commit offset trước DB có nguy cơ gì?'],
+    quiz:[
+      {q:'Relay chết sau send nhưng trước sent_at có thể gây gì?',options:['Không có event','Event được gửi lại','Kafka tự rollback DB','Inbox tự biến mất'],answer:1,why:'Relay chưa ghi nhận đã gửi; consumer cần chấp nhận delivery lặp.'},
+      {q:'Inbox và read_model cần nằm ở đâu để atomic?',options:['Hai DB không phối hợp','Cùng local transaction DB','Trong browser','Một Redis GET và một SQL UPDATE rời'],answer:1,why:'Nếu hai thao tác tách commit, vẫn có cửa sổ mất hoặc lặp hiệu ứng.'}
+    ],sources:[['Apache Kafka design','https://kafka.apache.org/41/design/design/']]
+  }
+);
+
+window.FINANCE_BOOTCAMP.lessons.push(
+  {
+    id:'FB13',day:2,slot:5,title:'Thanh toán ngoài: state machine, timeout và đối soát',level:'Senior',links:['M4','M5','B3','B4'],
+    outcome:'Phân biệt thất bại xác định với kết quả chưa rõ; xử lý callback trùng/muộn mà không hoàn tiền hai lần.',
+    story:'Đối tác đã nhận lệnh nhưng response bị mất. Nếu tự hoàn tiền khi timeout, khách có thể vừa được đối tác thanh toán vừa nhận lại tiền trong hệ thống.',
+    theory:[
+      ['Trạng thái rõ ràng','Mô hình đơn giản: CREATED → HELD → SUBMITTED → SUCCEEDED / REJECTED / UNKNOWN. Hold giảm số dư khả dụng nhưng chưa kết luận đã thanh toán cuối cùng. UNKNOWN cần inquiry/reconciliation, không được tự ánh xạ thành REJECTED.'],
+      ['Tách pha giao dịch','Transaction 1 ghi ý định và hold, commit; gọi đối tác với reference/idempotency key ổn định; transaction 2 ghi kết quả. Process chết giữa các bước được phục hồi bằng trạng thái bền vững và worker. Không coi in-memory Future là nguồn trạng thái chính thức.'],
+      ['Callback an toàn','Xác minh chữ ký theo đúng đặc tả đối tác trên raw body, kiểm tra giới hạn thời gian/replay, providerTxnId, amount, currency và reference. Không tin trường status hoặc IP riêng lẻ. Chuyển trạng thái có điều kiện và chống hiệu ứng trùng bằng constraint.'],
+      ['Đối soát và bù trừ','Giao dịch chưa rõ được so với nguồn đối tác có thẩm quyền, xử lý cut-off và dữ liệu đến muộn. Hoàn tiền bằng bút toán đảo có reference và idempotency riêng, không xóa journal gốc. Saga là chuỗi local transaction cùng hành động bù, không tự cung cấp isolation của một transaction chung.']
+    ],
+    examples:[{title:'TransitionDemo.java — không cho kết quả cuối bị ghi đè',kind:'Java độc lập · minh họa state transition',lang:'java',code:`public class TransitionDemo {
+    enum State { SUBMITTED, UNKNOWN, SUCCEEDED, REJECTED }
+    static State apply(State current, State incoming) {
+        if (current == State.SUCCEEDED || current == State.REJECTED) {
+            if (current == incoming) return current; // duplicate
+            throw new IllegalStateException("Conflicting final result");
+        }
+        return switch (incoming) {
+            case SUCCEEDED, REJECTED, UNKNOWN -> incoming;
+            default -> throw new IllegalArgumentException("Invalid result");
+        };
+    }
+    public static void main(String[] args) {
+        State state = apply(State.SUBMITTED, State.UNKNOWN);
+        state = apply(state, State.SUCCEEDED);
+        System.out.println(apply(state, State.SUCCEEDED));
+    }
+}`,expected:'SUCCEEDED. Kết quả cuối xung đột cần điều tra; ví dụ không tự chọn bên thắng. Backend cần atomic DB transition và ghi tiền trong cùng transaction.',explain:['Đây chỉ là hàm trạng thái, không gọi cổng thật và không verify chữ ký.', 'Bổ sung transition của sản phẩm như reversal/refund thành giao dịch riêng.']},
+    {title:'Ma trận lỗi cần thuộc khi phỏng vấn',kind:'Kịch bản và hành động · theo hợp đồng đối tác',lang:'text',code:`Đối tác từ chối rõ ràng -> REJECTED -> giải phóng hold một lần
+Read timeout / response mất -> UNKNOWN -> inquiry / đối soát
+Callback thành công hợp lệ -> SUCCEEDED -> capture một lần
+Callback lặp cùng nội dung -> trả ACK, không ghi tiền thêm
+Callback trái kết quả cuối -> giữ chứng cứ, điều tra xung đột
+Chưa gọi đối tác vì circuit breaker -> xử lý theo trạng thái đã lưu
+Không suy đoán mọi lỗi mạng đều chứng minh đối tác chưa xử lý.`,expected:'Mỗi trạng thái có owner, hạn xử lý, định danh và bước phục hồi tiếp theo.',explain:['Chỉ ACK callback sau khi đã lưu an toàn theo hợp đồng; xử lý đồng bộ hoặc durable queue tùy thiết kế.', 'Đối soát chốt kết quả dựa trên dữ liệu thẩm quyền và quy tắc nghiệp vụ.']}],
+    lab:['Vẽ sequence ba pha và đánh dấu mọi điểm process có thể chết.','Dùng fake provider/WireMock tạo success, reject và timeout sau khi đã nhận request.','Gửi callback lặp và callback xung đột; kiểm tra số journal.','Thiết kế job quét UNKNOWN có giới hạn retry, backoff và danh sách cần xử lý tay.'],
+    checks:['Timeout không bị chuyển thành thất bại chắc chắn.','Mỗi capture/release/reversal được chống trùng.','Không giữ DB lock trong lúc chờ HTTP đối tác.'],
+    senior:'Tách chính sách nghiệp vụ khỏi triệu chứng mạng. Bằng chứng request chưa được gửi, request đã được nhận và giao dịch đã được hạch toán là ba mức khác nhau.',
+    interview:['Có nên retry ngay khi read timeout?','Saga khác rollback của transaction DB ở điểm nào?'],
+    quiz:[
+      {q:'Read timeout chứng minh điều gì?',options:['Đối tác chưa xử lý','Chưa nhận được kết quả trong hạn','Đã hoàn tiền','Không cần đối soát'],answer:1,why:'Đối tác có thể đã hoàn tất nhưng response bị mất.'},
+      {q:'Sửa hạch toán sai nên làm gì?',options:['Xóa journal gốc','Tạo bút toán điều chỉnh/đảo có reference và quyền hợp lệ','Sửa log','Đặt balance về 0'],answer:1,why:'Giữ lịch sử để audit và đối soát; hành động điều chỉnh cũng cần idempotency.'}
+    ],sources:[['Kafka external effect semantics','https://kafka.apache.org/41/design/design/']]
+  },
+  {
+    id:'FB14',day:2,slot:6,title:'Kiểm thử tài chính: bất biến, đồng thời và failure injection',level:'Middle → Senior',links:['S6','A5'],
+    outcome:'Xây ma trận test có assertion nghiệp vụ; phân biệt unit test với kiểm chứng transaction/constraint thật.',
+    story:'Mock repository trả về đúng dữ liệu nên 95% coverage vẫn không phát hiện hai transaction làm mất cập nhật. Test cần quan sát bất biến trên đúng hạ tầng liên quan.',
+    theory:[
+      ['Test pyramid có mục đích','Unit test cho công thức và state transition chạy nhanh, không cần Spring. Web slice kiểm tra binding, validation, security. Integration test trên PostgreSQL thật kiểm tra constraint, transaction và isolation. End-to-end kiểm tra hợp đồng giữa các thành phần, không thay toàn bộ test nhỏ.'],
+      ['Bất biến cần assert','Tổng tiền hai tài khoản không đổi với chuyển nội bộ không phí; balance không âm theo giả định; D = C; một key chỉ có một journal; event lặp không tạo hiệu ứng thêm. HTTP 200 chỉ là một quan sát, không chứng minh dữ liệu đúng.'],
+      ['Concurrency test thật','Dùng barrier/latch để các worker bắt đầu gần nhau; mỗi request/worker có transaction riêng, không cùng persistence context. Giới hạn thread theo connection pool, thu thập exception và đặt timeout. Kiểm tra trạng thái sau khi tất cả worker đã kết thúc/commit.'],
+      ['Failure injection','Chèn lỗi sau trừ tiền trước cộng tiền; sau DB commit trước response; sau gửi Kafka trước sent_at; sau consumer DB commit trước ACK. Mỗi điểm lỗi phải có kỳ vọng: rollback, retry an toàn hoặc đối soát. Không dùng sleep cố định để hy vọng thứ tự xảy ra đúng.']
+    ],
+    examples:[{title:'FeeServiceTest.java — kiểm tra biên và kết quả',kind:'JUnit 5 · dùng FeeService FB05 và starter-test',lang:'java',code:`import java.math.BigDecimal;
+import org.junit.jupiter.api.Test;
+import static org.junit.jupiter.api.Assertions.*;
+
+class FeeServiceTest {
+    private final FeeService fees = new FeeService();
+    @Test void minimumFee() {
+        assertEquals(0, fees.quote(new BigDecimal("100"))
+            .compareTo(new BigDecimal("1000")));
+    }
+    @Test void percentageFee() {
+        assertEquals(0, fees.quote(new BigDecimal("5000000"))
+            .compareTo(new BigDecimal("5000")));
+    }
+    @Test void rejectsNegative() {
+        assertThrows(IllegalArgumentException.class,
+            () -> fees.quote(new BigDecimal("-1")));
+    }
+}`,expected:'3 test xanh khi FeeService đúng. Đặt test cùng package với FeeService và chạy mvn test.',explain:['Assertion dùng compareTo nếu chỉ kiểm tra giá trị tiền.', 'Muốn kiểm tra cả scale của hợp đồng thì assert scale riêng.']},
+    {title:'Test đồng thời — thiết kế trước khi viết code',kind:'Pseudocode integration test · PostgreSQL/Testcontainers',lang:'text',code:`seed A=100, B=0 trong DB đã commit
+khởi tạo 20 worker, mỗi worker là một request/transaction
+barrier cho bắt đầu cùng đợt; mỗi request chuyển 10 với key khác nhau
+join tất cả worker với timeout; thu kết quả và exception
+đọc lại DB bằng transaction mới:
+  success = 10; A = 0; B = 100
+  tổng = 100; mỗi journal có D = C
+chạy lại cùng 20 key: không có journal thành công mới
+test riêng 20 request cùng một key: chỉ một journal`,expected:'Kết quả nghiệp vụ được xác minh sau commit. Lỗi không đủ số dư có thể là response nghiệp vụ; lỗi hạ tầng cần phân loại riêng.',explain:['Không tạo một transaction test bao quanh mọi worker rồi kỳ vọng họ chia sẻ seed chưa commit.', 'Chạy lại test để tăng cơ hội phát hiện race nhưng không coi nhiều lần xanh là chứng minh toán học mọi interleaving.']}],
+    lab:['Chạy ba unit test và thêm biên làm tròn.','Viết integration test rollback sau lỗi posting với Testcontainers PostgreSQL 17.','Triển khai ma trận đồng thời như ví dụ; không mock repository.','Dùng failure injection kiểm tra callback trùng và consumer chạy lại.'],
+    checks:['Có assertion dữ liệu cuối sau commit.','Các worker thực sự có transaction độc lập.','Có test rollback và delivery lặp.'],
+    senior:'Một test tốt chứng minh một rủi ro cụ thể đã được kiểm soát trong điều kiện xác định. Nêu giới hạn của môi trường thử và phần chưa được bao phủ.',
+    interview:['Coverage cao có thay integration test không?','Vì sao test @Transactional có thể che lỗi xảy ra lúc commit?'],
+    quiz:[
+      {q:'Assertion nào có ý nghĩa hơn với chuyển tiền?',options:['Chỉ status 200','Balance, tổng tiền, journal và D=C sau commit','Số dòng code','Thời gian log in ra'],answer:1,why:'Cần kiểm tra hiệu ứng nghiệp vụ và tính nguyên tử của dữ liệu.'},
+      {q:'Mock repository có tái hiện khóa PostgreSQL thật không?',options:['Có','Không','Chỉ khi coverage 100%','Chỉ khi dùng Mockito'],answer:1,why:'Khóa, constraint và isolation cần được kiểm tra với DB tương ứng.'}
+    ],sources:[['Spring Boot Testcontainers','https://docs.spring.io/spring-boot/3.5/reference/testing/testcontainers.html']]
+  },
+  {
+    id:'FB15',day:2,slot:7,title:'Hiệu năng, observability, Docker và vận hành',level:'Senior',links:['D2','D5','O1','O2','O4','O5'],
+    outcome:'Điều tra API chậm theo bằng chứng; thiết kế ngân sách tài nguyên và vận hành có khả năng quan sát.',
+    story:'API chuyển tiền P99 tăng lên 5 giây trong khi CPU chỉ 30%. Có thể DB lock wait hoặc connection pool đang cạn. Tăng CPU chưa chắc tác động đến nút thắt.',
+    theory:[
+      ['Đo theo đường đi','Chốt workload, tỷ lệ đọc/ghi, concurrency, thời gian chạy, dữ liệu và độ trễ phụ thuộc. Đo throughput, error rate và p95/p99 cùng nhau. Trace tách thời gian chờ pool, SQL, lock và HTTP; log có traceId giải thích lỗi. Không lấy số trung bình để kết luận tail latency tốt.'],
+      ['SQL và dữ liệu lớn','Chọn index theo access pattern và đo EXPLAIN ANALYZE trên môi trường lab. Keyset pagination giữ cursor ổn định bằng (created_at,id). Export lớn nên stream/chunk hoặc job async. NoSQL/search dùng cho read model khi có nhu cầu cụ thể; không tự bảo đảm nhất quán với sổ tiền.'],
+      ['Ngân sách tài nguyên','Tổng connection các pod phải nằm trong năng lực DB và còn dự phòng. Heap chỉ là một phần RAM container. Queue/retry cần giới hạn để tránh khuếch đại tải khi đối tác chậm. Công thức sizing là điểm bắt đầu, phải kiểm tra bằng workload thực.'],
+      ['Triển khai và health','Docker image đóng gói ứng dụng; cấu hình/secret cấp theo môi trường. Readiness điều khiển nhận traffic, liveness phát hiện tiến trình cần restart. Không gắn liveness vào mọi phụ thuộc mạng. Graceful shutdown cần dừng nhận việc mới và hoàn tất/khôi phục công việc đang chạy.']
+    ],
+    examples:[{title:'application.yml — giá trị khởi đầu cho lab, chưa phải sizing production',kind:'Cấu hình Spring Boot · cần actuator, datasource phù hợp',lang:'yaml',code:`spring:
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+  datasource:
+    url: \${DB_URL}
+    username: \${DB_USER}
+    password: \${DB_PASSWORD}
+    hikari:
+      maximum-pool-size: 10
+      connection-timeout: 2000
+  lifecycle:
+    timeout-per-shutdown-phase: 20s
+server:
+  shutdown: graceful
+management:
+  endpoint:
+    health:
+      probes:
+        enabled: true
+  endpoints:
+    web:
+      exposure:
+        include: health,info`,expected:'Không lộ secret trong repo. Các số pool/timeout là cấu hình lab; điều chỉnh theo số pod và năng lực DB.',explain:['Chỉ expose endpoint quản trị cần thiết; metrics cần cấu hình quyền riêng khi bổ sung.', 'Giới hạn RAM container phải chừa chỗ cho metaspace, stack và native memory.']},
+    {title:'Keyset cho lịch sử chuyển tiền',kind:'SQL minh họa · bảng transfer_read_model do lab tạo',lang:'sql',code:`CREATE INDEX idx_transfer_owner_time
+ ON transfer_read_model(owner_subject,created_at DESC,id DESC);
+SELECT id,amount,status,created_at
+FROM transfer_read_model
+WHERE owner_subject = :subject
+  AND (created_at,id) < (:cursor_time,:cursor_id)
+ORDER BY created_at DESC,id DESC
+LIMIT 21;
+-- Trả tối đa 20 dòng, dòng thứ 21 chỉ để biết còn trang sau.`,expected:'Cursor gồm timestamp và ID để phân định các dòng cùng thời điểm. Trang đầu bỏ điều kiện cursor.',explain:['Không tuyên bố truy vấn luôn O(1); index seek, lọc, visibility và I/O vẫn ảnh hưởng.', 'Benchmark phải ghi số bản ghi, cache nóng/lạnh, cấu hình và error rate.']}],
+    lab:['Tạo workload có số lượng client và dữ liệu được ghi rõ; đo baseline.','Chèn độ trễ đối tác và quan sát pool, latency, error rate.','Chụp plan truy vấn trước/sau index và kiểm tra kết quả không đổi.','Thiết kế dashboard: request rate, p99, error rate, DB pool wait, lock wait, outbox age, Kafka lag.'],
+    checks:['Có số đo trước/sau trong cùng điều kiện.','Không đưa accountId hoặc transactionId vào nhãn metrics cardinality cao.','Giải thích được readiness, liveness và memory ngoài heap.'],
+    senior:'Chỉ ghi TPS hoặc tỷ lệ cải thiện vào CV khi có workload, môi trường và bằng chứng đo. Một mục tiêu SLA không phải kết quả đạt được.',
+    interview:['CPU thấp nhưng API chậm thì kiểm tra gì?','Mười pod pool 100 tạo áp lực DB thế nào?'],
+    quiz:[
+      {q:'CPU thấp và P99 cao có thể do gì?',options:['Chắc chắn GC','Chờ pool/DB lock/đối tác, cần trace xác minh','Không có lỗi','Chỉ do frontend'],answer:1,why:'Độ trễ có thể đến từ chờ tài nguyên, không chỉ tính toán CPU.'},
+      {q:'Xmx bằng memory limit container có an toàn mặc định?',options:['Có','Không, còn bộ nhớ ngoài heap','Chỉ khi Java 21','Có nếu ít request'],answer:1,why:'Process dùng cả metaspace, thread stack, direct/native memory và các phần khác.'}
+    ],sources:[['Spring Boot probes','https://docs.spring.io/spring-boot/3.5/reference/actuator/endpoints.html'],['PostgreSQL EXPLAIN','https://www.postgresql.org/docs/17/using-explain.html']]
+  },
+  {
+    id:'FB16',day:2,slot:8,title:'Capstone và phỏng vấn senior: trình bày một hệ thống có bằng chứng',level:'Senior · Tổng hợp',links:['A1','A5','A6','C1','C3','C4','C6'],
+    outcome:'Demo luồng chuyển tiền, giải thích trade-off và giới hạn; có checklist nghiệm thu thay cho tuyên bố chung chung.',
+    story:'Hội đồng hỏi: “Nếu DB commit rồi service chết trước khi trả response thì sao?” Bạn dùng flow, idempotency và kết quả test của chính mình để trả lời thay vì liệt kê công nghệ.',
+    theory:[
+      ['Chốt phạm vi','Capstone ưu tiên chuyển nội bộ một currency, không phí và không thấu chi. Chốt owner, lỗi nghiệp vụ, audit và mục tiêu tải. Bắt đầu modular monolith có transaction rõ; tách microservice khi ranh giới và nhu cầu vận hành đủ cụ thể.'],
+      ['Thiết kế và tính đúng','Account giữ số dư vận hành; journal/posting giữ lịch sử; idempotency chống lặp ý định; outbox/inbox chống mất ý định phát và lặp hiệu ứng. Với thanh toán ngoài, thêm hold/state machine và reconciliation. Trình bày crash point và recovery cho từng ranh giới.'],
+      ['Senior là lập luận','Nêu phương án, lý do chọn, đánh đổi, cách kiểm chứng và điều kiện phải thay đổi thiết kế. Ví dụ pessimistic locking giữ invariants đơn giản nhưng tranh chấp có thể tăng; optimistic giảm giữ khóa sớm nhưng retry tốn hơn khi contention cao.'],
+      ['Bằng chứng và giao tiếp','README ghi lệnh chạy, schema, API và giả định. Có test report, workload đo, log đã che dữ liệu nhạy cảm và danh sách giới hạn. Dùng STAR để kể phần mình thực hiện; khi chưa triển khai một thành phần, nói rõ đó là bản thiết kế.']
+    ],
+    examples:[{title:'Sơ đồ luồng chuyển nội bộ',kind:'Kiến trúc tham chiếu · cùng một PostgreSQL',lang:'text',code:`Client --JWT + Idempotency-Key--> API
+  -> validation + authorization
+  -> TransferService [ONE LOCAL TRANSACTION]
+       claim idempotency
+       lock accounts theo ID
+       validate và update balances
+       insert journal + postings (D = C)
+       insert outbox
+       complete idempotency
+  -> commit -> trả journalId
+Outbox relay -> Kafka -> consumer [inbox + read model transaction]
+Partner payment là luồng riêng: hold -> call -> finalize/UNKNOWN.`,expected:'Trả lời được 5 điểm crash: trước commit, sau commit trước response, sau relay send, sau consumer commit, sau partner nhận lệnh.',explain:['Không vẽ Kafka làm nơi giữ số dư chính thức trong phạm vi lab.', 'Đường đọc read model có thể trễ; API xác nhận chuyển thành công cần hợp đồng rõ.']},
+    {title:'Buổi phỏng vấn thử 45 phút',kind:'Kịch bản tự luyện trong 120 phút cuối',lang:'text',code:`0–5 phút: chốt use case và invariants
+5–12 phút: API, schema, phạm vi transaction
+12–22 phút: race, idempotency và deadlock
+22–32 phút: timeout, outbox/inbox, callback
+32–40 phút: security, test, metrics và rollout
+40–45 phút: trade-off và giới hạn
+Sau đó: 30 phút demo/test, 30 phút sửa điểm yếu,
+15 phút ghi lại câu trả lời và phần cần học tiếp.`,expected:'120 phút: 45 phỏng vấn + 30 demo + 30 sửa + 15 ghi chú. Không cộng thêm vào 32 giờ.',explain:['Dùng 35/30/40/15 như nhịp chung; riêng chặng cuối có lịch thay thế cùng tổng 120 phút.', 'Có thể ghi âm để đối chiếu diễn đạt, không cần học thuộc một bài trả lời cố định.']}],
+    lab:['Demo thành công, thiếu số dư, hai request cùng key và hai request khác key.','Demo rollback khi lỗi posting và nhận lại kết quả sau mất response.','Trình bày thiết kế thanh toán UNKNOWN, event lặp và callback muộn.','Viết README bằng chứng: đã chạy phần nào, số đo nào, thành phần nào mới là thiết kế.'],
+    checks:['Có thể mô tả và demo bất biến tổng tiền và D=C.','Có thể giải thích retry tại từng ranh giới.','Hồ sơ không nhận số liệu minh họa thành kết quả cá nhân.'],
+    senior:'Nếu chưa biết, nêu dữ liệu cần thu thập và cách kiểm chứng. Lập luận có điều kiện rõ đáng tin hơn một câu khẳng định tuyệt đối.',
+    interview:['Tại sao chưa tách thành 10 microservices?','Nếu phải hỗ trợ chuyển khác currency hoặc khác DB, thiết kế nào cần thay đổi?'],
+    quiz:[
+      {q:'Bằng chứng nào phù hợp để nói đã đạt 500 TPS?',options:['Slide đặt mục tiêu 500 TPS','Workload + môi trường + thời gian + error rate/latency đo được','Tăng số thread','Kafka có nhiều partition'],answer:1,why:'Kết quả phải được đo với điều kiện cụ thể; con số mục tiêu không phải thành tích.'},
+      {q:'Trong 32 giờ cần chứng minh điều gì trước?',options:['Đã là senior trong mọi tình huống','Hiểu nền tảng, demo invariants và giải thích giới hạn','Dùng càng nhiều công nghệ càng tốt','Không cần test nếu hiểu lý thuyết'],answer:1,why:'Mục tiêu học có thể kiểm chứng bằng sản phẩm và khả năng lập luận, không bằng nhãn trình độ.'}
+    ],sources:[['PostgreSQL transactions','https://www.postgresql.org/docs/17/tutorial-transactions.html']]
+  }
+);
+
+
+
+window.FINANCE_BOOTCAMP.lessons.sort((a,b) => a.day-b.day || a.slot-b.slot);
+
+/* Phần đọc chính: cơ chế, phân biệt khái niệm và vấn đáp lý thuyết. */
+window.FINANCE_THEORY = {
+  FB01: {
+    title: 'Nền tảng Java: kiểu dữ liệu, tham chiếu, hàm và thời gian',
+    outcome: 'Phân biệt kiểu nguyên thủy và tham chiếu, hiểu truyền tham số, exception và mô hình thời gian trong nghiệp vụ tài chính.',
+    mechanism: [
+      ['Java truyền tham số như thế nào?', 'Java luôn truyền theo giá trị. Với biến nguyên thủy, giá trị số được sao chép; với biến tham chiếu, giá trị tham chiếu được sao chép. Vì thế method có thể sửa trạng thái object được hai nơi cùng tham chiếu, nhưng việc gán tham số sang object khác không thay biến của bên gọi. Đây là lý do cần phân biệt sửa đối tượng với gán lại biến. Trong tài chính, object mutable được chia sẻ có thể làm dữ liệu thay đổi ngoài dự kiến.'],
+      ['Từ dữ liệu đầu vào đến hợp đồng của hàm', 'Một hàm có hợp đồng gồm tiền điều kiện, kết quả và cách báo lỗi. Tiền điều kiện có thể là amount dương và currency được hỗ trợ; hậu điều kiện có thể là phí không âm. Exception biểu thị hàm không thể trả kết quả bình thường theo hợp đồng. Checked exception bắt buộc bên gọi xử lý hoặc khai báo ở mức biên dịch; unchecked exception không có yêu cầu đó. Phân loại exception không thay cho quyết định nghiệp vụ và không tự xác định có nên retry.']
+    ],
+    compare: [['Primitive và reference', 'Primitive giữ giá trị kiểu cơ bản; reference định vị một object hoặc null.', 'Chọn kiểu phải bảo vệ cả độ chính xác và ngữ nghĩa như mã tài khoản có số 0 đầu.'], ['== và equals', 'Với object, == so danh tính tham chiếu; equals theo định nghĩa tương đương của lớp.', 'Hai object chứa cùng mã giao dịch có thể vẫn khác tham chiếu.'], ['LocalDate và Instant', 'LocalDate là ngày lịch; Instant là thời điểm.', 'Ngày hạch toán và thời điểm nhận lệnh là hai trường khác nhau.']],
+    oral: [['Java có truyền object bằng tham chiếu không?', 'Java truyền bản sao của giá trị tham chiếu. Sửa object có thể được bên gọi nhìn thấy; gán tham số sang object khác thì không làm đổi biến của bên gọi.'], ['Vì sao ngày nghiệp vụ khác thời điểm kỹ thuật?', 'Ngày nghiệp vụ phụ thuộc quy tắc chốt sổ, lịch và múi giờ. Một sự kiện có Instant cố định nhưng có thể thuộc ngày nghiệp vụ khác tùy quy tắc sản phẩm.']],
+    takeaways: ['Chọn kiểu theo ngữ nghĩa và miền giá trị.', 'Tách danh tính object khỏi tương đương giá trị.', 'Thời gian cần quy tắc múi giờ và ngày nghiệp vụ rõ ràng.']
+  },
+  FB02: {
+    title: 'OOP, bất biến và mô hình tiền tệ',
+    outcome: 'Hiểu encapsulation, abstraction, composition, invariant và cách biểu diễn tiền có ngữ nghĩa.',
+    mechanism: [
+      ['OOP bảo vệ quy tắc thay vì chỉ gom getter/setter', 'Encapsulation che giấu cách lưu trạng thái và chỉ cho phép thay đổi qua hành vi hợp lệ. Abstraction mô tả khả năng cần dùng mà không buộc bên gọi biết chi tiết triển khai. Polymorphism cho phép nhiều triển khai tuân theo cùng hợp đồng. Composition lắp ghép các khả năng, tránh kế thừa chỉ để tái sử dụng vài dòng code. Một tài khoản có hành vi phong tỏa hoặc ghi nợ nên tự bảo vệ quy tắc của nó thay vì để mọi bên đặt balance tùy ý.'],
+      ['Value object và entity có tiêu chí bằng nhau khác nhau', 'Entity được nhận diện bằng danh tính ổn định trong vòng đời; hai ảnh chụp của cùng tài khoản vẫn là một thực thể nghiệp vụ dù số dư khác. Value object được nhận diện bởi giá trị: amount và currency tạo nên Money. Bất biến giúp value object dễ chia sẻ và lập luận, nhưng không tự bảo vệ một chuỗi cập nhật database. Với BigDecimal, tính chính xác thập phân không loại bỏ yêu cầu chọn scale, rounding và thời điểm làm tròn.']
+    ],
+    compare: [['Entity và value object', 'Entity theo danh tính; value object theo nội dung.', 'AccountId không đổi khi balance đổi; Money đổi khi amount hoặc currency đổi.'], ['Immutability và thread safety', 'Immutable giảm rủi ro trạng thái bị sửa; thread safety còn phụ thuộc toàn bộ giao thức sử dụng.', 'Money immutable không làm phép đọc-trừ-ghi tài khoản thành nguyên tử.'], ['Scale và precision', 'Scale biểu diễn bậc thập phân; precision là số chữ số có nghĩa.', 'Phải kiểm soát cả giới hạn lưu trữ và quy tắc làm tròn.']],
+    oral: [['Tại sao BigDecimal chưa đủ để tạo mô hình tiền?', 'Nó chỉ biểu diễn một số thập phân. Currency, điều kiện làm tròn, đơn vị và giới hạn nghiệp vụ cần được đặt trong mô hình hoặc hợp đồng sản phẩm.'], ['SOLID có bắt buộc mỗi class có một interface không?', 'Không. SOLID hướng tới trách nhiệm, khả năng thay đổi và phụ thuộc rõ ràng. Interface có ích ở ranh giới cần thay thế hoặc nhiều triển khai; tạo hàng loạt interface không tự làm kiến trúc tốt.']],
+    takeaways: ['Invariant phải được giữ ở mọi lối thay đổi trạng thái.', 'Entity và value object có cách xác định tương đương khác nhau.', 'Làm tròn là quyết định nghiệp vụ có điều kiện áp dụng.']
+  },
+  FB03: {
+    title: 'Collections, thuật toán và tư duy xử lý dữ liệu',
+    outcome: 'Hiểu cấu trúc dữ liệu, hợp đồng equals/hashCode, độ phức tạp và giới hạn của Streams.',
+    mechanism: [
+      ['Vì sao HashMap thường tra cứu nhanh?', 'HashMap dùng mã băm để chọn vùng chứa rồi kiểm tra key tương đương. Hai key khác nhau có thể cùng hash; vì vậy hash không phải danh tính duy nhất. equals bằng nhau thì phải có hashCode bằng nhau; chiều ngược lại không đúng. Sửa thuộc tính tham gia hash của key sau khi lưu có thể làm tra cứu thất bại. Hiệu năng kỳ vọng O(1) còn phụ thuộc phân bố hash, tải và kích thước cấu trúc.'],
+      ['Streams mô tả phép biến đổi, không phải cơ chế transaction', 'Các intermediate operation như filter/map thường chỉ được thực thi khi có terminal operation. Stream không tự loại bỏ chi phí thuật toán hoặc cấp phát bộ nhớ. Parallel stream chia công việc nhưng làm thứ tự và side effect khó kiểm soát hơn; dùng cho gọi DB hoặc chuyển tiền có thể tạo tranh chấp và lỗi khó phục hồi. Với dữ liệu lớn, điều quyết định là lượng dữ liệu giữ trong RAM, cách chia phần và khả năng tiếp tục từ điểm dừng.']
+    ],
+    compare: [['List, Set và Map', 'List theo vị trí/thứ tự; Set theo tính duy nhất; Map theo key-value.', 'Dùng cấu trúc theo câu hỏi nghiệp vụ cần trả lời.'], ['HashMap và TreeMap', 'HashMap tra cứu kỳ vọng nhanh; TreeMap giữ thứ tự theo comparator với chi phí cây.', 'Đối soát cần thứ tự có thể chấp nhận thêm chi phí sắp xếp.'], ['Stream và vòng lặp', 'Khác cách diễn đạt; độ phức tạp vẫn do phép toán bên trong.', 'Stream ngắn hơn không mặc nhiên nhanh hơn hoặc an toàn hơn.']],
+    oral: [['Có thể dùng hashCode làm khóa giao dịch duy nhất không?', 'Không. Hash có thể va chạm. Khóa nghiệp vụ cần định nghĩa phạm vi và constraint; hashCode phục vụ cấu trúc dữ liệu trong JVM.'], ['Khi nào không nên nạp toàn bộ dữ liệu vào Map?', 'Khi số bản ghi và kích thước object vượt ngân sách RAM hoặc gây GC lớn. Khi đó cân nhắc streaming, phân bucket, sort-merge hoặc xử lý gần nguồn dữ liệu.']],
+    takeaways: ['Khóa collection cần hợp đồng tương đương ổn định.', 'Tính cả thời gian lẫn bộ nhớ của thuật toán.', 'Streams không thay tính nhất quán và quản lý side effect.']
+  },
+  FB04: {
+    title: 'JVM và Java Memory Model: bộ nhớ, đa luồng và đồng bộ',
+    outcome: 'Giải thích visibility, atomicity, happens-before và giới hạn tài nguyên khi chạy đồng thời.',
+    mechanism: [
+      ['Happens-before là quan hệ bảo đảm khả năng quan sát', 'Java Memory Model định nghĩa khi nào thay đổi của một thread được thread khác nhìn thấy. Happens-before là quan hệ thứ tự và visibility, không đơn thuần là thứ tự thời gian trên đồng hồ. Monitor unlock/lock phù hợp và volatile write/read là những cơ chế tạo quan hệ này. Nếu không có đồng bộ đúng, chương trình có thể quan sát dữ liệu cũ hoặc thứ tự khác với trực giác từ mã nguồn.'],
+      ['Atomicity, liveness và contention là ba câu hỏi khác nhau', 'Atomicity hỏi một thao tác có bị xen giữa thành trạng thái không hợp lệ không. Liveness hỏi công việc có tiếp tục được không, liên quan deadlock, starvation và livelock. Contention là mức tranh chấp cùng tài nguyên. Một giải pháp khóa có thể bảo đảm đúng nhưng chờ lâu; một vòng CAS có thể ít khóa nhưng retry nhiều. Thread pool cần ngân sách queue, concurrency và rejection để giới hạn lượng công việc tồn đọng.']
+    ],
+    compare: [['volatile và lock', 'volatile hỗ trợ visibility/thứ tự theo JMM; lock có thể bảo vệ vùng thao tác nhiều bước.', 'Kiểm tra rồi trừ số dư cần bảo vệ toàn bộ bất biến.'], ['Concurrency và parallelism', 'Concurrency quản lý nhiều việc đang tiến triển; parallelism thực thi đồng thời trên nhiều tài nguyên.', 'Nhiều thread không đồng nghĩa nhiều CPU hữu ích hơn.'], ['Heap và process memory', 'Heap là một phần; process còn stack, metaspace và native memory.', 'Giới hạn container phải tính tổng ngân sách bộ nhớ.']],
+    oral: [['Tại sao tăng số thread có thể làm hệ thống chậm?', 'Nó có thể tăng context switching, queue, connection wait và lock contention. Tác vụ chờ tài nguyên hữu hạn không được giải quyết bằng tăng bên chờ vô hạn.'], ['GC xử lý được memory leak không?', 'GC thu hồi object không còn reachable. Nếu ứng dụng vẫn giữ tham chiếu ngoài ý muốn, object còn reachable và không được thu hồi.']],
+    takeaways: ['Visibility không thay atomicity.', 'Tính đúng, khả năng tiến triển và hiệu năng cần được đánh giá riêng.', 'Khóa JVM không bảo vệ nhiều instance truy cập cùng database.']
+  },
+  FB05: {
+    title: 'Spring Framework và Spring Boot: IoC, DI, bean và proxy',
+    outcome: 'Hiểu container tạo và liên kết object ra sao, auto-configuration hoạt động theo điều kiện và AOP can thiệp ở đâu.',
+    mechanism: [
+      ['Vòng đời bean ở mức khái niệm', 'Container đọc định nghĩa bean, tạo instance, giải quyết dependency rồi chạy các bước khởi tạo và xử lý mở rộng. BeanPostProcessor có thể can thiệp trước/sau khởi tạo và trả về proxy thay vì object ban đầu. Khi container đóng, các bean đủ điều kiện nhận callback hủy. Vì vậy object do new bên ngoài tạo không tự có lifecycle, injection hoặc advice chỉ vì class mang annotation.'],
+      ['Proxy là ranh giới của nhiều annotation', 'Trong mô hình proxy thông thường, bên gọi giữ tham chiếu proxy; proxy thực thi advice rồi mới ủy quyền tới target. Lời gọi target gọi nội bộ method của chính nó không đi lại qua proxy. Đây là nền tảng để hiểu self-invocation của transaction, async hoặc caching khi dùng proxy. Scope singleton chỉ quy định vòng đời instance trong container, không tự bảo vệ field mutable trước nhiều request.']
+    ],
+    compare: [['IoC và DI', 'IoC là đảo quyền điều khiển việc tạo/liên kết; DI là cách cung cấp dependency từ bên ngoài.', 'Use case có thể phụ thuộc abstraction thay vì tự tạo client đối tác.'], ['Spring và Spring Boot', 'Framework cung cấp nền tảng; Boot tổ chức cấu hình và khởi chạy thuận tiện hơn.', 'Boot giảm cấu hình lặp nhưng không quyết định nghiệp vụ.'], ['Singleton và stateless', 'Singleton là scope; stateless là đặc điểm thiết kế.', 'Một singleton vẫn có thể chứa trạng thái không an toàn nếu lưu dữ liệu request vào field.']],
+    oral: [['Auto-configuration có ghi đè mọi bean tự viết không?', 'Không. Nó được kích hoạt theo điều kiện, nhiều cấu hình lùi lại khi đã có bean phù hợp. Cần xem condition report và cấu hình cụ thể thay vì coi Boot là hộp đen.'], ['Vì sao constructor injection được ưu tiên?', 'Nó làm dependency bắt buộc hiển thị rõ, hỗ trợ field final và cho phép tạo đối tượng trong test mà không cần container.']],
+    takeaways: ['Hiểu container trước khi ghi nhớ annotation.', 'Nhiều hành vi AOP phụ thuộc đường gọi đi qua proxy.', 'Scope bean không tự bảo đảm an toàn đa luồng.']
+  },
+  FB06: {
+    title: 'REST và hợp đồng API: tài nguyên, trạng thái và lỗi',
+    outcome: 'Hiểu semantics của HTTP, validation, authorization, idempotency và hợp đồng lỗi.',
+    mechanism: [
+      ['Tài nguyên và hành động có hiệu ứng', 'REST sử dụng tài nguyên được định danh và phương thức HTTP có ngữ nghĩa thống nhất. GET được thiết kế để đọc mà không yêu cầu thay đổi trạng thái nghiệp vụ. Idempotent nghĩa nhiều yêu cầu tương đương có hiệu ứng dự định như một yêu cầu, không bắt buộc byte response giống nhau. POST không mặc nhiên idempotent nhưng API có thể xây cơ chế key. Một giao dịch tài chính cũng là tài nguyên để tra trạng thái sau khi response bị mất.'],
+      ['Biên hệ thống cần hợp đồng ổn định', 'DTO tách cấu trúc truyền tải khỏi entity và domain. Validation hình dạng phải diễn ra trước xử lý sâu, nhưng bất biến miền và quyền vẫn cần kiểm tra trong use case. Mã lỗi ổn định giúp client xử lý mà không parse câu mô tả. Versioning, thời hạn giữ key, timeout, pagination và ý nghĩa trạng thái PENDING là phần của hợp đồng, không phải chi tiết frontend tự suy đoán.']
+    ],
+    compare: [['401 và 403', '401 liên quan xác thực thiếu/không hợp lệ; 403 là từ chối quyền theo chính sách.', 'Token có chữ ký đúng vẫn có thể bị từ chối truy cập một tài khoản.'], ['201 và 202', '201 báo tài nguyên đã tạo; 202 báo đã nhận xử lý, chưa khẳng định hoàn tất.', 'Không hiển thị tiền đã đến chỉ từ trạng thái tiếp nhận.'], ['Validation và invariant', 'Validation kiểm tra dữ liệu đầu vào; invariant phải đúng trong mọi chuyển trạng thái hợp lệ.', 'Job nội bộ và consumer cũng cần bảo vệ quy tắc dù không qua HTTP.']],
+    oral: [['Vì sao không trả 200 cho mọi lỗi nghiệp vụ?', 'Nó làm ngữ nghĩa HTTP, quan sát lỗi và xử lý client khó nhất quán. Nên chốt status và mã lỗi theo hợp đồng thay vì buộc mọi bên diễn giải một chuỗi text.'], ['DTO có phải là domain object không?', 'Không nhất thiết. DTO mô tả biên trao đổi dữ liệu; domain object thể hiện khái niệm và quy tắc nghiệp vụ. Một request hợp lệ cú pháp chưa đủ để tạo thay đổi nghiệp vụ hợp lệ.']],
+    takeaways: ['HTTP status và trạng thái giao dịch giải quyết hai tầng khác nhau.', 'Idempotency là hợp đồng về hiệu ứng.', 'Lỗi, retry và tra cứu kết quả cần được thiết kế từ đầu.']
+  },
+  FB07: {
+    title: 'Database và ORM: mô hình dữ liệu, JPA và truy vấn',
+    outcome: 'Hiểu database constraints, persistence context, dirty checking, flush, lazy loading và chiến lược truy vấn.',
+    mechanism: [
+      ['ORM quản lý object trong một ngữ cảnh', 'Persistence context giữ các entity đang được quản lý và hỗ trợ nhận diện cùng một entity theo khóa. Dirty checking so thay đổi trạng thái để tạo thao tác ghi khi flush. Flush có thể xảy ra trước commit hoặc trước một số query tùy chế độ; nó không tự làm transaction thành công. Entity detached không còn được theo dõi như managed entity. Hiểu vòng đời này giúp tránh kỳ vọng một thay đổi trong object bất kỳ sẽ tự được lưu.'],
+      ['Tải dữ liệu là quyết định thiết kế', 'LAZY trì hoãn tải quan hệ, không bảo đảm ít query. EAGER yêu cầu quan hệ được nạp, không bảo đảm mọi thứ trong một join. N+1 xuất phát từ mẫu truy cập dữ liệu lặp qua các quan hệ. Projection, fetch join, entity graph và truy vấn theo hai bước có đánh đổi về số query, lượng dữ liệu và phân trang. Quan sát SQL thực tế quan trọng hơn suy luận chỉ từ annotation.']
+    ],
+    compare: [['Managed và detached', 'Managed được context theo dõi; detached nằm ngoài context quản lý đó.', 'Chỉnh detached object không đồng nghĩa DB được cập nhật.'], ['Flush và commit', 'Flush gửi thay đổi SQL; commit kết thúc transaction thành công.', 'Constraint có thể lỗi lúc flush hoặc commit tùy loại và cấu hình.'], ['Constraint và index', 'Constraint bảo vệ tính hợp lệ; index hỗ trợ truy cập và một số ràng buộc.', 'Thêm index không thay được quy tắc số tiền hoặc tham chiếu hợp lệ.']],
+    oral: [['Tại sao không trả entity thẳng ra API?', 'Nó làm hợp đồng API phụ thuộc mapping, dễ lộ field nội bộ và kích hoạt tải lazy ngoài dự kiến. DTO cho phép kiểm soát dữ liệu và cách truy vấn.'], ['Lazy có tránh được N+1 không?', 'Không. Khi lần lượt truy cập quan hệ lazy của từng entity, ứng dụng vẫn có thể phát sinh một query cho mỗi phần tử.']],
+    takeaways: ['Phân biệt vòng đời entity với transaction.', 'Chọn fetch strategy theo access pattern.', 'DB constraint bảo vệ nhiều đường ghi dữ liệu.']
+  },
+  FB08: {
+    title: 'ACID, Spring Transaction và nguyên lý sổ kép',
+    outcome: 'Giải thích atomicity, isolation, durability, propagation và cân bằng chứng từ trong một database.',
+    mechanism: [
+      ['Bốn thuộc tính ACID không đồng nghĩa nhau', 'Atomicity giữ toàn bộ transaction cùng thành công hoặc cùng hủy. Consistency nói transaction hợp lệ đưa hệ thống giữa các trạng thái thỏa invariant; database không tự biết mọi quy tắc nghiệp vụ. Isolation quy định ảnh hưởng của các transaction đồng thời; mức mạnh hơn có thể thêm chờ hoặc lỗi cần retry. Durability liên quan khả năng giữ dữ liệu đã commit theo cấu hình lưu trữ và mô hình lỗi được hỗ trợ. ACID không tự bao phủ HTTP hoặc nhiều datastore.'],
+      ['Propagation và ranh giới công việc', 'REQUIRED thường tham gia transaction hiện có hoặc tạo mới nếu chưa có. REQUIRES_NEW tạm ngưng ngữ cảnh transaction ngoài và tạo transaction độc lập; nó có thể cần thêm connection và commit riêng dù bên ngoài rollback. readOnly chủ yếu là thông tin/tối ưu theo transaction manager và database, không phải quy tắc bảo mật cấm mọi ghi ở mọi môi trường. Chọn ranh giới theo tính nguyên tử nghiệp vụ, không theo số method trong service.']
+    ],
+    compare: [['Atomicity và isolation', 'Atomicity xử lý thành công từng phần; isolation xử lý tương tác đồng thời.', 'Một transaction nguyên tử vẫn có thể mắc lỗi nghiệp vụ do tranh chấp nếu giao thức chưa đủ.'], ['Số dư và sổ cái', 'Số dư phản ánh trạng thái; postings lưu lịch sử dịch chuyển.', 'Cần giữ nhất quán và có đường đối soát giữa hai biểu diễn.'], ['Local transaction và distributed workflow', 'Local bao phủ tài nguyên do transaction manager phối hợp; workflow phân tán có nhiều ranh giới commit.', 'Không đặt annotation rồi giả định HTTP đối tác cùng rollback.']],
+    oral: [['@Transactional có tự bảo vệ số dư trước mọi race không?', 'Không. Nó tạo ranh giới giao dịch theo cấu hình; vẫn cần isolation, khóa hoặc cập nhật có điều kiện phù hợp với bất biến.'], ['Vì sao chứng từ cần tổng Nợ bằng tổng Có?', 'Đó là nguyên tắc cân bằng của sổ kép theo cùng đơn vị tiền, giúp kiểm tra nguồn và đích của giá trị. Nó không tự chứng minh tài khoản nhận hoặc amount là đúng nghiệp vụ.']],
+    takeaways: ['ACID là nhiều bảo đảm khác nhau với phạm vi cụ thể.', 'Propagation thay đổi ranh giới commit và nhu cầu tài nguyên.', 'Sổ kép giúp kiểm tra cân bằng nhưng vẫn cần authorization và validation.']
+  }
+};
+
+Object.assign(window.FINANCE_THEORY, {
+  FB09: {
+    title: 'Isolation, locking, deadlock và idempotency',
+    outcome: 'Phân biệt lỗi tranh chấp dữ liệu với delivery lặp và chọn cơ chế bảo vệ đúng phạm vi.',
+    mechanism: [
+      ['Snapshot không thay khóa ghi', 'MVCC cho phép truy cập các phiên bản dữ liệu theo quy tắc của isolation level. Việc một SELECT nhìn thấy trạng thái hợp lệ không bảo đảm trạng thái đó còn đúng khi ghi. Lost update, non-repeatable read và write skew là các hiện tượng khác nhau. Không dùng một mô tả chung “có transaction nên an toàn” cho mọi chuỗi đọc-kiểm tra-ghi. Cần xác định invariant nằm trên một dòng hay nhiều dòng và kiểm tra các interleaving có thể xảy ra.'],
+      ['Idempotency là định nghĩa về ý định và hiệu ứng', 'Khóa DB điều phối truy cập nhưng không nhận diện hai request có phải cùng ý định. Idempotency key cần phạm vi, định danh payload chuẩn hóa, trạng thái và thời hạn lưu. Bên thắng claim key phải lưu kết quả cùng hiệu ứng nghiệp vụ ở ranh giới nguyên tử phù hợp. Nếu kết quả đã commit nhưng response mất, request lặp đọc lại kết quả. Khi có tác động bên ngoài, phải xác định đối tác có hỗ trợ cùng key và kết quả tra cứu hay không.']
+    ],
+    compare: [['Optimistic và pessimistic', 'Optimistic phát hiện xung đột qua version; pessimistic giữ khóa để điều phối.', 'Lựa chọn phụ thuộc contention, chi phí retry và thời gian giữ tài nguyên.'], ['Deadlock và chờ khóa', 'Chờ có thể kết thúc khi bên giữ nhả khóa; deadlock tạo vòng phụ thuộc không tự tiến.', 'Thứ tự khóa thống nhất giảm một lớp deadlock nhưng không loại mọi nguyên nhân.'], ['Locking và idempotency', 'Locking bảo vệ truy cập đồng thời; idempotency bảo vệ hiệu ứng lặp của cùng ý định.', 'Chuyển tiền thường cần cả hai.']],
+    oral: [['Tại sao optimistic locking cần retry toàn use case?', 'Vì quyết định nghiệp vụ được tính trên dữ liệu cũ. Cần transaction mới, đọc lại và kiểm tra lại điều kiện thay vì chỉ gửi lại một UPDATE với thông tin đã hết hiệu lực.'], ['Serializable có nghĩa không thể có lỗi?', 'Không. Database có thể từ chối transaction để giữ lịch thực thi tương đương tuần tự. Ứng dụng phải xử lý lỗi serialization và retry phù hợp.']],
+    takeaways: ['Xác định invariant trước khi chọn khóa.', 'Retry cần dữ liệu và ranh giới transaction mới khi thích hợp.', 'Cùng request và cùng ý định nghiệp vụ không luôn là một khái niệm.']
+  },
+  FB10: {
+    title: 'Bảo mật Spring: danh tính, quyền và trust boundary',
+    outcome: 'Hiểu authentication, authorization, JWT, ownership, CSRF và CORS trong API tài chính.',
+    mechanism: [
+      ['Chuỗi xác thực không kết thúc ở việc giải mã token', 'Bearer token là thông tin chứng thực mà người có thể xuất trình token có thể sử dụng theo chính sách. Resource Server phải xác minh token với thuật toán và khóa được tin cậy, cùng issuer, thời hạn và audience dự kiến. Đọc được JSON của JWT không phải đã xác thực. Sau bước xác thực, subject và authorities được đưa vào ngữ cảnh bảo mật để các lớp phía sau kiểm tra quyền.'],
+      ['Quyền chức năng và quyền trên tài nguyên', 'Role/scope cho phép một loại hành động nhưng chưa chứng minh người dùng có quyền với account cụ thể. Ownership, ủy quyền doanh nghiệp, hạn mức, trạng thái phong tỏa và yêu cầu phê duyệt có thể cùng tham gia quyết định. Trust boundary xác định dữ liệu nào đã được kiểm chứng và ai được phép tạo nó. API nội bộ cũng có ranh giới tin cậy, đặc biệt khi nhiều service hoặc đối tác cùng tham gia.']
+    ],
+    compare: [['Authentication và authorization', 'Một bên xác định ai; một bên quyết định được làm gì trên tài nguyên nào.', 'Đăng nhập đúng chưa đủ quyền chuyển tiền từ account bất kỳ.'], ['JWS và mã hóa', 'Chữ ký bảo vệ tính toàn vẹn/xác thực theo mô hình khóa; mã hóa bảo vệ bí mật nội dung.', 'Không đặt dữ liệu nhạy cảm vào JWT chỉ vì token được ký.'], ['CSRF và CORS', 'CSRF liên quan việc trình duyệt gửi quyền xác thực tự động; CORS điều khiển đọc response khác origin.', 'Cấu hình CORS không thay xác thực hay phân quyền.']],
+    oral: [['Vì sao xác minh chữ ký JWT chưa đủ?', 'Cần kiểm tra token dành cho hệ thống nào, ai phát hành, thời hạn và chính sách claim; sau đó còn quyền thao tác tài nguyên và điều kiện nghiệp vụ.'], ['Có nên tắt CSRF cho mọi REST API?', 'Không theo tên gọi REST. Cần xem cách truyền credential: cookie/session tự động được gửi khác với API Bearer stateless. Quyết định dựa trên mô hình xác thực và đường tấn công.']],
+    takeaways: ['Token hợp lệ và giao dịch được phép là hai bước.', 'Dữ liệu client tự khai không trở thành danh tính đáng tin.', 'Bảo mật cần nhìn xuyên qua nhiều lớp và ranh giới.']
+  },
+  FB11: {
+    title: 'Cache và Redis: nhất quán, độ mới và giới hạn tải',
+    outcome: 'Hiểu cache-aside, invalidation, stampede và giới hạn atomicity của Redis.',
+    mechanism: [
+      ['Cache tạo thêm một bản sao cần đồng bộ', 'Khi cùng dữ liệu tồn tại ở DB và cache, ứng dụng cần chính sách độ mới và thứ tự cập nhật. Cache-aside tách đọc cache khỏi truy vấn nguồn; invalidation sau commit giảm một số lỗi nhưng vẫn có race với request đang đọc và nạp lại dữ liệu cũ. TTL là tuổi của key chứ không phải chứng minh dữ liệu khớp DB. Muốn bảo đảm mạnh hơn cần version, giao thức cập nhật hoặc chọn không cache quyết định quan trọng.'],
+      ['Giảm tải bình thường phải đi cùng kiểm soát khi lỗi', 'Stampede xảy ra khi nhiều request cùng miss và kéo tải xuống nguồn. Avalanche là nhiều key cùng hết hạn hoặc cache gián đoạn lớn. Penetration thường chỉ truy vấn liên tục dữ liệu không có. TTL jitter, single-flight và negative cache giải quyết các phần khác nhau. Khi Redis mất khả dụng, fallback không giới hạn có thể làm DB sập theo, nên cần timeout, bulkhead và chính sách suy giảm dịch vụ.']
+    ],
+    compare: [['TTL và consistency', 'TTL quy định hết hạn key; consistency quy định quan hệ giữa các bản sao.', 'Key còn hạn vẫn có thể chứa số dư cũ.'], ['Cache và source of truth', 'Cache là bản sao phục vụ truy cập; nguồn chính thức là căn cứ cập nhật và khôi phục.', 'Không cấp phép chi tiền chỉ từ số dư cache.'], ['Lua và distributed transaction', 'Lua gộp thao tác trong Redis; không tự phối hợp commit cùng SQL.', 'Hạn mức tiền tệ bền vững cần ranh giới nhất quán rõ.']],
+    oral: [['Cache hit rate cao có đủ đánh giá thành công không?', 'Không. Cần cả độ mới, tính đúng khi invalidation lỗi, tải fallback và latency. Tỷ lệ hit cao với dữ liệu sai vẫn gây lỗi nghiệp vụ.'], ['Redis lock có thay constraint DB không?', 'Không mặc nhiên. Lock có lease, lỗi mạng và failover; DB vẫn cần bảo vệ invariant phù hợp ở nơi ghi dữ liệu chính thức.']],
+    takeaways: ['Cache luôn có mô hình độ mới và lỗi.', 'Chọn giải pháp theo từng kiểu cache failure.', 'Atomic một hệ thống không nghĩa atomic qua hai hệ thống.']
+  },
+  FB12: {
+    title: 'Messaging và Kafka: ordering, delivery và hiệu ứng',
+    outcome: 'Hiểu partition, consumer group, offset, outbox/inbox và phạm vi exactly-once.',
+    mechanism: [
+      ['Offset là vị trí đọc, không phải bằng chứng nghiệp vụ đã hoàn tất', 'Consumer đọc record rồi thực hiện công việc và cập nhật vị trí theo cơ chế được cấu hình. Nếu vị trí được xác nhận trước hiệu ứng, crash có thể làm bỏ sót công việc; nếu hiệu ứng thành công trước xác nhận, crash có thể làm công việc chạy lại. Đó là lý do delivery semantics phải được nối với transaction của nơi tạo hiệu ứng. Khả năng Kafka xử lý transaction trong phạm vi của nó không tự biến DB hoặc HTTP ngoài Kafka thành cùng transaction.'],
+      ['Outbox và inbox nối các ranh giới commit', 'Outbox lưu ý định phát sự kiện cùng thay đổi nghiệp vụ. Relay/CDC chuyển ý định ra broker và có thể phát lặp. Inbox lưu việc consumer đã xử lý event trong cùng transaction với hiệu ứng DB để chống lặp ở đích đó. Nếu consumer gọi nhà cung cấp SMS hoặc thanh toán ngoài, một ranh giới mới xuất hiện và cần cơ chế riêng. Mỗi thành phần giải quyết một cửa sổ lỗi cụ thể, không phải bảo đảm toàn cục miễn phí.']
+    ],
+    compare: [['Partition và topic', 'Topic gồm các partition; thứ tự được xét trong phạm vi partition phù hợp.', 'Không giả định mọi sự kiện của cả hệ thống có thứ tự toàn cục.'], ['At-most-once và at-least-once', 'Một bên chấp nhận nguy cơ bỏ sót; một bên chấp nhận delivery lặp.', 'Chọn cùng chiến lược dedup và phục hồi theo tác động tiền tệ.'], ['Producer idempotence và consumer dedup', 'Một bên bảo vệ phạm vi ghi producer/broker; một bên bảo vệ hiệu ứng nghiệp vụ ở đích.', 'Bật producer idempotence chưa chống mọi cập nhật DB trùng.']],
+    oral: [['Tăng consumer có luôn tăng tốc không?', 'Không. Trong một group, partition giới hạn phân công đọc đồng thời; còn tốc độ phụ thuộc DB, I/O và contention. Worker quá nhiều có thể đẩy nghẽn sang hệ thống đích.'], ['Tại sao DLT không tự giải quyết lỗi nghiệp vụ?', 'DLT cô lập message để hệ thống tiếp tục theo chính sách. Vẫn cần người/công cụ phân tích, sửa nguyên nhân, kiểm soát thứ tự và replay an toàn.']],
+    takeaways: ['Delivery và hiệu ứng nghiệp vụ phải được phân tích cùng nhau.', 'Outbox vẫn có thể phát lặp.', 'Exactly-once cần nói rõ phạm vi và mô hình lỗi.']
+  },
+  FB13: {
+    title: 'Hệ phân tán: timeout, saga, state machine và đối soát',
+    outcome: 'Hiểu kết quả chưa rõ, giao dịch bù và cách trạng thái bền vững hỗ trợ phục hồi.',
+    mechanism: [
+      ['Không có response không đồng nghĩa không có hiệu ứng', 'Trong gọi mạng, bên nhận có thể đã xử lý rồi response bị mất, hoặc request chưa đến, hoặc xử lý vẫn đang diễn ra. Bên gọi chỉ biết hết hạn chờ của mình. Vì vậy cần phân biệt thất bại xác định và chưa rõ kết quả. Một trạng thái UNKNOWN bền vững cho phép tra cứu và đối soát về sau, thay vì biến suy đoán mạng thành hoàn tiền có hiệu ứng tài chính.'],
+      ['Saga không phải rollback thời gian', 'Saga gồm các local transaction và hành động bù theo nghiệp vụ. Khi bù, những bên khác có thể đã quan sát trạng thái trung gian; một số hiệu ứng ngoài hệ thống không thể xóa như chưa từng xảy ra. State machine giới hạn các chuyển trạng thái hợp lệ và hành động kèm theo. Hold/semantic lock giúp bảo vệ ý nghĩa nghiệp vụ trong lúc chờ, còn đối soát giải quyết khoảng trống giữa các nguồn kết quả.']
+    ],
+    compare: [['Timeout và rejection', 'Timeout là thiếu kết quả trong hạn; rejection là kết quả từ chối đã được xác định theo hợp đồng.', 'Hai trường hợp có chính sách retry/hoàn tiền khác nhau.'], ['Rollback và compensation', 'Rollback hủy local transaction chưa hoàn tất; compensation tạo hành động mới để bù.', 'Bù tiền cần audit, reference và chống thực hiện hai lần.'], ['Callback và reconciliation', 'Callback đẩy thông báo; reconciliation chủ động đối chiếu các nguồn theo chính sách.', 'Mất callback vẫn cần đường khôi phục kết quả.']],
+    oral: [['Vì sao cần state machine thay một cờ success?', 'Một cờ không biểu diễn được đang gửi, chưa rõ kết quả, từ chối, thành công và bù trừ. State machine thể hiện chuyển đổi hợp lệ, trách nhiệm và hành động phục hồi.'], ['Retry cần những điều kiện nào?', 'Cần phân loại lỗi, giới hạn số lần/thời gian, backoff và jitter phù hợp, cùng bảo vệ idempotency. Retry một thao tác có thể đã thành công mà thiếu chống trùng có thể tạo hiệu ứng thêm.']],
+    takeaways: ['Timeout là sự thiếu thông tin.', 'Bù trừ là nghiệp vụ mới có điều kiện.', 'Mọi trạng thái chờ cần owner và đường giải quyết tiếp.']
+  },
+  FB14: {
+    title: 'Lý thuyết kiểm thử: độ tin cậy, bất biến và bằng chứng',
+    outcome: 'Hiểu mỗi tầng test chứng minh điều gì và cách lựa chọn kịch bản theo rủi ro tài chính.',
+    mechanism: [
+      ['Kiểm thử là lập luận trên quan sát có giới hạn', 'Test đặt hệ thống vào điều kiện xác định rồi so kết quả với kỳ vọng. Một test xanh không chứng minh mọi interleaving, dữ liệu và sự cố đều đúng. Unit test cô lập quy tắc; integration test xem tương tác thật như constraint và isolation; end-to-end nhìn xuyên các thành phần nhưng chậm và khó khoanh vùng hơn. Chọn tầng theo rủi ro muốn kiểm chứng thay vì một tỷ lệ cứng áp dụng cho mọi dự án.'],
+      ['Bất biến tốt hơn kiểm tra bề mặt', 'Trong chuyển nội bộ không phí, tổng tiền không đổi là invariant; một ý định chỉ tạo một journal là invariant khác. Response thành công không thay kiểm tra dữ liệu đã commit. Với concurrency, phải biết giao dịch có thực sự chồng lấn và seed đã nhìn thấy chưa. Failure injection tập trung vào điểm có thể commit một phần hoặc mất phản hồi, từ đó xác định kết quả phải rollback, retry an toàn hay chuyển đối soát.']
+    ],
+    compare: [['Coverage và correctness', 'Coverage cho biết mã đã chạy qua; correctness phụ thuộc kỳ vọng và kịch bản.', 'Nhiều dòng được chạy vẫn có thể thiếu assertion về tiền.'], ['Mock và thành phần thật', 'Mock kiểm soát dependency theo giả lập; thành phần thật có semantics riêng.', 'Không dùng mock để kết luận về row lock của PostgreSQL.'], ['Happy path và failure path', 'Một bên xử lý điều kiện thuận lợi; một bên kiểm tra lỗi, trùng và phục hồi.', 'Hệ tài chính cần hiểu chuyện gì xảy ra khi kết quả chưa rõ.']],
+    oral: [['Tại sao không chỉ viết end-to-end test?', 'Nó tốn thời gian, phụ thuộc nhiều thành phần và khó chẩn đoán. Quy tắc nhỏ nên được kiểm tra gần nơi định nghĩa; các ranh giới quan trọng cần test tích hợp và một số luồng xuyên hệ thống.'], ['Bất biến có thay mọi test chi tiết không?', 'Không. Invariant tổng tiền có thể vẫn đúng khi chuyển nhầm người. Cần kết hợp tính cân bằng với ownership, amount, trạng thái và hợp đồng API.']],
+    takeaways: ['Nêu rõ rủi ro mỗi test muốn kiểm chứng.', 'Không đồng nhất coverage với an toàn nghiệp vụ.', 'Tổng tiền đúng chưa chứng minh giao dịch đúng người.']
+  },
+  FB15: {
+    title: 'Hiệu năng và vận hành: latency, capacity và observability',
+    outcome: 'Phân biệt triệu chứng và nút thắt, hiểu tail latency, ngân sách tài nguyên và chính sách health.',
+    mechanism: [
+      ['Latency không chỉ là thời gian CPU', 'Độ trễ đầu cuối gồm thực thi và thời gian chờ queue, connection, lock hoặc đối tác. Khi tài nguyên gần bão hòa, thời gian chờ có thể tăng mạnh dù mỗi thao tác riêng chưa chậm nhiều. Throughput, concurrency và latency có quan hệ nhưng chỉ suy luận trong điều kiện workload và trạng thái hệ thống rõ. Pool lớn hơn có thể tăng tranh chấp thay vì tăng năng lực phục vụ.'],
+      ['Observability hỗ trợ điều tra, không chỉ hiển thị dashboard', 'Metrics tổng hợp phát hiện xu hướng và mức độ; tracing nối các bước của một request; logs giải thích sự kiện cụ thể. Cardinality cao trong metric labels làm tăng chuỗi dữ liệu và chi phí. Phân vị p99 giúp nhìn tail nhưng cần đủ mẫu, cửa sổ và cách tổng hợp phù hợp. Readiness, liveness và graceful shutdown giải quyết những giai đoạn vòng đời khác nhau, không phải cùng một health check.']
+    ],
+    compare: [['Throughput và latency', 'Throughput là số công việc xử lý theo thời gian; latency là thời gian của một công việc.', 'Tăng throughput nhưng p99 và lỗi xấu đi có thể không đạt mục tiêu.'], ['SLI, SLO và SLA', 'SLI là chỉ số đo; SLO là mục tiêu; SLA là cam kết với điều khoản cụ thể.', 'Không biến một con số mong muốn thành kết quả đã đạt.'], ['Readiness và liveness', 'Readiness hỏi có nên nhận traffic; liveness hỏi có cần restart tiến trình.', 'Đối tác chậm không nên gây restart hàng loạt nếu restart không sửa được nguyên nhân.']],
+    oral: [['CPU thấp có chứng minh ứng dụng còn nhiều công suất không?', 'Không. Ứng dụng có thể đang chờ DB, lock hoặc mạng. Phải nhìn cả queue, pool wait, latency từng bước và lỗi để xác định nút thắt.'], ['Vì sao không đưa transactionId vào nhãn Prometheus?', 'Mỗi giá trị mới có thể tạo thêm time series, làm cardinality tăng rất lớn. ID truy vết phù hợp hơn trong logs/traces đã kiểm soát dữ liệu nhạy cảm.']],
+    takeaways: ['Đo workload và cả chất lượng đáp ứng.', 'Tối ưu nút thắt được xác định bằng bằng chứng.', 'Quản lý tài nguyên và lỗi khi quá tải là phần của thiết kế.']
+  },
+  FB16: {
+    title: 'Tổng hợp kiến trúc và cách lập luận ở mức senior',
+    outcome: 'Kết nối invariant, transaction, security và recovery; giải thích phương án cùng điều kiện và đánh đổi.',
+    mechanism: [
+      ['Đi từ yêu cầu đến ranh giới nhất quán', 'Bắt đầu bằng ai được làm gì, tiền được biểu diễn thế nào, điều gì phải đúng và trạng thái nào được quan sát. Tiếp theo xác định dữ liệu nằm ở đâu và thao tác nào có thể cùng commit. Mỗi khi vượt ranh giới DB/broker/đối tác, phải trả lời chuyện gì xảy ra nếu chỉ một phía thành công. Công nghệ được chọn sau khi phạm vi bảo đảm và yêu cầu vận hành đã rõ.'],
+      ['Một quyết định tốt có điều kiện thay đổi', 'Modular monolith có thể đơn giản hóa transaction và vận hành ban đầu. Microservices hỗ trợ ranh giới sở hữu và triển khai độc lập nhưng thêm giao tiếp mạng, quan sát và consistency. Optimistic/pessimistic, cache/no-cache, sync/async đều có chi phí. Lập luận senior nêu được điều kiện chọn, bằng chứng kiểm chứng và dấu hiệu khiến cần đổi phương án, thay vì gắn một pattern cho mọi bài toán.']
+    ],
+    compare: [['Monolith và microservices', 'Khác ranh giới triển khai, sở hữu và giao tiếp; không trực tiếp quyết định chất lượng code.', 'Tách service làm transaction và recovery qua nhiều hệ thống phức tạp hơn.'], ['Consistency và availability khi phân vùng', 'Khi có network partition, cần chốt hành vi theo thao tác và bảo đảm của hệ thống.', 'Không dùng CAP như khẩu hiệu chọn tùy ý hai chữ cho mọi tình huống.'], ['Mục tiêu và bằng chứng', 'Mục tiêu định hướng; bằng chứng mô tả điều đã được kiểm chứng trong điều kiện cụ thể.', 'Phân biệt kiến trúc dự kiến với khả năng đã vận hành.']],
+    oral: [['Mở đầu một câu system design tài chính như thế nào?', 'Chốt use case, invariant, currency, quyền, trạng thái và mục tiêu tải/độ trễ; sau đó mới thiết kế API, dữ liệu và ranh giới transaction.'], ['Một câu trả lời senior nên có cấu trúc gì?', 'Định nghĩa vấn đề, nêu cơ chế, điều kiện áp dụng, đánh đổi, lỗi có thể xảy ra và cách kiểm chứng/khôi phục. Nếu chưa có dữ liệu, nói rõ giả định và điều cần đo.']],
+    takeaways: ['Bất biến và ranh giới commit dẫn dắt kiến trúc.', 'Pattern là công cụ có điều kiện, không phải đáp án mặc định.', 'Lý giải được giới hạn quan trọng như lý giải được lợi ích.']
+  }
+});
+
+
+/* === content/finance-definitions.js === */
+/* Đọc trước phần cơ chế: định nghĩa bằng ngôn ngữ cơ bản, theo từng chuyên đề. */
+window.FINANCE_DEFINITIONS = {
+  FB01: [
+    ['Java', 'Ngôn ngữ lập trình dùng để mô tả dữ liệu và các thao tác máy tính cần thực hiện. Chương trình Java thường được biên dịch thành bytecode rồi chạy trên JVM.'],
+    ['Mã nguồn và biên dịch', 'Mã nguồn là phần văn bản lập trình viên viết, thường trong file .java. Biên dịch là bước kiểm tra và chuyển mã nguồn sang dạng máy thực thi có thể sử dụng; javac tạo file .class chứa bytecode.'],
+    ['Bytecode', 'Dạng lệnh trung gian được tạo khi biên dịch Java. Nó được thiết kế cho JVM, không phải trực tiếp cho một loại CPU cụ thể.'],
+    ['JVM — Java Virtual Machine', 'Máy ảo thực thi chương trình Java. Nó nạp lớp, chạy bytecode và quản lý các phần bộ nhớ của chương trình; có thể tối ưu mã trong lúc chạy.'],
+    ['JDK và JRE', 'JDK là bộ công cụ phát triển Java, gồm trình biên dịch cùng các công cụ và môi trường chạy. JRE là khái niệm môi trường để chạy Java; cách đóng gói và cung cấp môi trường này phụ thuộc bản phân phối.'],
+    ['Biến và kiểu dữ liệu', 'Biến là nơi có tên để giữ một giá trị trong chương trình. Kiểu dữ liệu quy định giá trị nào được phép lưu và những thao tác nào hợp lệ với giá trị đó.'],
+    ['Kiểu nguyên thủy — primitive', 'Nhóm kiểu cơ bản do Java định nghĩa như int, long, boolean và double. int/long biểu diễn số nguyên; boolean biểu diễn đúng hoặc sai; double biểu diễn số dấu phẩy động có độ chính xác hữu hạn.'],
+    ['Tham chiếu và null', 'Tham chiếu là giá trị dùng để truy cập một đối tượng. null biểu thị không tham chiếu đến đối tượng nào; gọi phương thức thông qua null có thể gây NullPointerException.'],
+    ['Phương thức — method', 'Khối xử lý có tên được khai báo trong một lớp. Nó có thể nhận dữ liệu đầu vào, thực hiện công việc và trả về kết quả hoặc không trả kết quả.'],
+    ['Tham số, đối số và return', 'Tham số là tên và kiểu dữ liệu khai báo ở phương thức; đối số là giá trị đưa vào khi gọi. return kết thúc phương thức và có thể gửi kết quả về cho nơi gọi.'],
+    ['Điều kiện và vòng lặp', 'Điều kiện chọn nhánh xử lý dựa trên đúng/sai, thường qua if hoặc switch. Vòng lặp lặp lại một công việc, thường qua for hoặc while.'],
+    ['Exception — ngoại lệ', 'Đối tượng biểu thị việc xử lý không thể tiếp tục bình thường. throw phát sinh ngoại lệ; try/catch cho phép xử lý ở vị trí phù hợp, thay vì coi lỗi là kết quả thành công.'],
+    ['LocalDate và Instant', 'LocalDate biểu diễn một ngày trên lịch mà không gắn múi giờ. Instant biểu diễn một thời điểm; ngày hạch toán và thời điểm nhận giao dịch là hai ý nghĩa khác nhau.']
+  ],
+  FB02: [
+    ['Lớp — class', 'Bản mô tả cấu trúc và hành vi của một loại đối tượng. Một lớp có thể khai báo các trường dữ liệu và phương thức thao tác với dữ liệu đó.'],
+    ['Đối tượng — object', 'Một thực thể cụ thể được tạo từ lớp. Hai đối tượng cùng lớp có thể có trạng thái khác nhau, chẳng hạn hai tài khoản có số dư khác nhau.'],
+    ['Thuộc tính và constructor', 'Thuộc tính hay field giữ dữ liệu của đối tượng hoặc lớp. Constructor là phần khởi tạo đối tượng, thường dùng để nhận giá trị bắt đầu và kiểm tra điều kiện bắt buộc.'],
+    ['OOP — lập trình hướng đối tượng', 'Cách tổ chức chương trình quanh các đối tượng có dữ liệu và hành vi. Mục tiêu là mô tả trách nhiệm và giữ quy tắc thay vì để mọi phần chương trình tự sửa dữ liệu tùy ý.'],
+    ['Đóng gói — encapsulation', 'Giới hạn cách bên ngoài truy cập hoặc thay đổi dữ liệu bên trong. Đối tượng cung cấp các hành vi hợp lệ và bảo vệ trạng thái của nó.'],
+    ['Trừu tượng hóa — abstraction', 'Mô tả điều một thành phần làm được, đồng thời lược bỏ chi tiết chưa cần quan tâm. Người dùng chức năng tính phí có thể chỉ cần hợp đồng đầu vào/đầu ra, chưa cần biết từng bước tính.'],
+    ['Interface — giao diện lập trình', 'Kiểu Java khai báo một hợp đồng về các khả năng mà đối tượng cung cấp. Nhiều lớp có thể triển khai cùng interface theo cách khác nhau; interface Java cũng có thể có một số phương thức có triển khai.'],
+    ['Kế thừa và đa hình', 'Kế thừa cho phép một lớp mở rộng lớp khác theo quan hệ kiểu. Đa hình cho phép cùng một kiểu giao tiếp được dùng với nhiều triển khai và gọi hành vi tương ứng.'],
+    ['Composition — kết hợp thành phần', 'Xây dựng một đối tượng bằng cách cho nó sử dụng các đối tượng khác. Đây là quan hệ có hoặc sử dụng một thành phần, khác với quan hệ là một kiểu con trong kế thừa.'],
+    ['Invariant — bất biến nghiệp vụ', 'Điều kiện phải luôn được giữ sau mỗi thao tác nghiệp vụ hợp lệ. Ví dụ trong sản phẩm không cho thấu chi, số dư khả dụng không được âm sau một lệnh chi hợp lệ.'],
+    ['Immutable — bất biến trạng thái', 'Đối tượng không thay đổi trạng thái sau khi được tạo. Thao tác tạo ra giá trị khác thường trả về đối tượng mới; đây là khái niệm khác với invariant nghiệp vụ.'],
+    ['Entity và value object', 'Entity được nhận diện bởi danh tính ổn định như accountId. Value object được nhận diện bởi nội dung như một số tiền cùng loại tiền.'],
+    ['BigDecimal', 'Lớp Java biểu diễn số thập phân với độ chính xác tùy ý trong giới hạn tài nguyên. Nó phù hợp khi cần kiểm soát chính xác phép tính thập phân, nhưng vẫn cần quy tắc làm tròn và giới hạn dữ liệu.'],
+    ['Scale, precision và rounding', 'Scale xác định bậc thập phân; precision là số chữ số có nghĩa. Rounding là làm tròn khi phải giảm độ chính xác hoặc chốt đơn vị theo quy tắc sản phẩm.'],
+    ['Money và currency', 'Money là tên thường dùng cho mô hình số tiền kèm loại tiền. Currency là loại tiền như VND hoặc USD; chỉ biết số 100 chưa đủ để biết đó là tiền gì.']
+  ],
+  FB03: [
+    ['Cấu trúc dữ liệu', 'Cách tổ chức các giá trị để việc thêm, tìm, xóa hoặc duyệt có đặc điểm cụ thể. Chọn cấu trúc phù hợp giúp biểu diễn đúng nhu cầu và tránh thao tác tốn kém.'],
+    ['Collection và Collections Framework', 'Collection là giao diện Java đại diện một nhóm phần tử. Collections Framework là hệ thống các giao diện, lớp và thuật toán liên quan; Map thuộc framework nhưng không kế thừa Collection.'],
+    ['List', 'Nhóm phần tử có thứ tự và có thể chứa phần tử trùng. Có thể truy cập phần tử theo vị trí, nhưng chi phí truy cập phụ thuộc cách triển khai.'],
+    ['Set', 'Nhóm phần tử không chứa các phần tử bị xem là trùng theo quy tắc của cấu trúc. Set phù hợp khi cần kiểm tra một mã đã xuất hiện hay chưa.'],
+    ['Map, key và value', 'Map lưu các cặp khóa và giá trị; một khóa ánh xạ tới một giá trị tại một thời điểm. Key dùng để tìm; value là dữ liệu được tìm ra.'],
+    ['equals và hashCode', 'equals xác định hai đối tượng có được xem là tương đương theo hợp đồng của lớp hay không. hashCode tạo một mã băm phục vụ cấu trúc như HashMap; hai đối tượng equals bằng nhau phải có hashCode bằng nhau.'],
+    ['Hash collision — va chạm băm', 'Trường hợp các khóa không tương đương có cùng mã băm hoặc rơi vào cùng vùng chứa. Vì có va chạm, không thể dùng riêng hashCode làm định danh giao dịch duy nhất.'],
+    ['Generic — kiểu tham số', 'Cách khai báo thành phần làm việc với một kiểu dữ liệu được chỉ định, như List<String>. Nó giúp trình biên dịch phát hiện nhiều trường hợp dùng sai kiểu trước khi chạy.'],
+    ['Thuật toán và Big O', 'Thuật toán là chuỗi bước giải quyết một bài toán. Big O mô tả mức tăng chi phí theo kích thước đầu vào, chẳng hạn O(n) cho một lượt duyệt; nó không phải số mili-giây cố định.'],
+    ['Stream', 'API Java mô tả một chuỗi xử lý dữ liệu như lọc, biến đổi và tổng hợp. Nó không phải nơi lưu dữ liệu thay cho List và không tự làm thao tác ghi tiền an toàn.'],
+    ['Lazy và terminal operation trong Stream', 'Lazy nghĩa các bước trung gian thường chưa chạy ngay khi khai báo. Terminal operation như collect hoặc count bắt đầu việc tiêu thụ chuỗi xử lý.']
+  ],
+  FB04: [
+    ['Process — tiến trình', 'Một chương trình đang chạy với tài nguyên và không gian thực thi do hệ điều hành quản lý. Hai tiến trình Java khác nhau không dùng chung các biến thông thường chỉ vì chạy cùng mã nguồn.'],
+    ['Thread — luồng', 'Một luồng thực thi bên trong tiến trình. Các thread có thể cùng truy cập dữ liệu của tiến trình, vì vậy cần quy tắc phối hợp khi dữ liệu bị thay đổi.'],
+    ['Heap và stack', 'Heap là vùng bộ nhớ quản lý nhiều đối tượng. Mỗi thread có stack chứa các frame của lời gọi phương thức cùng dữ liệu phục vụ thực thi.'],
+    ['GC — garbage collection', 'Cơ chế thu hồi bộ nhớ của các đối tượng không còn được xem là có thể truy cập theo quy tắc của JVM. GC không tự xóa dữ liệu mà ứng dụng vẫn giữ tham chiếu ngoài ý muốn.'],
+    ['Race condition', 'Tình huống kết quả phụ thuộc vào thứ tự hoặc thời điểm các hoạt động đồng thời xen kẽ. Nếu không có phối hợp đúng, cùng một đầu vào có thể dẫn tới kết quả sai.'],
+    ['Atomicity — tính nguyên tử', 'Một thao tác hoặc nhóm thao tác được quan sát theo phạm vi bảo đảm như một đơn vị không bị chia dở. Nguyên tử của một biến trong RAM khác với nguyên tử của nhiều bản ghi trong database.'],
+    ['Visibility — khả năng nhìn thấy thay đổi', 'Việc một thread quan sát được giá trị mà thread khác đã ghi theo các bảo đảm của bộ nhớ. Nhìn thấy giá trị mới không đồng nghĩa toàn bộ thao tác đọc-sửa-ghi là nguyên tử.'],
+    ['Synchronization và lock', 'Synchronization là việc phối hợp thứ tự hoặc quyền truy cập giữa các hoạt động. Lock là một công cụ kiểm soát bên nào được vào vùng xử lý hoặc giữ tài nguyên theo giao thức đã chọn.'],
+    ['JMM — Java Memory Model', 'Các quy tắc của Java về truy cập bộ nhớ giữa các thread. Nó mô tả các bảo đảm quan sát giá trị và thứ tự, không phải bản đồ vùng heap hay stack.'],
+    ['Thread pool và queue', 'Thread pool quản lý một tập luồng để xử lý tác vụ. Queue là hàng chờ các tác vụ chưa được xử lý; giới hạn hàng chờ giúp tránh tích tụ công việc vô hạn.'],
+    ['Virtual thread', 'Luồng nhẹ do JVM quản lý và lập lịch trên các luồng nền tảng. Nó giúp tổ chức nhiều tác vụ chờ I/O, nhưng không làm CPU hoặc database có năng lực vô hạn.']
+  ],
+  FB05: [
+    ['Framework', 'Bộ nền tảng có cấu trúc, quy ước và cơ chế điều khiển để xây ứng dụng. Ứng dụng cung cấp các thành phần theo quy ước để framework gọi tại thời điểm thích hợp.'],
+    ['Spring Framework', 'Nền tảng Java cung cấp quản lý đối tượng, dependency injection, xử lý web, transaction và nhiều khả năng tích hợp. Nó là nền móng cho nhiều ứng dụng Spring Boot.'],
+    ['Spring Boot', 'Công cụ và quy ước giúp tạo, cấu hình và chạy ứng dụng Spring thuận tiện hơn. Boot cung cấp starter, auto-configuration và hỗ trợ vận hành; nó không tự định nghĩa nghiệp vụ.'],
+    ['Dependency — thành phần phụ thuộc', 'Một thành phần mà thành phần khác cần để làm việc. Service chuyển tiền có thể phụ thuộc thành phần truy cập tài khoản hoặc ghi sổ.'],
+    ['IoC — inversion of control', 'Đảo quyền điều khiển: thay vì ứng dụng tự tổ chức mọi bước tạo và liên kết đối tượng, container điều phối những việc đó theo cấu hình. IoC là ý tưởng rộng hơn riêng cách truyền dependency.'],
+    ['DI — dependency injection', 'Cung cấp dependency cho đối tượng từ bên ngoài thay vì để nó tự tạo tất cả dependency. Constructor injection cung cấp qua hàm khởi tạo.'],
+    ['Bean', 'Đối tượng được Spring container tạo hoặc tiếp nhận để quản lý theo một định nghĩa bean. Một đối tượng tự tạo bằng new không tự trở thành bean chỉ vì lớp có annotation.'],
+    ['Container và ApplicationContext', 'Container là bộ phận quản lý các bean và mối liên kết của chúng. ApplicationContext là một giao diện trung tâm của Spring container, có thêm khả năng như tài nguyên và sự kiện ứng dụng.'],
+    ['Annotation', 'Dấu mô tả có cấu trúc gắn vào phần tử Java như lớp hoặc phương thức. Annotation không tự thực hiện hành vi; compiler, framework hoặc công cụ phải đọc và xử lý nó.'],
+    ['Bean scope', 'Quy tắc về thời gian sống và phạm vi chia sẻ instance của bean. Singleton thường có một instance theo định nghĩa bean trong container; request scope gắn với từng HTTP request.'],
+    ['Proxy và AOP', 'Proxy là đối tượng trung gian nhận lời gọi rồi chuyển tiếp đến đối tượng đích, có thể thực hiện thêm công việc. AOP là cách tách các mối quan tâm như transaction hoặc logging khỏi logic chính; proxy là một cơ chế thường dùng.'],
+    ['Starter và auto-configuration', 'Starter nhóm các dependency phục vụ một khả năng. Auto-configuration tạo cấu hình theo điều kiện như dependency, property và bean đã có, giúp giảm cấu hình lặp.'],
+    ['Configuration và profile', 'Configuration là tập thiết lập điều khiển ứng dụng như URL database hoặc timeout. Profile cho phép chọn nhóm cấu hình/bean theo môi trường hoặc nhu cầu đã định nghĩa.']
+  ],
+  FB06: [
+    ['API', 'Hợp đồng cho một phần mềm hoặc thành phần sử dụng khả năng của phần mềm khác. API quy định cách yêu cầu, dữ liệu trao đổi và ý nghĩa kết quả hoặc lỗi.'],
+    ['HTTP', 'Giao thức trao đổi thông điệp giữa client và server, thường dùng cho web/API. Một request có method, địa chỉ, header và có thể có body; response có status, header và có thể có body.'],
+    ['Client và server', 'Client gửi yêu cầu sử dụng một khả năng; server tiếp nhận và xử lý yêu cầu. Vai trò này theo từng cuộc trao đổi: một backend có thể là server với mobile và là client với đối tác.'],
+    ['REST và resource', 'REST là kiểu kiến trúc cho hệ thống mạng với các ràng buộc như giao diện thống nhất và tương tác stateless. Resource là tài nguyên được định danh và có thể được biểu diễn, chẳng hạn một giao dịch.'],
+    ['Endpoint và HTTP method', 'Endpoint thường chỉ điểm truy cập của API qua địa chỉ và ngữ cảnh phương thức. Method như GET hoặc POST mô tả ngữ nghĩa của thao tác theo HTTP.'],
+    ['JSON và DTO', 'JSON là định dạng văn bản biểu diễn dữ liệu trao đổi. DTO là đối tượng dùng để chuyển dữ liệu qua một ranh giới, chẳng hạn request và response của API.'],
+    ['Controller', 'Thành phần nhận và ánh xạ request web đến công việc cần xử lý, sau đó tạo response. Nó nên tập trung vào hợp đồng web thay vì chứa toàn bộ quy tắc tính tiền và truy vấn.'],
+    ['Service và repository', 'Service tổ chức một khả năng hoặc ca sử dụng nghiệp vụ. Repository cung cấp cách truy cập/lưu đối tượng hoặc dữ liệu qua một ranh giới persistence.'],
+    ['Validation', 'Kiểm tra dữ liệu có thỏa điều kiện yêu cầu hay không. Validation cú pháp như trường bắt buộc khác với kiểm tra quyền sở hữu hay đủ số dư.'],
+    ['Status code và error code', 'HTTP status mô tả kết quả ở tầng giao thức. Error code là mã lỗi ổn định theo hợp đồng ứng dụng, giúp client phân biệt nguyên nhân nghiệp vụ mà không đọc đoán một câu mô tả.'],
+    ['Idempotent — lũy đẳng', 'Một thao tác có tính lũy đẳng khi thực hiện lặp lại các yêu cầu tương đương có hiệu ứng dự định như thực hiện một lần. Điều đó không bắt buộc mọi response phải giống hệt nhau.']
+  ],
+  FB07: [
+    ['Database và SQL', 'Database là nơi tổ chức và quản lý dữ liệu theo một mô hình. SQL là ngôn ngữ dùng để định nghĩa và thao tác dữ liệu trong các hệ quản trị hỗ trợ nó.'],
+    ['Bảng, dòng và cột', 'Trong mô hình quan hệ, bảng mô tả một tập bản ghi theo cấu trúc. Dòng là một bản ghi; cột là một thuộc tính của các bản ghi.'],
+    ['Schema', 'Có thể chỉ thiết kế cấu trúc dữ liệu hoặc một không gian tên chứa đối tượng database, tùy ngữ cảnh. Khi nói migration schema, cần hiểu các thay đổi cấu trúc như bảng, cột và ràng buộc.'],
+    ['Khóa chính — primary key', 'Một hoặc nhiều cột dùng để nhận diện duy nhất mỗi dòng trong bảng, không cho giá trị null. Khóa chính không tự chứng minh bản ghi là đúng nghiệp vụ.'],
+    ['Khóa ngoại — foreign key', 'Ràng buộc liên kết giá trị ở bảng này với một khóa được tham chiếu ở bảng khác hoặc cùng bảng. Nó giúp tránh tham chiếu đến dữ liệu không tồn tại theo quy tắc đã khai báo.'],
+    ['Constraint — ràng buộc', 'Quy tắc database kiểm tra khi dữ liệu thay đổi, như NOT NULL, UNIQUE, CHECK và FOREIGN KEY. Mỗi loại bảo vệ một dạng điều kiện, không tự hiểu mọi quy tắc tài chính.'],
+    ['Index — chỉ mục', 'Cấu trúc phụ giúp database tìm hoặc sắp xếp dữ liệu hiệu quả cho một số truy vấn. Đổi lại, nó chiếm không gian và làm tăng công việc khi dữ liệu được ghi.'],
+    ['ORM', 'Kỹ thuật ánh xạ giữa đối tượng trong chương trình và dữ liệu quan hệ. ORM giảm một phần mã chuyển đổi, nhưng không loại bỏ nhu cầu hiểu SQL và transaction.'],
+    ['JPA và Hibernate', 'JPA là đặc tả/API về persistence trong Java/Jakarta. Hibernate là một triển khai phổ biến của JPA, đồng thời có các khả năng riêng ngoài đặc tả.'],
+    ['Entity và persistence context', 'Entity JPA là đối tượng được ánh xạ để lưu trữ với danh tính. Persistence context quản lý các instance entity và trạng thái của chúng trong một ngữ cảnh làm việc.'],
+    ['Dirty checking và flush', 'Dirty checking phát hiện thay đổi của entity được quản lý. Flush đồng bộ các thay đổi cần ghi xuống database trong transaction; flush không đồng nghĩa commit.'],
+    ['Lazy loading và N+1', 'Lazy loading trì hoãn việc nạp dữ liệu liên quan đến khi cần dùng. N+1 là mẫu truy vấn ban đầu rồi phát sinh thêm truy vấn lặp cho từng phần tử, làm số query tăng theo số dữ liệu.']
+  ],
+  FB08: [
+    ['Transaction — giao dịch database', 'Nhóm thao tác được quản lý như một đơn vị với ranh giới bắt đầu và kết thúc. Nó giúp bảo vệ việc các thay đổi liên quan thành công hoặc bị hủy theo các bảo đảm của database.'],
+    ['Commit và rollback', 'Commit kết thúc transaction thành công và xác nhận thay đổi theo bảo đảm lưu trữ của hệ thống. Rollback hủy các thay đổi chưa commit thuộc transaction đó.'],
+    ['ACID', 'Tên viết tắt của atomicity, consistency, isolation và durability. Đây là bốn nhóm bảo đảm liên quan transaction, không phải lời hứa mọi quy tắc nghiệp vụ tự động đúng.'],
+    ['Atomicity', 'Các thao tác trong phạm vi transaction cùng được chấp nhận hoặc cùng bị hủy. Nó giải quyết nguy cơ chỉ thực hiện được một phần công việc.'],
+    ['Consistency trong ACID', 'Transaction hợp lệ đưa dữ liệu từ trạng thái thỏa các quy tắc sang trạng thái cũng thỏa quy tắc. Những quy tắc chưa được mô hình hóa hoặc kiểm tra không tự được database biết đến.'],
+    ['Isolation', 'Các quy tắc về mức độ transaction đồng thời có thể quan sát hoặc tác động đến nhau. Mức isolation ảnh hưởng các hiện tượng được phép và khả năng phải chờ hoặc retry.'],
+    ['Durability', 'Thay đổi đã commit được giữ lại theo cấu hình và mô hình lỗi mà hệ thống lưu trữ hỗ trợ. Cần phân biệt bảo đảm local storage với sao lưu, nhân bản và khôi phục thảm họa.'],
+    ['Propagation', 'Trong Spring transaction, propagation quy định method sẽ tham gia transaction đang có, tạo mới hoặc xử lý ngữ cảnh theo cách khác. REQUIRED và REQUIRES_NEW là hai lựa chọn thường gặp.'],
+    ['Sổ cái — ledger', 'Hệ thống ghi nhận lịch sử các dịch chuyển giá trị và các tài khoản liên quan. Nó giúp truy vết, tổng hợp và đối soát thay vì chỉ giữ số dư cuối.'],
+    ['Journal và posting', 'Journal là một chứng từ hoặc nhóm bút toán có liên hệ trong một lần hạch toán. Posting là một dòng ghi vào một tài khoản, với số tiền và bên Nợ/Có tương ứng.'],
+    ['Ghi Nợ và ghi Có', 'Hai bên ghi của kế toán kép. Nợ không luôn có nghĩa trừ tiền và Có không luôn có nghĩa cộng tiền; tác động phụ thuộc loại tài khoản.'],
+    ['Sổ kép — double-entry', 'Nguyên tắc hạch toán theo các bên đối ứng sao cho tổng Nợ bằng tổng Có trong phạm vi chứng từ và đơn vị tiền xác định. Cân bằng không tự chứng minh đã chọn đúng người nhận hoặc đúng số tiền.']
+  ],
+  FB09: [
+    ['MVCC', 'Cơ chế kiểm soát đồng thời sử dụng nhiều phiên bản dữ liệu. Database xác định transaction đọc được phiên bản nào theo quy tắc isolation và trạng thái commit.'],
+    ['Snapshot', 'Góc nhìn dữ liệu theo các quy tắc tại thời điểm/ngữ cảnh đọc. Snapshot không có nghĩa ứng dụng đã khóa mọi dữ liệu mình vừa nhìn thấy.'],
+    ['Lost update', 'Thay đổi của một bên bị bên khác ghi đè vì cả hai ra quyết định từ dữ liệu cũ mà không có giao thức bảo vệ phù hợp. Đây là một dạng lỗi cần phân tích khi đọc-sửa-ghi đồng thời.'],
+    ['Optimistic locking', 'Cách kiểm tra xung đột khi ghi, thường bằng giá trị version đã đọc. Nếu version không còn khớp, thao tác phải bị từ chối hoặc retry theo thiết kế.'],
+    ['Pessimistic locking', 'Cách giữ khóa trên dữ liệu/tài nguyên để điều phối thao tác cạnh tranh trước khi hoàn tất công việc. Nó có thể làm các bên khác phải chờ hoặc gặp lỗi timeout.'],
+    ['Version', 'Dấu phiên bản dùng để nhận biết dữ liệu đã thay đổi kể từ khi được đọc. Trong optimistic locking, cập nhật chỉ hợp lệ khi version dự kiến vẫn khớp.'],
+    ['Deadlock', 'Vòng chờ trong đó các bên giữ tài nguyên mà bên khác trong vòng cần, khiến không bên nào tiếp tục theo cách bình thường. Database có thể phát hiện và hủy một transaction để phá vòng.'],
+    ['Retry', 'Thực hiện lại công việc sau một kết quả hoặc lỗi theo chính sách. Retry cần giới hạn và bảo vệ hiệu ứng lặp; không phải mọi lỗi đều có thể xử lý bằng thử lại.'],
+    ['Idempotency key', 'Mã đại diện cho một ý định theo phạm vi được API quy định. Server dùng nó cùng thông tin request và kết quả để nhận biết yêu cầu lặp.'],
+    ['Request hash và deduplication', 'Request hash là dấu băm của nội dung request đã chuẩn hóa theo hợp đồng. Deduplication là nhận biết bản lặp để tránh tạo thêm hiệu ứng; cần phạm vi và thời gian lưu trạng thái rõ.']
+  ],
+  FB10: [
+    ['Authentication — xác thực', 'Xác định chủ thể đang gọi là ai hoặc credential có được chấp nhận theo cơ chế tin cậy không. Xác thực thành công chưa đủ quyền làm mọi việc.'],
+    ['Authorization — phân quyền', 'Quyết định chủ thể có được làm hành động cụ thể trên tài nguyên cụ thể hay không. Nó có thể xét role, scope, ownership và điều kiện nghiệp vụ.'],
+    ['Principal', 'Biểu diễn của chủ thể đã được cơ chế bảo mật nhận diện trong ngữ cảnh xử lý. Không nên thay principal bằng userId tự khai trong body request.'],
+    ['Role và scope', 'Role thường biểu diễn vai trò hoặc nhóm quyền; scope thường mô tả phạm vi truy cập được cấp. Ý nghĩa cụ thể phải được hệ thống định nghĩa, không thay kiểm tra quyền trên từng tài nguyên.'],
+    ['Token và Bearer token', 'Token là dữ liệu đại diện một quyền hoặc thông tin chứng thực theo cơ chế đã chọn. Bearer token có thể được dùng bởi bên nắm giữ và xuất trình nó, nên cần bảo vệ khỏi lộ lọt.'],
+    ['JWT và claim', 'JWT là định dạng mang một tập thông tin gọi là claims. Claim có thể mô tả người dùng, bên phát hành và thời hạn; đọc được claim không chứng minh token đã được xác minh.'],
+    ['Chữ ký số và JWS', 'Chữ ký giúp kiểm tra tính toàn vẹn và xác thực theo mô hình khóa tin cậy. JWS là chuẩn biểu diễn dữ liệu có bảo vệ chữ ký hoặc mã xác thực; nội dung không vì vậy mà trở thành bí mật.'],
+    ['Issuer và audience', 'Issuer là bên phát hành token. Audience là bên nhận dự kiến của token; token hợp lệ cho một API không mặc nhiên hợp lệ cho API khác.'],
+    ['Ownership và BOLA/IDOR', 'Ownership mô tả quan hệ quyền sở hữu hoặc quyền truy cập tài nguyên. BOLA/IDOR liên quan việc thiếu kiểm tra quyền ở mức đối tượng, chẳng hạn đổi accountId để xem dữ liệu người khác.'],
+    ['CSRF', 'Dạng tấn công lợi dụng việc trình duyệt có thể tự gửi credential của người dùng để phát sinh yêu cầu ngoài ý muốn. Cách phòng vệ phụ thuộc mô hình cookie/session và luồng xác thực.'],
+    ['CORS', 'Cơ chế trình duyệt kiểm soát việc một trang được đọc response từ origin khác. Nó không phải hàng rào ngăn mọi phần mềm bên ngoài gọi API.']
+  ],
+  FB11: [
+    ['Cache', 'Bản sao dữ liệu hoặc kết quả được giữ để truy cập nhanh hơn hoặc giảm tải nguồn. Khi nguồn thay đổi, cache có thể trở nên cũ và cần chính sách cập nhật/hết hạn.'],
+    ['Redis', 'Hệ thống lưu trữ cấu trúc dữ liệu thường được dùng cho cache, bộ đếm và các khả năng khác. Vai trò và độ bền dữ liệu phụ thuộc thiết kế cũng như cấu hình sử dụng.'],
+    ['Key và TTL', 'Key là tên định danh một mục dữ liệu. TTL là khoảng thời gian còn sống trước khi mục đó hết hạn theo cơ chế lưu trữ; nó không chứng minh dữ liệu còn khớp với database.'],
+    ['Cache hit và cache miss', 'Hit là tìm được dữ liệu cần dùng trong cache. Miss là không tìm được theo yêu cầu, nên có thể cần đọc từ nguồn hoặc trả kết quả khác theo chính sách.'],
+    ['Cache-aside', 'Cách ứng dụng chủ động đọc cache, khi thiếu thì đọc nguồn và có thể nạp lại cache. Đồng bộ khi ghi là trách nhiệm cần thiết kế thêm.'],
+    ['Invalidation và stale data', 'Invalidation làm một mục cache không còn được dùng như bản hợp lệ. Stale data là dữ liệu cũ so với trạng thái mà hệ thống cần phản ánh.'],
+    ['Cache stampede', 'Nhiều request cùng không có dữ liệu cache và cùng truy cập nguồn để tính/nạp lại. Tải dồn có thể làm nguồn chậm hoặc quá tải.'],
+    ['Source of truth', 'Nguồn được chọn làm căn cứ chính thức cho một loại dữ liệu và việc quyết định/khôi phục. Trong phạm vi bài học, số dư chính thức không được quyết định chỉ từ một bản cache có thể cũ.'],
+    ['Lua script trong Redis', 'Đoạn xử lý được thực hiện phía Redis để gộp logic gồm các lệnh Redis. Phạm vi bảo đảm của nó không tự bao phủ một transaction PostgreSQL bên ngoài.']
+  ],
+  FB12: [
+    ['Message và event', 'Message là thông điệp được trao đổi giữa các thành phần. Event thường biểu diễn một sự việc đã xảy ra; không phải mọi message đều là event.'],
+    ['Kafka và broker', 'Kafka là nền tảng lưu trữ và truyền luồng bản ghi phân tán. Broker là máy chủ Kafka tham gia phục vụ việc lưu và trao đổi các bản ghi đó.'],
+    ['Topic và partition', 'Topic là tên luồng bản ghi theo mục đích. Nó được chia thành partition; mỗi partition là một chuỗi bản ghi có thứ tự riêng.'],
+    ['Producer và consumer', 'Producer gửi bản ghi vào Kafka. Consumer đọc bản ghi để thực hiện công việc theo hợp đồng và cấu hình xử lý.'],
+    ['Consumer group', 'Nhóm consumer phối hợp đọc các partition của topic theo cơ chế phân công. Trong cùng group, tăng consumer vượt số partition không tự tạo thêm song song đọc partition.'],
+    ['Offset', 'Vị trí của bản ghi trong một partition. Vị trí đã xác nhận của consumer hỗ trợ tiếp tục đọc, nhưng không tự chứng minh hiệu ứng nghiệp vụ ở database ngoài Kafka đã hoàn tất.'],
+    ['Ordering', 'Bảo đảm về thứ tự quan sát/xử lý trong phạm vi xác định. Thứ tự trong partition không đồng nghĩa toàn bộ mọi sự kiện trong hệ thống có một thứ tự chung.'],
+    ['At-least-once delivery', 'Cách giao/xử lý chấp nhận bản ghi có thể được nhận lại để tránh bỏ sót theo mô hình lỗi và cấu hình. Bên tạo hiệu ứng cần thiết kế xử lý trùng phù hợp.'],
+    ['Outbox', 'Nơi lưu ý định phát sự kiện cùng transaction với dữ liệu nghiệp vụ. Tiến trình riêng hoặc CDC sẽ chuyển ý định đó ra broker, có thể phát lặp khi phục hồi lỗi.'],
+    ['Inbox', 'Nơi consumer lưu việc đã xử lý một event. Khi ghi inbox cùng transaction với hiệu ứng DB, nó giúp tránh tạo lại hiệu ứng DB đó khi event được giao lại.'],
+    ['DLT và consumer lag', 'DLT là topic lưu các bản ghi chưa xử lý được theo chính sách để điều tra hoặc xử lý lại. Consumer lag mô tả độ chênh vị trí/tiến độ đọc, cần diễn giải cùng mục tiêu xử lý và độ trễ.']
+  ],
+  FB13: [
+    ['Hệ phân tán', 'Hệ thống gồm nhiều thành phần chạy độc lập và trao đổi qua mạng. Một thành phần có thể lỗi hoặc chậm trong khi thành phần khác vẫn hoạt động.'],
+    ['Đồng bộ và bất đồng bộ', 'Trong tương tác đồng bộ, bên gọi chờ kết quả theo luồng xử lý. Bất đồng bộ tách thời điểm gửi/tiếp nhận khỏi thời điểm hoàn tất và lấy kết quả.'],
+    ['Timeout', 'Giới hạn thời gian chờ của một thao tác. Hết thời gian chờ chỉ cho biết chưa có kết quả trong hạn, không luôn chứng minh bên kia chưa xử lý.'],
+    ['State machine — máy trạng thái', 'Mô hình liệt kê các trạng thái và các chuyển đổi hợp lệ giữa chúng. Nó giúp diễn đạt điều gì được phép xảy ra tiếp và cần hành động gì.'],
+    ['Hold, capture và release', 'Hold tạm giữ một phần giá trị khả dụng theo quy tắc sản phẩm. Capture ghi nhận sử dụng khoản đã giữ; release giải phóng khoản giữ, mỗi hành vi cần điều kiện và chống lặp rõ ràng.'],
+    ['Callback hoặc webhook', 'Thông báo mà hệ thống đối tác chủ động gửi về điểm tiếp nhận đã thỏa thuận. Bên nhận vẫn phải xác minh nguồn/tính toàn vẹn và xử lý trùng theo hợp đồng.'],
+    ['Saga', 'Chuỗi các local transaction phối hợp để hoàn thành công việc qua nhiều thành phần. Khi một bước không thể hoàn thành, hệ thống có thể cần các hành động bù theo nghiệp vụ.'],
+    ['Compensation — bù trừ', 'Hành động mới nhằm bù ảnh hưởng của việc đã thực hiện, chẳng hạn tạo giao dịch hoàn tiền có tham chiếu. Nó không xóa được mọi quan sát hoặc hiệu ứng như một rollback cục bộ.'],
+    ['Reconciliation — đối soát', 'Quá trình đối chiếu dữ liệu giữa các nguồn để xác định khớp, thiếu, lệch và cách xử lý. Nó đặc biệt quan trọng với giao dịch mất phản hồi hoặc thông báo đến muộn.'],
+    ['Backoff và jitter', 'Backoff là tăng hoặc giãn khoảng chờ giữa các lần retry theo chính sách. Jitter thêm độ phân tán để nhiều bên không đồng loạt thử lại cùng thời điểm.']
+  ],
+  FB14: [
+    ['Kiểm thử — testing', 'Đặt chương trình vào những điều kiện được lựa chọn rồi so kết quả với kỳ vọng. Kiểm thử cung cấp bằng chứng trong các điều kiện đó, không tự chứng minh mọi trường hợp đều đúng.'],
+    ['Test case', 'Một trường hợp có điều kiện đầu vào, hành động và kết quả mong đợi. Test case cần nêu rõ rủi ro hoặc quy tắc nó muốn kiểm tra.'],
+    ['Assertion', 'Phép kiểm tra kết quả thực tế có thỏa kỳ vọng hay không. Với chuyển tiền, assertion có thể kiểm tra số dư, journal và quyền thay vì chỉ HTTP status.'],
+    ['Unit test', 'Kiểm tra một đơn vị logic trong phạm vi nhỏ và điều kiện được kiểm soát. Nó phù hợp với công thức, quy tắc hoặc chuyển trạng thái không cần toàn bộ hệ thống.'],
+    ['Integration test', 'Kiểm tra sự phối hợp giữa các thành phần. Khi muốn kết luận về khóa và ràng buộc PostgreSQL, cần kiểm tra với database có semantics tương ứng.'],
+    ['End-to-end test', 'Kiểm tra một luồng qua nhiều tầng hoặc thành phần từ điểm vào đến kết quả. Nó rộng hơn nhưng thường tốn thời gian và khó xác định nguyên nhân lỗi hơn test nhỏ.'],
+    ['Mock và stub', 'Đối tượng/thành phần thay thế trong test để kiểm soát phản hồi hoặc quan sát tương tác. Chúng chỉ thể hiện điều được giả lập, không tự tái hiện hành vi hạ tầng thật.'],
+    ['Coverage', 'Chỉ số cho biết những phần mã nào đã được thực thi trong quá trình test theo cách đo. Coverage không nói assertion có đúng hay tình huống rủi ro đã được chọn đủ hay chưa.'],
+    ['Failure injection', 'Chủ động đưa lỗi hoặc điều kiện bất thường vào một điểm xử lý để quan sát phản ứng và khả năng phục hồi. Cần nêu rõ điểm lỗi và kết quả được phép xảy ra.']
+  ],
+  FB15: [
+    ['Latency', 'Thời gian để một công việc hoặc yêu cầu đi từ điểm bắt đầu đến điểm kết thúc được đo. Nó gồm cả thực thi và chờ tài nguyên nếu điểm đo bao phủ các khoảng đó.'],
+    ['Throughput và TPS', 'Throughput là lượng công việc hoàn tất trong một đơn vị thời gian. TPS thường là số transaction mỗi giây, nhưng phải định nghĩa transaction đang nói là giao dịch nghiệp vụ hay thao tác kỹ thuật.'],
+    ['Concurrency và capacity', 'Concurrency là số công việc đang cùng tiến triển tại một thời điểm/ngữ cảnh. Capacity là năng lực hệ thống đáp ứng yêu cầu chất lượng dưới điều kiện workload xác định.'],
+    ['p95 và p99', 'Các phân vị của tập số đo độ trễ. p99 ở mức x nghĩa khoảng 99% số đo trong tập được xét không lớn hơn x, không phải thời gian chậm nhất hay bảo đảm cho mọi request tương lai.'],
+    ['Bottleneck — nút thắt', 'Tài nguyên hoặc bước xử lý đang hạn chế năng lực hoặc chất lượng đáp ứng. Nút thắt có thể là thời gian chờ DB, lock, mạng hoặc CPU, không chỉ phần dùng CPU cao nhất.'],
+    ['Observability', 'Khả năng tìm hiểu trạng thái và hành vi bên trong hệ thống thông qua thông tin nó cung cấp. Nó hỗ trợ điều tra câu hỏi cụ thể, không chỉ là có một dashboard.'],
+    ['Logs, metrics và traces', 'Logs ghi sự kiện; metrics tổng hợp các số đo; traces nối các bước xử lý của một request/công việc. Ba loại thông tin bổ sung nhau để tìm nguyên nhân.'],
+    ['Docker image và container', 'Image là gói mô tả filesystem cùng cấu hình cần cho ứng dụng. Container là instance đang hoặc đã chạy từ image với các cơ chế cô lập và giới hạn tài nguyên của nền tảng.'],
+    ['Kubernetes và pod', 'Kubernetes điều phối các workload container. Pod là đơn vị triển khai/lập lịch cơ bản gồm một hoặc nhiều container chia sẻ một số tài nguyên và vòng đời.'],
+    ['Readiness và liveness', 'Readiness biểu thị khả năng nên nhận traffic. Liveness dùng để đánh giá tiến trình có cần được khởi động lại theo chính sách kiểm tra.'],
+    ['Graceful shutdown', 'Dừng ứng dụng có phối hợp: hạn chế nhận việc mới và xử lý công việc đang có theo thời hạn/chính sách. Nó giúp giảm gián đoạn nhưng vẫn cần cơ chế phục hồi cho công việc chưa hoàn tất.']
+  ],
+  FB16: [
+    ['Kiến trúc phần mềm', 'Cách tổ chức các thành phần, trách nhiệm, dữ liệu và quan hệ giữa chúng để đáp ứng yêu cầu. Kiến trúc bao gồm cả quyết định về vận hành và lỗi, không chỉ sơ đồ kết nối công nghệ.'],
+    ['Use case', 'Một khả năng hoặc mục tiêu người dùng/hệ thống cần hoàn thành, như chuyển tiền nội bộ. Nó giúp xác định đầu vào, điều kiện, kết quả và các trường hợp không thành công.'],
+    ['Yêu cầu chức năng và phi chức năng', 'Chức năng mô tả hệ thống làm gì. Phi chức năng mô tả các chất lượng hoặc ràng buộc như độ trễ, độ sẵn sàng, bảo mật và khả năng phục hồi.'],
+    ['Monolith và modular monolith', 'Monolith thường được triển khai như một ứng dụng thống nhất. Modular monolith tổ chức các module có ranh giới rõ trong đơn vị triển khai đó.'],
+    ['Microservice', 'Dịch vụ có ranh giới trách nhiệm và khả năng triển khai tương đối độc lập trong một hệ thống. Tách dịch vụ thêm các vấn đề mạng, dữ liệu và phối hợp vận hành cần giải quyết.'],
+    ['Trade-off — đánh đổi', 'Chọn một lợi ích cùng việc chấp nhận chi phí hoặc hạn chế khác. Một thiết kế dễ đảm bảo nhất quán có thể chấp nhận thêm thời gian chờ; lựa chọn phải theo yêu cầu thực.'],
+    ['Consistency boundary', 'Phạm vi mà một tập thay đổi hoặc quy tắc được bảo vệ cùng nhau theo cơ chế nhất quán đã chọn. Vượt qua ranh giới này cần phân tích nguy cơ chỉ một phía thành công.'],
+    ['Availability và resilience', 'Availability liên quan khả năng cung cấp dịch vụ theo tiêu chí đo đã định. Resilience là khả năng chịu đựng, thích nghi và phục hồi trước lỗi để tiếp tục đáp ứng mục tiêu.'],
+    ['Audit trail', 'Chuỗi dấu vết có kiểm soát ghi ai làm gì, trên tài nguyên nào, lúc nào và kết quả ra sao. Nó hỗ trợ điều tra, trách nhiệm và đối soát; không thay cơ chế ngăn hành động sai.'],
+    ['Senior trong bối cảnh kỹ thuật', 'Mức năng lực thường gắn với khả năng tự chủ giải quyết vấn đề, hiểu đánh đổi, kiểm soát rủi ro và hỗ trợ đội nhóm. Thuộc nhiều thuật ngữ hoặc hoàn thành khóa học ngắn chưa tự chứng minh kinh nghiệm này.']
+  ]
+};
+
+
+/* === finance-bootcamp-ui.js === */
+/* Giao diện lộ trình 32 giờ; dùng state và các helper của app.js khi render. */
+let bootcampDay = 1;
+let bootcampSelected = 'FB01';
+let bootcampSearch = '';
+let bootcampOptional = {};
+
+function bootcampProgress(value) {
+  return {
+    done: value?.done || {},
+    checks: value?.checks || {},
+    theoryChecks: value?.theoryChecks || {},
+    quiz: value?.quiz || {},
+    notes: value?.notes || {}
+  };
+}
+
+function bootcampNormalize(value) {
+  return String(value).normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+    .replace(/đ/g, 'd').replace(/Đ/g, 'D').toLowerCase();
+}
+
+function bootcampQuizScore(lesson) {
+  const saved = state.bootcamp.quiz[lesson.id];
+  if (!saved?.graded) return null;
+  return lesson.quiz.filter((q, i) => saved.answers?.[i] === q.answer).length;
+}
+
+function renderFinanceBootcamp() {
+  const course = window.FINANCE_BOOTCAMP;
+  const all = course.lessons;
+  const query = bootcampNormalize(bootcampSearch.trim());
+  const visible = all.filter(l => l.day === bootcampDay && (!query || bootcampNormalize(
+    [l.id, window.FINANCE_THEORY[l.id].title, window.FINANCE_THEORY[l.id].outcome,
+      ...window.FINANCE_DEFINITIONS[l.id].flat(),
+      ...window.FINANCE_THEORY[l.id].mechanism.flat(), ...window.FINANCE_THEORY[l.id].compare.flat(),
+      ...window.FINANCE_THEORY[l.id].oral.flat(), l.story, ...l.theory.flat(), ...l.links].join(' ')
+  ).includes(query)));
+  const lesson = visible.find(l => l.id === bootcampSelected) || visible[0];
+  if (lesson) bootcampSelected = lesson.id;
+  const done = all.filter(l => state.bootcamp.done[l.id]).length;
+  const dailyDone = all.filter(l => l.day === bootcampDay && state.bootcamp.done[l.id]).length;
+  const day = course.days.find(d => d.id === bootcampDay);
+  return `
+    ${heading('Học lý thuyết · Hiểu cơ chế · Luyện lập luận', esc(course.title), `<span class="pill" id="bootcamp-progress">${done}/16 chặng · ${done * 2}/32 giờ theo kế hoạch</span>`)}
+    <section class="bc-hero card">
+      <div><span class="tag purple">${esc(course.subtitle)}</span><h2>${esc(course.project)}</h2>
+      <p class="muted">${esc(course.stack)}. Ngày 1 xây nền và chuyển nội bộ; ngày 2 tập trung độ tin cậy, bảo mật và vận hành.</p></div>
+      <div class="bc-rhythm">${course.rhythm.map(([label, minutes]) => `<div><b>${minutes}′</b><span>${esc(label)}</span></div>`).join('')}</div>
+      <p class="bc-small">Mỗi chặng 120 phút học thực. Hai ngày × 16 giờ; thời gian nghỉ và ăn nằm ngoài lịch. Số giờ hoàn thành là quy đổi theo chặng, không phải đồng hồ đo thời gian thực.</p>
+    </section>
+    <details class="card section bc-setup"><summary>Cách đọc lý thuyết và phân bổ 32 giờ</summary><ol>${course.prerequisites.map(p => `<li>${richText(p)}</li>`).join('')}</ol>
+    </details>
+    <div class="bc-day-tabs section" role="group" aria-label="Chọn ngày học">
+      ${course.days.map(d => `<button class="btn ${d.id === bootcampDay ? '' : 'alt'}" data-bc-day="${d.id}" aria-pressed="${d.id === bootcampDay}">${esc(d.title.split(' · ')[0])} · 16 giờ</button>`).join('')}
+      <span class="muted">${dailyDone}/8 chặng của ngày ${bootcampDay}</span>
+    </div>
+    <div class="notice"><b>${esc(day.title)}</b><br>${esc(day.goal)}</div>
+    <div class="bc-layout section">
+      <aside class="card bc-outline" aria-label="Lộ trình theo giờ">
+        <label for="bc-search"><b>Tìm trong ngày ${bootcampDay}</b></label>
+        <input class="field" id="bc-search" type="search" value="${esc(bootcampSearch)}" placeholder="Ví dụ: transaction, tiền, FB08...">
+        <p class="bc-small" role="status">${visible.length}/8 chặng · hỗ trợ không dấu</p>
+        <div class="bc-lesson-nav">${visible.map(l => `<button class="bc-nav-item ${l.id === lesson?.id ? 'selected' : ''}" data-bc-lesson="${l.id}" ${l.id === lesson?.id ? 'aria-current="step"' : ''}>
+          <span>${state.bootcamp.done[l.id] ? '✓' : String(l.slot).padStart(2, '0')} · Giờ ${(l.slot - 1) * 2 + 1}–${l.slot * 2}</span>
+          <b>${esc(window.FINANCE_THEORY[l.id].title)}</b><small>${esc(l.level)}</small>
+        </button>`).join('')}</div>
+        <p class="bc-small">Học theo thứ tự. Có thể mở bài nền trong giáo trình 60 bài khi cần giải thích sâu hơn.</p>
+      </aside>
+      <div class="bc-detail" id="bc-detail">${lesson ? renderBootcampLesson(lesson, all) : `<section class="card empty"><h2>Không tìm thấy chặng phù hợp</h2><p>Thử từ khóa khác hoặc chuyển ngày.</p><button class="btn alt" id="bc-clear-search">Xóa tìm kiếm</button></section>`}</div>
+    </div>
+  `;
+}
+
+function renderBootcampLesson(l, all) {
+  const reading = window.FINANCE_THEORY[l.id];
+  const savedQuiz = state.bootcamp.quiz[l.id] || { answers: {} };
+  const checks = state.bootcamp.theoryChecks[l.id] || {};
+  const score = bootcampQuizScore(l);
+  const currentIndex = all.findIndex(x => x.id === l.id);
+  const prev = all[currentIndex - 1];
+  const next = all[currentIndex + 1];
+  return `
+    <article class="card bc-lesson" data-bc-current="${l.id}">
+      <div class="actions"><span class="tag purple">${l.id} · Ngày ${l.day}</span><span class="tag">Giờ ${(l.slot - 1) * 2 + 1}–${l.slot * 2} · 120 phút</span><span class="tag gray">${esc(l.level)}</span></div>
+      <h2 class="bc-lesson-title">${esc(reading.title)}</h2>
+      <div class="notice success"><b>Mục tiêu hiểu:</b> ${esc(reading.outcome)}</div>
+      <section class="bc-section bc-definitions" aria-labelledby="bc-definitions-title"><h3 id="bc-definitions-title">1. Định nghĩa cơ bản · 20 phút</h3>
+        <p class="bc-small">Đọc phần “là gì” trước. Chưa cần biết code; khi gặp từ chưa quen ở phần sau, quay lại các định nghĩa này.</p>
+        <dl>${window.FINANCE_DEFINITIONS[l.id].map(([term, definition]) => `<div class="bc-definition"><dt>${esc(term)}</dt><dd>${richText(definition)}</dd></div>`).join('')}</dl>
+      </section>
+      <section class="bc-section"><h3>2. Liên hệ với tài chính</h3><p>${richText(l.story)}</p></section>
+      <section class="bc-section"><h3>3. Nền tảng lý thuyết · 40 phút</h3>${l.theory.map(([title, body]) => `<div class="bc-theory"><h4>${esc(title)}</h4><p>${richText(body)}</p></div>`).join('')}</section>
+      <section class="bc-section"><h3>4. Cơ chế và bản chất · 30 phút</h3>${reading.mechanism.map(([title, body]) => `<div class="bc-theory"><h4>${esc(title)}</h4><p>${richText(body)}</p></div>`).join('')}</section>
+      <section class="bc-section"><h3>5. Phân biệt và đánh đổi · 20 phút</h3>
+        <div class="table-wrap"><table class="comp-table"><thead><tr><th>Khái niệm</th><th>Phân biệt</th><th>Ý nghĩa trong tài chính</th></tr></thead><tbody>${reading.compare.map(row => `<tr>${row.map(cell => `<td>${richText(cell)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>
+        <div class="bc-senior"><b>Góc nhìn senior</b><p>${richText(l.senior)}</p></div>
+      </section>
+      <section class="bc-section"><h3>6. Tổng kết và vấn đáp lý thuyết · 10 phút</h3>
+        <h4>Ba ý cần nhớ</h4><ul>${reading.takeaways.map(text => `<li>${richText(text)}</li>`).join('')}</ul>
+        ${reading.oral.map(([q,a]) => `<div class="bc-oral"><h4>${esc(q)}</h4><p>${richText(a)}</p></div>`).join('')}
+        <p class="bc-small">Thử diễn đạt lại bằng lời của bạn: khái niệm là gì, cơ chế hoạt động ra sao, khi nào áp dụng và giới hạn ở đâu.</p>
+      </section>
+      <section class="bc-section"><h3>Lưu tiến độ đọc và ghi chú</h3>
+        <div class="checklist">${reading.takeaways.map((text, i) => `<label class="checkline"><input type="checkbox" data-bc-check="${i}" ${checks[i] ? 'checked' : ''}><span>Tôi giải thích được: ${esc(text)}</span></label>`).join('')}</div>
+        <p class="bc-small">Checklist giúp tự ôn. Bạn tự đánh dấu đã học theo mức độ hiểu; không cần làm quiz hoặc chạy code.</p>
+        <button class="btn ${state.bootcamp.done[l.id] ? 'success' : ''}" id="bc-complete">${state.bootcamp.done[l.id] ? '✓ Đã học · Bỏ đánh dấu' : 'Đánh dấu đã học chuyên đề'}</button>
+        <label class="bc-note-label" for="bc-note">Ghi chú lý thuyết và câu hỏi còn chưa rõ</label>
+        <textarea class="field" id="bc-note" rows="5" placeholder="Tóm tắt khái niệm bằng lời của mình, điều kiện áp dụng và điểm còn chưa rõ...">${esc(state.bootcamp.notes[l.id] || '')}</textarea>
+        <small id="bc-note-status" role="status">Ghi chú tự lưu trên trình duyệt và đi kèm sao lưu/mã đồng bộ.</small>
+      </section>
+      <details class="bc-section bc-optional" data-bc-optional="quiz" ${bootcampOptional[l.id]?.quiz ? 'open' : ''}><summary>Tự kiểm tra kiến thức · tùy chọn</summary>
+        <p class="bc-small">Phần ôn thêm sau khi đọc; không phải điều kiện hoàn thành chuyên đề.</p>
+        ${l.quiz.map((q, i) => `<fieldset class="bc-quiz"><legend>${i + 1}. ${esc(q.q)}</legend>
+          ${q.options.map((option, oi) => `<label class="bc-option"><input type="radio" name="bc-quiz-${i}" data-bc-question="${i}" value="${oi}" ${savedQuiz.answers?.[i] === oi ? 'checked' : ''}><span>${esc(option)}</span></label>`).join('')}
+          ${savedQuiz.graded ? `<p class="${savedQuiz.answers?.[i] === q.answer ? 'bc-correct' : 'bc-wrong'}">${savedQuiz.answers?.[i] === q.answer ? '✓ Đúng' : 'Cần xem lại'} · Đáp án: ${esc(q.options[q.answer])}. ${esc(q.why)}</p>` : ''}
+        </fieldset>`).join('')}
+        <div class="actions"><button class="btn" id="bc-grade">Chấm quiz</button><span id="bc-quiz-result" role="status">${score === null ? 'Chọn đủ đáp án rồi chấm.' : `Kết quả ${score}/${l.quiz.length}`}</span></div>
+      </details>
+      <details class="bc-section bc-optional" data-bc-optional="reference" ${bootcampOptional[l.id]?.reference ? 'open' : ''}><summary>Code và thực hành tham khảo · chỉ mở khi cần</summary>
+        <p class="bc-small">Tài liệu phụ để kiểm chứng khái niệm. Không thuộc thời lượng lý thuyết 120 phút và không bắt buộc thực hiện.</p>
+        ${l.examples.map((ex, index) => `<section class="bc-example"><div class="row"><h4>${esc(ex.title)}</h4><button class="btn sm alt" data-bc-copy="${index}" aria-label="Sao chép ví dụ ${index + 1}">Copy code</button></div>
+          <p class="bc-small">${esc(ex.kind)} · ${esc(ex.lang)}</p>
+          <pre class="code">${highlightCode(ex.code, true)}</pre>
+          <div class="bc-expected"><b>Kết quả và phạm vi</b><p>${esc(ex.expected)}</p></div>
+          <ul>${ex.explain.map(p => `<li>${richText(p)}</li>`).join('')}</ul>
+        </section>`).join('')}
+        <h4>Gợi ý thực hành thêm</h4><ol class="bc-lab">${l.lab.map(step => `<li>${richText(step)}</li>`).join('')}</ol>
+      </details>
+      <section class="bc-section"><h3>Đọc sâu và tài liệu gốc</h3>
+        <div class="actions">${l.links.map(id => LESSONS.find(x => x.id === id)).filter(Boolean).map(item => `<button class="btn sm alt" data-lesson="${item.id}" title="${esc(item.title)}">Bài ${item.id}</button>`).join('')}</div>
+        <ul>${l.sources.map(([label, url]) => `<li><a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)} ↗</a></li>`).join('')}</ul>
+        <p class="bc-small">Khóa học chọn Java 21 và Spring Boot 3.5 để giữ nhất quán ví dụ. Trang tài liệu không ghim phiên bản có thể hiển thị bản mới hơn; đối chiếu API với dependency của backend lab.</p>
+      </section>
+      <nav class="bc-prev-next" aria-label="Chuyển chặng">
+        ${prev ? `<button class="btn alt" data-bc-lesson="${prev.id}">← ${prev.id} · Chặng trước</button>` : '<span></span>'}
+        ${next ? `<button class="btn" data-bc-lesson="${next.id}">${next.id} · Chặng tiếp →</button>` : '<span class="tag green">Đã đến cuối lộ trình 32 giờ</span>'}
+      </nav>
+    </article>
+  `;
+}
+
+function wireFinanceBootcamp() {
+  const course = window.FINANCE_BOOTCAMP;
+  const rerender = () => { const y = window.scrollY; render(); window.scrollTo(0, y); };
+  document.querySelectorAll('[data-bc-day]').forEach(button => {
+    button.onclick = () => {
+      bootcampDay = Number(button.dataset.bcDay);
+      bootcampSearch = '';
+      bootcampSelected = course.lessons.find(l => l.day === bootcampDay).id;
+      render();
+    };
+  });
+  document.querySelectorAll('[data-bc-lesson]').forEach(button => {
+    button.onclick = () => {
+      const l = course.lessons.find(x => x.id === button.dataset.bcLesson);
+      bootcampSelected = l.id;
+      bootcampDay = l.day;
+      bootcampSearch = '';
+      render();
+      document.getElementById('bc-detail').scrollIntoView({ block: 'start' });
+    };
+  });
+  document.getElementById('bc-search').oninput = e => {
+    bootcampSearch = e.target.value;
+    const pos = e.target.selectionStart;
+    rerender();
+    const input = document.getElementById('bc-search');
+    input.focus({ preventScroll: true });
+    input.setSelectionRange(pos, pos);
+  };
+  const clear = document.getElementById('bc-clear-search');
+  if (clear) clear.onclick = () => { bootcampSearch = ''; render(); };
+  const l = course.lessons.find(x => x.id === document.querySelector('[data-bc-current]')?.dataset.bcCurrent);
+  if (!l) return;
+  document.querySelectorAll('[data-bc-optional]').forEach(details => {
+    details.ontoggle = () => {
+      bootcampOptional[l.id] = bootcampOptional[l.id] || {};
+      bootcampOptional[l.id][details.dataset.bcOptional] = details.open;
+    };
+  });
+  document.querySelectorAll('[data-bc-copy]').forEach(button => {
+    button.onclick = async () => {
+      try {
+        await navigator.clipboard.writeText(l.examples[Number(button.dataset.bcCopy)].code);
+        showToast('Đã sao chép code. Xem loại ví dụ và điều kiện chạy phía trên.');
+      } catch (_) { showToast('Hãy chọn đoạn code và nhấn Ctrl+C để sao chép.'); }
+    };
+  });
+  document.querySelectorAll('[data-bc-question]').forEach(input => {
+    input.onchange = () => {
+      const saved = state.bootcamp.quiz[l.id] || { answers: {} };
+      saved.answers[input.dataset.bcQuestion] = Number(input.value);
+      saved.graded = false;
+      state.bootcamp.quiz[l.id] = saved;
+      save();
+      rerender();
+    };
+  });
+  document.getElementById('bc-grade').onclick = () => {
+    const saved = state.bootcamp.quiz[l.id];
+    if (!saved || !l.quiz.every((_, i) => Number.isInteger(saved.answers?.[i]))) {
+      document.getElementById('bc-quiz-result').textContent = 'Hãy chọn đủ đáp án trước khi chấm.';
+      return;
+    }
+    saved.graded = true;
+    save();
+    rerender();
+  };
+  document.querySelectorAll('[data-bc-check]').forEach(input => {
+    input.onchange = () => {
+      const checks = state.bootcamp.theoryChecks[l.id] || {};
+      checks[input.dataset.bcCheck] = input.checked;
+      state.bootcamp.theoryChecks[l.id] = checks;
+      save();
+      rerender();
+    };
+  });
+  document.getElementById('bc-complete').onclick = () => {
+    if (state.bootcamp.done[l.id]) delete state.bootcamp.done[l.id];
+    else {
+      state.bootcamp.done[l.id] = true;
+      record('bootcamp-completed', l.id);
+    }
+    save();
+    rerender();
+  };
+  document.getElementById('bc-note').oninput = e => {
+    state.bootcamp.notes[l.id] = e.target.value;
+    save();
+    document.getElementById('bc-note-status').textContent = 'Đã tự lưu ghi chú trên trình duyệt.';
+  };
+}
+
+
 /* === app.js === */
 /* FinJava Senior Academy — Core Application Engine */
 const KEY = 'finjava-senior-v1';
@@ -24603,6 +26236,8 @@ const defaultState = () => ({
   bookmarks: {},
   savedExamples: {}, // exId -> { at, note }
   interviewMastery: {}, // id -> 'learning' | 'ok' | 'mastered'
+  java3Mastery: {},
+  bootcamp: bootcampProgress(),
   codeReviewScores: {}, // id -> percent
   careerChecks: {},
   history: [],
@@ -24663,6 +26298,9 @@ let crGraded = {};
 let ivCategory = 'all';
 let ivFilter = '';
 let ivRevealed = {};
+let java3Search = '';
+let java3Status = 'all';
+let java3Revealed = {};
 
 // Mock Exam state
 let examView = 'hub'; // 'hub' | 'session' | 'review'
@@ -24703,6 +26341,8 @@ function load() {
       bookmarks: raw.bookmarks || {},
       savedExamples: raw.savedExamples || {},
       interviewMastery: raw.interviewMastery || {},
+      java3Mastery: raw.java3Mastery || {},
+      bootcamp: bootcampProgress(raw.bootcamp),
       codeReviewScores: raw.codeReviewScores || {},
       careerChecks: raw.careerChecks || {},
       history: Array.isArray(raw.history) ? raw.history : [],
@@ -25325,6 +26965,8 @@ function shell(inner) {
             ['simulator', '🏦', 'Mô phỏng Core Banking', ''],
             ['quiz', '✦', 'Thi thử & Chấm chữa', mistakeCount ? `<span class="nav-badge" title="Câu sai cần ôn">${mistakeCount}</span>` : ''],
             ['interview', '🎤', 'Phỏng vấn Vấn đáp Senior', ivMastered ? `<span class="nav-badge emerald">${ivMastered}/${ivList.length}</span>` : ''],
+            ['java3', '🏙️', 'Phỏng vấn Java 3+', '<span class="nav-badge emerald">JD</span>'],
+            ['bootcamp', '📚', 'Java/Spring · 2 ngày', '<span class="nav-badge emerald">32h</span>'],
             ['today', '◷', 'Kế hoạch & Lịch học', ''],
             ['project', '🚀', 'Đồ án Core Banking', ''],
             ['settings', '☁️', 'Đồng bộ & Đẩy Online', '']
@@ -26548,6 +28190,66 @@ function renderInterview() {
 
 /* ================= 6. TODAY PLANNER + POMODORO + CALENDAR ================= */
 
+function renderJava3Interview() {
+  const all = window.JAVA3_INTERVIEW || [];
+  const normalize = value => String(value).normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'D').toLowerCase();
+  const query = normalize(java3Search.trim());
+  const filtered = all.filter(item => {
+    const status = state.java3Mastery[item.id] || 'unrated';
+    return (java3Status === 'all' || java3Status === status) &&
+      (!query || normalize([item.id, item.title, item.concepts, item.question, item.answer, item.lab, item.pitfalls, item.acceptance, item.code || '', ...item.lessons].join(' ')).includes(query));
+  });
+  const mastered = all.filter(item => state.java3Mastery[item.id] === 'mastered').length;
+  const rates = [['learning', 'Cần ôn thêm', 'danger'], ['ok', 'Tạm ổn', 'warn'], ['mastered', 'Tự tin', 'success']];
+  return `
+    ${heading('JD BE Java · Takumi Solutions · Dự án bất động sản', 'Phỏng vấn Java Backend 3+', `<span class="pill" id="java3-progress">Tự tin ${mastered}/${all.length} câu</span>`)}
+    ${notice('Luyện theo JD Java/Spring Boot từ 3 năm: <b>tự trả lời trong 90 giây → mở gợi ý → làm bài thực hành → tự đánh giá</b>. Tình huống xuyên suốt: giữ chỗ căn hộ và thanh toán đặt cọc. Đây là bộ ôn theo JD mẫu, không phải đề phỏng vấn chính thức của công ty.')}
+    <div class="toolbar section">
+      <input class="field" id="java3-search" aria-label="Tìm câu hỏi Java 3+" placeholder="Tìm câu hỏi, chủ đề hoặc mã bài (hỗ trợ không dấu)..." value="${esc(java3Search)}">
+      <select class="field" id="java3-status" aria-label="Lọc mức độ tự tin">
+        ${[['all', 'Tất cả mức độ'], ['unrated', 'Chưa đánh giá'], ...rates.map(([key, label]) => [key, label])].map(([key, label]) => `<option value="${key}" ${java3Status === key ? 'selected' : ''}>${label}</option>`).join('')}
+      </select>
+      <button class="btn alt" id="java3-reset">Xóa bộ lọc</button>
+    </div>
+    <p class="muted" role="status">Hiển thị ${filtered.length}/${all.length} câu hỏi · Tiến độ được lưu trên trình duyệt và đi kèm bản sao lưu/mã đồng bộ.</p>
+    <div class="java3-questions">
+      ${filtered.length ? filtered.map(item => {
+        const open = !!java3Revealed[item.id];
+        const mastery = state.java3Mastery[item.id];
+        return `<article class="question-card" data-java3-card="${esc(item.id)}">
+          <div class="row"><span class="tag purple">${esc(item.id)} · Java 3+</span>
+            <div class="actions">${rates.map(([key, label, color]) => `<button class="btn sm ${mastery === key ? color : 'alt'}" data-java3-rate="${esc(item.id)}" data-rate="${key}" aria-pressed="${mastery === key}">${label}</button>`).join('')}</div>
+          </div>
+          <h2 class="java3-title">${esc(item.title)}</h2>
+          <p class="muted">${esc(item.concepts)}</p>
+          <h3>${esc(item.question)}</h3>
+          <div class="actions">
+            <button class="btn sm" data-java3-toggle="${esc(item.id)}" aria-expanded="${open}" aria-controls="answer-${esc(item.id)}">${open ? 'Ẩn đáp án gợi ý' : 'Mở đáp án gợi ý'}</button>
+            ${item.lessons.map(id => LESSONS.find(l => l.id === id)).filter(Boolean).map(l => `<button class="btn sm alt" data-lesson="${esc(l.id)}" title="${esc(l.title)}">Học bài ${esc(l.id)}</button>`).join('')}
+          </div>
+          ${open ? `<div class="walkthrough-box" id="answer-${esc(item.id)}">
+            <div class="wt-step"><b class="wt-label ok">Khung trả lời</b><p>${esc(item.answer)}</p></div>
+            ${item.code ? `<pre class="code">${highlightCode(item.code, true)}</pre>` : ''}
+            <div class="wt-step"><b class="wt-label err">Lỗi thường gặp</b><p>${esc(item.pitfalls)}</p></div>
+            <div class="wt-step"><b class="wt-label kw">Bài thực hành</b><p>${esc(item.lab)}</p></div>
+            <div class="wt-step"><b>Tiêu chí tự kiểm tra</b><p>${esc(item.acceptance)}</p></div>
+          </div>` : ''}
+        </article>`;
+      }).join('') : '<div class="card empty">Không tìm thấy câu hỏi phù hợp. Thử từ khóa khác hoặc xóa bộ lọc.</div>'}
+    </div>
+    <section class="card section">
+      <h2>Đồ án luyện phỏng vấn: giữ chỗ căn hộ và thanh toán đặt cọc</h2>
+      <p>Bắt đầu bằng Spring Boot phân module rõ và PostgreSQL; bổ sung Redis/Kafka theo nhu cầu. Xây API giữ căn có thời hạn, thanh toán có idempotency, nhận callback, phát sự kiện outbox và xử lý hết hạn.</p>
+      <ul class="reading"><li>Một căn không bị giữ trùng; một callback không xác nhận tiền hai lần.</li><li>Mọi trạng thái chờ có cơ chế tra cứu, đối soát hoặc xử lý tiếp.</li><li>Kiểm thử callback tới muộn và job hết hạn chạy đồng thời; chỉ dùng số liệu hiệu năng đã đo khi viết CV.</li></ul>
+      <h3>Lịch ôn 21 ngày</h3>
+      <div class="table-wrap"><table class="comp-table"><thead><tr><th>Thời gian</th><th>Nội dung</th><th>Sản phẩm cần có</th></tr></thead><tbody>
+        ${(window.JAVA3_STUDY_PLAN || []).map(row => `<tr>${row.map(cell => `<td>${esc(cell)}</td>`).join('')}</tr>`).join('')}
+      </tbody></table></div>
+      <p class="muted">Mỗi buổi: 30 phút học, 60 phút thực hành và 15 phút tự trả lời thành tiếng. Các liên kết bài học cung cấp kiến thức nền; phần thuật toán, NoSQL và nghiệp vụ bất động sản được bổ sung ngay trong tab này.</p>
+    </section>
+  `;
+}
+
 function today() {
   const todo = LESSONS.filter(l => !state.done[l.id]).slice(0, 3);
   const rev = LESSONS.filter(
@@ -27462,6 +29164,8 @@ function encodeSyncToken() {
     b: state.bookmarks,
     x: state.savedExamples,
     i: state.interviewMastery,
+    j: state.java3Mastery,
+    bc: state.bootcamp,
     r: state.codeReviewScores,
     k: state.careerChecks,
     s: state.studyMinutes,
@@ -27488,6 +29192,8 @@ function decodeSyncToken(tokenStr) {
     bookmarks: obj.b || {},
     savedExamples: obj.x || state.savedExamples || {},
     interviewMastery: obj.i || {},
+    java3Mastery: obj.j || state.java3Mastery || {},
+    bootcamp: bootcampProgress(obj.bc || state.bootcamp),
     codeReviewScores: obj.r || {},
     careerChecks: obj.k || {},
     studyMinutes: Number(obj.s) || 0,
@@ -27568,6 +29274,12 @@ function render() {
     case 'interview':
       shell(renderInterview());
       break;
+    case 'java3':
+      shell(renderJava3Interview());
+      break;
+    case 'bootcamp':
+      shell(renderFinanceBootcamp());
+      break;
     case 'today':
       shell(today());
       break;
@@ -27587,6 +29299,44 @@ function render() {
 }
 
 function wire() {
+  if (page === 'bootcamp') wireFinanceBootcamp();
+  if (page === 'java3') {
+    document.getElementById('java3-search').oninput = e => {
+      java3Search = e.target.value;
+      const position = e.target.selectionStart;
+      render();
+      const input = document.getElementById('java3-search');
+      input.focus();
+      input.setSelectionRange(position, position);
+    };
+    document.getElementById('java3-status').onchange = e => {
+      java3Status = e.target.value;
+      render();
+    };
+    document.getElementById('java3-reset').onclick = () => {
+      java3Search = '';
+      java3Status = 'all';
+      render();
+    };
+    document.querySelectorAll('[data-java3-toggle]').forEach(button => {
+      button.onclick = () => {
+        java3Revealed[button.dataset.java3Toggle] = !java3Revealed[button.dataset.java3Toggle];
+        const y = window.scrollY;
+        render();
+        window.scrollTo(0, y);
+        document.querySelector(`[data-java3-toggle="${button.dataset.java3Toggle}"]`)?.focus({ preventScroll: true });
+      };
+    });
+    document.querySelectorAll('[data-java3-rate]').forEach(button => {
+      button.onclick = () => {
+        state.java3Mastery[button.dataset.java3Rate] = button.dataset.rate;
+        record('java3-interview', button.dataset.java3Rate);
+        const y = window.scrollY;
+        render();
+        window.scrollTo(0, y);
+      };
+    });
+  }
   document.querySelectorAll('[data-page]').forEach(b => (b.onclick = () => go(b.dataset.page)));
   document.querySelectorAll('[data-lesson]').forEach(b => (b.onclick = () => openLesson(b.dataset.lesson)));
   document.querySelectorAll('[data-module]').forEach(

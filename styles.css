@@ -85,6 +85,8 @@ a:hover { text-decoration: underline; }
   padding: 12px 16px;
   align-items: center;
   justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
   border-bottom: 1px solid rgba(255, 255, 255, 0.1);
 }
 .mobile-backdrop {
@@ -204,6 +206,7 @@ a:hover { text-decoration: underline; }
 .theme-switch:hover { background: rgba(255, 255, 255, 0.14); }
 
 .main {
+  min-width: 0;
   padding: 26px clamp(16px, 3vw, 46px) 84px;
   max-width: 1520px;
   width: 100%;
@@ -1076,6 +1079,73 @@ html[data-theme="dark"] .save-ex-btn.saved {
   display: flex;
   align-items: center;
   gap: 10px;
+}
+
+.java3-title { margin: 14px 0 8px; font-size: 20px; }
+.java3-questions p { line-height: 1.7; }
+.java3-questions h3 { margin: 12px 0; }
+.java3-questions .question-card { overflow-wrap: anywhere; }
+
+/* Lộ trình Java/Spring tài chính 32 giờ */
+.bc-hero { border-top: 4px solid var(--primary); }
+.bc-hero h2 { margin: 14px 0 8px; max-width: 950px; }
+.bc-rhythm { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin: 16px 0; }
+.bc-rhythm > div { border: 1px solid var(--border); background: var(--surface-2); padding: 12px; border-radius: 10px; }
+.bc-rhythm b { display: block; color: var(--primary); font-size: 25px; }
+.bc-rhythm span { font-size: 13px; }
+.bc-small { display: block; font-size: 12.5px; color: var(--text-muted); line-height: 1.65; }
+.bc-setup summary { cursor: pointer; font-weight: 700; }
+.bc-setup ol { margin-top: 16px; }
+.bc-setup li, .bc-lesson li { line-height: 1.8; margin-bottom: 8px; }
+.bc-day-tabs { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+.bc-layout { display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 20px; align-items: start; }
+.bc-outline { position: sticky; top: 18px; max-height: calc(100vh - 36px); overflow-y: auto; padding: 16px; }
+.bc-outline .field { width: 100%; margin: 10px 0 6px; }
+.bc-lesson-nav { display: grid; gap: 8px; margin: 12px 0; }
+.bc-nav-item { width: 100%; text-align: left; border: 1px solid var(--border); border-radius: 10px; padding: 12px; background: var(--surface-2); color: var(--text); cursor: pointer; font: inherit; }
+.bc-nav-item:hover, .bc-nav-item:focus-visible { border-color: var(--primary); }
+.bc-nav-item.selected { border-color: var(--primary); background: var(--blue-bg); box-shadow: inset 3px 0 var(--primary); }
+.bc-nav-item span, .bc-nav-item small { display: block; font-size: 12px; color: var(--text-muted); }
+.bc-nav-item b { display: block; font-size: 13.5px; line-height: 1.5; margin: 5px 0; }
+.bc-detail { min-width: 0; scroll-margin-top: 18px; }
+.bc-lesson { overflow-wrap: anywhere; }
+.bc-lesson-title { font-size: clamp(22px, 2.2vw, 30px); margin: 16px 0; }
+.bc-section { border-top: 1px solid var(--border); padding-top: 22px; margin-top: 24px; }
+.bc-section h3 { color: var(--primary); font-size: 19px; margin-bottom: 16px; }
+.bc-section h4 { font-size: 15.5px; margin: 16px 0 8px; line-height: 1.6; }
+.bc-theory p { line-height: 1.85; }
+.bc-definitions dl { margin: 16px 0 0; }
+.bc-definition { padding: 16px; margin: 12px 0; border: 1px solid var(--border); border-radius: 10px; background: var(--surface-2); }
+.bc-definition dt { font-weight: 800; font-size: 16px; line-height: 1.6; color: var(--text); }
+.bc-definition dd { margin: 8px 0 0; line-height: 1.85; }
+.bc-oral { border-left: 3px solid var(--primary); padding: 2px 16px; margin: 18px 0; background: var(--surface-2); }
+.bc-optional > summary { cursor: pointer; font-weight: 700; color: var(--text-muted); padding: 6px 0; }
+.bc-optional[open] > summary { margin-bottom: 16px; color: var(--primary); }
+.bc-example { margin: 18px 0 24px; border: 1px solid var(--border); border-radius: 12px; padding: 16px; background: var(--surface-2); min-width: 0; }
+.bc-example h4 { margin: 0; }
+.bc-example pre.code { border-radius: 10px; margin-top: 12px; }
+.bc-expected { border-left: 3px solid var(--emerald); padding: 10px 14px; background: var(--emerald-bg); border-radius: 0 8px 8px 0; }
+.bc-expected p, .bc-senior p { margin: 6px 0 0; }
+.bc-senior { background: var(--purple-bg); border: 1px solid var(--border); border-radius: 10px; padding: 16px; margin-top: 18px; }
+.bc-quiz { border: 1px solid var(--border); border-radius: 10px; margin: 18px 0; padding: 14px; min-width: 0; }
+.bc-quiz legend { padding: 0 6px; font-weight: 700; line-height: 1.6; }
+.bc-option { display: flex; align-items: flex-start; gap: 10px; padding: 9px; border-radius: 6px; cursor: pointer; }
+.bc-option:hover { background: var(--surface-3); }
+.bc-option input { margin-top: 5px; flex: 0 0 auto; }
+.bc-correct { color: var(--emerald); font-weight: 600; margin-top: 10px; }
+.bc-wrong { color: var(--danger); font-weight: 600; margin-top: 10px; }
+.bc-note-label { display: block; font-weight: 700; margin: 22px 0 8px; }
+.bc-prev-next { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding-top: 20px; margin-top: 20px; border-top: 1px solid var(--border); }
+@media (max-width: 1180px) {
+  .bc-layout { grid-template-columns: minmax(0, 1fr); }
+  .bc-outline { position: static; max-height: none; }
+  .bc-lesson-nav { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 600px) {
+  .bc-rhythm { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .bc-lesson-nav { grid-template-columns: minmax(0, 1fr); }
+  .bc-example { padding: 12px; }
+  .bc-detail { scroll-margin-top: 110px; }
 }
 
 /* Search Modal */

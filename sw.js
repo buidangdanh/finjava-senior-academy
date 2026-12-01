@@ -1,4 +1,4 @@
-const CACHE_NAME = 'finjava-senior-v2';
+const CACHE_NAME = 'finjava-senior-v6';
 const ASSETS = [
   './',
   './index.html',
@@ -24,7 +24,11 @@ const ASSETS = [
   './content/examples-a-c.js',
   './content/exams-r1-r2.js',
   './content/exams-r3-r4.js',
-  './content/interview-sim.js'
+  './content/interview-sim.js',
+  './content/interview-java3.js',
+  './content/finance-bootcamp.js',
+  './content/finance-definitions.js',
+  './finance-bootcamp-ui.js'
 ];
 
 self.addEventListener('install', event => {

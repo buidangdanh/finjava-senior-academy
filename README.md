@@ -21,6 +21,9 @@ Website học tập, mô phỏng giao dịch và luyện thi tuyển dụng **Ja
 
 ## 🚀 Cách mở học ngay lập tức
 
+- Tab **🏙️ Phỏng vấn Java 3+**: 16 câu hỏi theo JD BE Java/Spring Boot từ 3 năm cho dự án bất động sản, kèm đáp án gợi ý, lỗi thường gặp, bài thực hành, tiêu chí kiểm tra và lịch ôn 21 ngày. Có tìm kiếm không dấu, lọc mức độ tự tin và liên kết về bài học nền. Tiến độ tab được lưu và hỗ trợ sao lưu/đồng bộ. Nội dung nằm trong `content/interview-java3.js`; chạy `node build-portable.js` sau khi sửa để cập nhật bản HTML all-in-one.
+- Tab **📚 Java/Spring · 2 ngày**: lộ trình **học lý thuyết** tài chính 32 giờ (2 ngày × 16 giờ, nghỉ/ăn ngoài lịch). Mỗi chuyên đề: 20 phút định nghĩa cơ bản, 40 phút nền tảng, 30 phút cơ chế, 20 phút phân biệt/đánh đổi, 10 phút tổng kết và vấn đáp. Có 16 chuyên đề, 179 định nghĩa cơ bản hiển thị đầu bài (ở `content/finance-definitions.js`), 96 mục giải thích, 16 bảng so sánh, 32 câu vấn đáp có gợi ý trả lời và ghi chú tự lưu. Quiz, code và lab là tài liệu phụ thu gọn mặc định; không bắt buộc cài môi trường, chạy code hoặc đạt quiz để đánh dấu đã học. Tiến độ/ghi chú cũ được giữ, checklist lý thuyết được lưu riêng. Nội dung ở `content/finance-bootcamp.js`, giao diện ở `finance-bootcamp-ui.js`; chạy `node build-portable.js` để cập nhật bản all-in-one.
+
 - **Cách 1 (Không cần cài đặt bất cứ gì):** Nhấp đúp trực tiếp vào file `index.html` bằng Chrome / Edge / Safari.
 - **Cách 2 (Chạy HTTP Server nội bộ & mở trên Điện thoại cùng mạng Wi-Fi):**
   ```powershell
