@@ -1136,6 +1136,20 @@ html[data-theme="dark"] .save-ex-btn.saved {
 .bc-wrong { color: var(--danger); font-weight: 600; margin-top: 10px; }
 .bc-note-label { display: block; font-weight: 700; margin: 22px 0 8px; }
 .bc-prev-next { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding-top: 20px; margin-top: 20px; border-top: 1px solid var(--border); }
+.bc-tts-bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; padding: 12px 15px; margin: 14px 0 18px; border: 1px solid var(--border-strong); border-radius: 12px; background: var(--surface-2); }
+.bc-tts-controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.bc-tts-select { padding: 6px 10px; font-size: 12.6px; border-radius: 8px; border: 1px solid var(--border-strong); background: var(--surface); color: var(--text); max-width: 245px; }
+.bc-tts-status { font-size: 12.6px; color: var(--text-muted); font-weight: 600; }
+.bc-sec-head, .bc-item-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.bc-sec-head h3, .bc-item-head h4 { margin: 0; }
+.bc-def-term-group { display: inline-flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.bc-term-badge { display: inline-flex; align-items: center; padding: 3px 10px; border-radius: 7px; background: var(--blue-bg); color: var(--blue-text); font-weight: 800; font-size: 15px; }
+.bc-tts-btn { display: inline-flex; align-items: center; gap: 5px; padding: 4px 10px; border-radius: 999px; border: 1px solid var(--border-strong); background: var(--surface); color: var(--primary); font-size: 12.2px; font-weight: 700; cursor: pointer; transition: all 0.14s ease; white-space: nowrap; }
+.bc-tts-btn:hover { border-color: var(--primary); background: var(--blue-bg); }
+.bc-tts-btn.is-speaking { background: var(--emerald); border-color: var(--emerald); color: #fff; box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.22); }
+.bc-speaking-box { border-color: var(--emerald) !important; box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.16); transition: border-color 0.18s, box-shadow 0.18s; }
+.bc-theory { padding: 12px 14px; margin: 12px 0; border: 1px solid var(--border); border-radius: 10px; background: var(--surface-2); }
+.bc-oral { border-left: 3px solid var(--primary); padding: 12px 16px; margin: 14px 0; border-radius: 0 10px 10px 0; background: var(--surface-2); }
 @media (max-width: 1180px) {
   .bc-layout { grid-template-columns: minmax(0, 1fr); }
   .bc-outline { position: static; max-height: none; }

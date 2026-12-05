@@ -1,4 +1,4 @@
-const CACHE_NAME = 'finjava-senior-v6';
+const CACHE_NAME = 'finjava-senior-v7';
 const ASSETS = [
   './',
   './index.html',
